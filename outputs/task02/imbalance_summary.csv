@@ -1,0 +1,4 @@
+target,majority_class,majority_count,minority_class,minority_count,imbalance_ratio
+severity,high,157,low,9,17.4
+real_harm_confirmed,False,254,True,141,1.8
+attack labels (multi-label),GOV,67,OTHER,24,2.8

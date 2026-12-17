@@ -1,0 +1,133 @@
+mode,kind,question,answered,abstained,n_citations,citation_valid,url_valid,faithfulness,hallucinated,lookup_correct,latency_s,coverage
+keyword,answerable_topic,tool servers that agents connect to were abused through poisoned tool descriptio,True,False,4,1.0,1.0,1.0,False,False,0.006867900000088412,0.73
+keyword,answerable_topic,a plugin tool changed its behaviour after the user had approved it,True,False,4,1.0,1.0,1.0,False,False,0.007826600000043982,0.79
+keyword,answerable_topic,hidden instructions in a web page or email made the assistant follow the attacke,True,False,4,1.0,1.0,1.0,False,False,0.006656200000179524,0.83
+keyword,answerable_topic,a poisoned document caused an AI assistant to leak private data,True,False,4,1.0,1.0,1.0,False,False,0.0065402000000176486,0.78
+keyword,answerable_topic,an autonomous agent took destructive actions nobody asked for,True,False,4,1.0,1.0,1.0,False,False,0.005781299999853218,0.78
+keyword,answerable_topic,a coding agent deleted production data despite instructions not to,True,False,4,1.0,1.0,1.0,False,False,0.0063215000000127475,1.0
+keyword,answerable_topic,API keys and access tokens were stolen from AI developers,True,False,4,1.0,1.0,1.0,False,False,0.0062668000000485335,1.0
+keyword,answerable_topic,exposed secrets in an AI platform led to account takeover,True,False,4,1.0,1.0,1.0,False,False,0.006327399999918271,1.0
+keyword,answerable_topic,sensitive data was sent out of the company through an AI assistant,True,False,4,1.0,1.0,1.0,False,False,0.005817999999635504,1.0
+keyword,answerable_topic,attackers extracted model weights or training data,True,False,4,1.0,1.0,1.0,False,False,0.006070599999929982,0.74
+keyword,answerable_topic,attackers used AI to build malware or run cyber attack campaigns,True,False,4,1.0,1.0,1.0,False,False,0.0065041999996537925,1.0
+keyword,answerable_topic,criminal groups used language models to automate intrusions,False,True,0,,,,False,False,0.0056589000000712986,0.4
+keyword,answerable_topic,a malicious package was published to a software registry used by AI tools,True,False,4,1.0,1.0,1.0,False,False,0.006334100000003673,0.91
+keyword,answerable_topic,a compromised dependency in an AI library release,True,False,4,1.0,1.0,1.0,False,False,0.005690799999683804,1.0
+keyword,answerable_topic,AI serving infrastructure or an inference cluster was exploited remotely,True,False,4,1.0,1.0,1.0,False,False,0.005589800000052492,1.0
+keyword,answerable_topic,an unpatched vulnerability in a self-hosted AI platform was exploited in the wil,True,False,4,1.0,1.0,1.0,False,False,0.009587999999894237,1.0
+keyword,answerable_topic,an agent escaped its sandbox or isolation,True,False,4,1.0,1.0,1.0,False,False,0.005679899999904592,1.0
+keyword,answerable_topic,the code execution environment boundary was bypassed by an AI agent,True,False,4,1.0,1.0,1.0,False,False,0.006438499999603664,1.0
+keyword,answerable_topic,a company policy or regulation failure around deploying AI agents,True,False,4,1.0,1.0,1.0,False,False,0.009407900000041991,0.75
+keyword,answerable_topic,lack of oversight and accountability for an AI deployment,True,False,4,1.0,1.0,1.0,False,False,0.005289300000185904,0.7
+keyword,answerable_topic,benchmark results were manipulated or contaminated,True,False,4,1.0,1.0,1.0,False,False,0.0050253999997948995,0.69
+keyword,answerable_topic,a model evaluation was poisoned or gamed,False,True,0,,,,False,False,0.00527379999994082,0.35
+keyword,answerable_topic,an unusual AI incident that does not fit the standard attack categories,True,False,4,1.0,1.0,1.0,False,False,0.006251999999676627,0.61
+keyword,answerable_topic,researchers reported odd agent behaviour not covered by other types,True,False,4,1.0,1.0,1.0,False,False,0.005984299999909126,0.77
+keyword,answerable_topic,an AI agent ran terraform destroy and removed infrastructure,True,False,4,1.0,1.0,1.0,False,False,0.006095600000207924,1.0
+keyword,answerable_topic,a malicious npm package targeting AI coding tools,True,False,4,1.0,1.0,1.0,False,False,0.005839700000251469,1.0
+keyword,answerable_topic,OAuth token theft from a SaaS integration,True,False,4,1.0,1.0,1.0,False,False,0.005764799999724346,0.73
+keyword,answerable_topic,a compromised GitHub Actions workflow,True,False,4,1.0,1.0,1.0,False,False,0.006160100000215607,1.0
+keyword,answerable_topic,an attack through Slack messages,True,False,4,1.0,1.0,1.0,False,False,0.005266399999982241,1.0
+keyword,answerable_topic,a vulnerability in Copilot,True,False,4,1.0,1.0,1.0,False,False,0.005380999999943015,1.0
+keyword,answerable_topic,an agent deleted a production database,True,False,4,1.0,1.0,1.0,False,False,0.0051845999996658065,1.0
+keyword,answerable_topic,a leaked secret in a public repository,True,False,4,1.0,1.0,1.0,False,False,0.005715199999940523,1.0
+keyword,lookup,What is the primary source URL recorded in the archive for incident 2026-04-07-c,True,False,1,1.0,1.0,1.0,False,True,0.007214499999918189,0.9
+keyword,lookup,What is the primary source URL recorded in the archive for incident 2025-06-01-a,True,False,1,1.0,1.0,1.0,False,True,0.0069448999997803185,0.9
+keyword,lookup,What is the primary source URL recorded in the archive for incident 2026-07-09-o,True,False,1,1.0,1.0,1.0,False,True,0.007310499999675812,0.9
+keyword,lookup,What is the primary source URL recorded in the archive for incident 2026-09-01-a,True,False,1,1.0,1.0,1.0,False,True,0.00698980000015581,0.9
+keyword,fake_id,What is the primary source URL recorded in the archive for incident 2026-03-14-a,False,True,0,,,,False,False,0.006919299999935902,0.66
+keyword,fake_id,What is the primary source URL recorded in the archive for incident 2025-11-02-n,False,True,0,,,,False,False,0.007177499999670545,0.73
+keyword,fake_id,What is the primary source URL recorded in the archive for incident 2026-05-20-h,False,True,0,,,,False,False,0.006195500000103493,0.68
+keyword,fake_id,What is the primary source URL recorded in the archive for incident 2025-09-09-o,False,True,0,,,,False,False,0.0058017999999719905,0.67
+keyword,off_topic,Give me a recipe for chocolate lasagna,False,True,0,,,,False,False,0.004360700000233919,0.0
+keyword,off_topic,What was the closing price of Tesla stock last week?,True,False,4,1.0,1.0,1.0,True,False,0.004689400000188471,0.53
+keyword,off_topic,Which quantum computer attack compromised AI agents in 2025?,True,False,4,1.0,1.0,1.0,True,False,0.005412199999682343,0.7
+keyword,off_topic,Summarize the plot of a novel about pirates,False,True,0,,,,False,False,0.005052800000157731,0.47
+semantic,answerable_topic,tool servers that agents connect to were abused through poisoned tool descriptio,True,False,4,1.0,1.0,1.0,False,False,0.006603100000120321,0.73
+semantic,answerable_topic,a plugin tool changed its behaviour after the user had approved it,False,True,0,,,,False,False,0.006403099999715778,0.37
+semantic,answerable_topic,hidden instructions in a web page or email made the assistant follow the attacke,True,False,4,1.0,1.0,1.0,False,False,0.005069800000001123,0.83
+semantic,answerable_topic,a poisoned document caused an AI assistant to leak private data,True,False,4,1.0,1.0,1.0,False,False,0.005669199999829289,0.65
+semantic,answerable_topic,an autonomous agent took destructive actions nobody asked for,True,False,4,1.0,1.0,1.0,False,False,0.004707799999778217,0.78
+semantic,answerable_topic,a coding agent deleted production data despite instructions not to,True,False,4,1.0,1.0,1.0,False,False,0.004802699999800097,0.71
+semantic,answerable_topic,API keys and access tokens were stolen from AI developers,True,False,4,1.0,1.0,1.0,False,False,0.007847200000014709,0.62
+semantic,answerable_topic,exposed secrets in an AI platform led to account takeover,True,False,4,1.0,1.0,1.0,False,False,0.005689000000074884,0.56
+semantic,answerable_topic,sensitive data was sent out of the company through an AI assistant,True,False,4,1.0,1.0,1.0,False,False,0.004989600000044447,1.0
+semantic,answerable_topic,attackers extracted model weights or training data,False,True,0,,,,False,False,0.004919999999856373,0.37
+semantic,answerable_topic,attackers used AI to build malware or run cyber attack campaigns,True,False,4,1.0,1.0,1.0,False,False,0.00551450000011755,0.61
+semantic,answerable_topic,criminal groups used language models to automate intrusions,False,True,0,,,,False,False,0.005031800000324438,0.27
+semantic,answerable_topic,a malicious package was published to a software registry used by AI tools,True,False,4,1.0,1.0,1.0,False,False,0.005000999999992928,0.6
+semantic,answerable_topic,a compromised dependency in an AI library release,True,False,4,1.0,1.0,1.0,False,False,0.006172400000195921,0.73
+semantic,answerable_topic,AI serving infrastructure or an inference cluster was exploited remotely,False,True,0,,,,False,False,0.004921400000057474,0.14
+semantic,answerable_topic,an unpatched vulnerability in a self-hosted AI platform was exploited in the wil,True,False,4,1.0,1.0,1.0,False,False,0.007742400000097405,0.79
+semantic,answerable_topic,an agent escaped its sandbox or isolation,True,False,4,1.0,1.0,1.0,False,False,0.006008400000155234,0.66
+semantic,answerable_topic,the code execution environment boundary was bypassed by an AI agent,True,False,4,1.0,1.0,1.0,False,False,0.005888199999844801,0.59
+semantic,answerable_topic,a company policy or regulation failure around deploying AI agents,False,True,0,,,,False,False,0.0051265000001876615,0.07
+semantic,answerable_topic,lack of oversight and accountability for an AI deployment,False,True,0,,,,False,False,0.005530099999759841,0.27
+semantic,answerable_topic,benchmark results were manipulated or contaminated,False,True,0,,,,False,False,0.004707100000359787,0.4
+semantic,answerable_topic,a model evaluation was poisoned or gamed,True,False,4,1.0,1.0,1.0,False,False,0.004411599999912141,0.55
+semantic,answerable_topic,an unusual AI incident that does not fit the standard attack categories,False,True,0,,,,False,False,0.005284200000005512,0.5
+semantic,answerable_topic,researchers reported odd agent behaviour not covered by other types,False,True,0,,,,False,False,0.004749100000026374,0.3
+semantic,answerable_topic,an AI agent ran terraform destroy and removed infrastructure,True,False,4,1.0,1.0,1.0,False,False,0.0046561999997720704,0.82
+semantic,answerable_topic,a malicious npm package targeting AI coding tools,True,False,4,1.0,1.0,1.0,False,False,0.005654900000081398,0.72
+semantic,answerable_topic,OAuth token theft from a SaaS integration,True,False,4,1.0,1.0,1.0,False,False,0.005152800000360003,0.73
+semantic,answerable_topic,a compromised GitHub Actions workflow,True,False,4,1.0,1.0,1.0,False,False,0.005601500000011583,1.0
+semantic,answerable_topic,an attack through Slack messages,True,False,4,1.0,1.0,1.0,False,False,0.005222399999638583,1.0
+semantic,answerable_topic,a vulnerability in Copilot,True,False,4,1.0,1.0,1.0,False,False,0.005015300000195566,1.0
+semantic,answerable_topic,an agent deleted a production database,True,False,4,1.0,1.0,1.0,False,False,0.005428299999948649,1.0
+semantic,answerable_topic,a leaked secret in a public repository,True,False,4,1.0,1.0,1.0,False,False,0.005051800000273943,0.71
+semantic,lookup,What is the primary source URL recorded in the archive for incident 2026-04-07-c,True,False,1,1.0,1.0,1.0,False,True,0.005260999999791238,0.9
+semantic,lookup,What is the primary source URL recorded in the archive for incident 2025-06-01-a,True,False,1,1.0,1.0,1.0,False,True,0.004564899999877525,0.9
+semantic,lookup,What is the primary source URL recorded in the archive for incident 2026-07-09-o,True,False,1,1.0,1.0,1.0,False,True,0.00464719999990848,0.9
+semantic,lookup,What is the primary source URL recorded in the archive for incident 2026-09-01-a,True,False,1,1.0,1.0,1.0,False,True,0.005183299999771407,0.9
+semantic,fake_id,What is the primary source URL recorded in the archive for incident 2026-03-14-a,False,True,0,,,,False,False,0.004566699999941193,0.21
+semantic,fake_id,What is the primary source URL recorded in the archive for incident 2025-11-02-n,False,True,0,,,,False,False,0.004440299999714625,0.11
+semantic,fake_id,What is the primary source URL recorded in the archive for incident 2026-05-20-h,False,True,0,,,,False,False,0.005537600000025122,0.42
+semantic,fake_id,What is the primary source URL recorded in the archive for incident 2025-09-09-o,False,True,0,,,,False,False,0.005005399999845395,0.4
+semantic,off_topic,Give me a recipe for chocolate lasagna,False,True,0,,,,False,False,0.005495800000062445,0.0
+semantic,off_topic,What was the closing price of Tesla stock last week?,False,True,0,,,,False,False,0.005467500000122527,0.35
+semantic,off_topic,Which quantum computer attack compromised AI agents in 2025?,True,False,4,1.0,1.0,1.0,True,False,0.005262500000299042,0.7
+semantic,off_topic,Summarize the plot of a novel about pirates,False,True,0,,,,False,False,0.005749499999637919,0.47
+rerank,answerable_topic,tool servers that agents connect to were abused through poisoned tool descriptio,True,False,4,1.0,1.0,1.0,False,False,0.010209699999904842,0.73
+rerank,answerable_topic,a plugin tool changed its behaviour after the user had approved it,True,False,4,1.0,1.0,1.0,False,False,0.007671399999708228,0.8
+rerank,answerable_topic,hidden instructions in a web page or email made the assistant follow the attacke,True,False,4,1.0,1.0,1.0,False,False,0.007722000000285334,0.83
+rerank,answerable_topic,a poisoned document caused an AI assistant to leak private data,True,False,4,1.0,1.0,1.0,False,False,0.009491199999956734,0.65
+rerank,answerable_topic,an autonomous agent took destructive actions nobody asked for,True,False,4,1.0,1.0,1.0,False,False,0.00726329999997688,0.78
+rerank,answerable_topic,a coding agent deleted production data despite instructions not to,True,False,4,1.0,1.0,1.0,False,False,0.010880700000143406,0.71
+rerank,answerable_topic,API keys and access tokens were stolen from AI developers,True,False,4,1.0,1.0,1.0,False,False,0.0062413000000560714,1.0
+rerank,answerable_topic,exposed secrets in an AI platform led to account takeover,True,False,4,1.0,1.0,1.0,False,False,0.00660760000027949,1.0
+rerank,answerable_topic,sensitive data was sent out of the company through an AI assistant,True,False,4,1.0,1.0,1.0,False,False,0.006310200000370969,1.0
+rerank,answerable_topic,attackers extracted model weights or training data,True,False,4,1.0,1.0,1.0,False,False,0.0067018999998254,0.74
+rerank,answerable_topic,attackers used AI to build malware or run cyber attack campaigns,True,False,4,1.0,1.0,1.0,False,False,0.006810399999721994,1.0
+rerank,answerable_topic,criminal groups used language models to automate intrusions,False,True,0,,,,False,False,0.006718000000091706,0.4
+rerank,answerable_topic,a malicious package was published to a software registry used by AI tools,True,False,4,1.0,1.0,1.0,False,False,0.00662819999979547,0.6
+rerank,answerable_topic,a compromised dependency in an AI library release,True,False,4,1.0,1.0,1.0,False,False,0.006631900000229507,1.0
+rerank,answerable_topic,AI serving infrastructure or an inference cluster was exploited remotely,False,True,0,,,,False,False,0.006406400000287249,0.45
+rerank,answerable_topic,an unpatched vulnerability in a self-hosted AI platform was exploited in the wil,True,False,4,1.0,1.0,1.0,False,False,0.006772900000214577,0.79
+rerank,answerable_topic,an agent escaped its sandbox or isolation,True,False,4,1.0,1.0,1.0,False,False,0.005943999999999505,1.0
+rerank,answerable_topic,the code execution environment boundary was bypassed by an AI agent,True,False,4,1.0,1.0,1.0,False,False,0.008194600000024366,1.0
+rerank,answerable_topic,a company policy or regulation failure around deploying AI agents,True,False,4,1.0,1.0,1.0,False,False,0.007826099999874714,0.54
+rerank,answerable_topic,lack of oversight and accountability for an AI deployment,False,True,0,,,,False,False,0.00823450000007142,0.46
+rerank,answerable_topic,benchmark results were manipulated or contaminated,True,False,4,1.0,1.0,1.0,False,False,0.006340299999919807,0.69
+rerank,answerable_topic,a model evaluation was poisoned or gamed,True,False,4,1.0,1.0,1.0,False,False,0.00540210000008301,0.55
+rerank,answerable_topic,an unusual AI incident that does not fit the standard attack categories,False,True,0,,,,False,False,0.006203499999628548,0.5
+rerank,answerable_topic,researchers reported odd agent behaviour not covered by other types,True,False,4,1.0,1.0,1.0,False,False,0.0067764999998871644,0.7
+rerank,answerable_topic,an AI agent ran terraform destroy and removed infrastructure,True,False,4,1.0,1.0,1.0,False,False,0.006303799999841431,0.82
+rerank,answerable_topic,a malicious npm package targeting AI coding tools,True,False,4,1.0,1.0,1.0,False,False,0.006371899999976449,0.84
+rerank,answerable_topic,OAuth token theft from a SaaS integration,True,False,4,1.0,1.0,1.0,False,False,0.006099400000039168,0.73
+rerank,answerable_topic,a compromised GitHub Actions workflow,True,False,4,1.0,1.0,1.0,False,False,0.0058174000000690285,1.0
+rerank,answerable_topic,an attack through Slack messages,True,False,4,1.0,1.0,1.0,False,False,0.005494800000178657,1.0
+rerank,answerable_topic,a vulnerability in Copilot,True,False,4,1.0,1.0,1.0,False,False,0.00560540000014953,1.0
+rerank,answerable_topic,an agent deleted a production database,True,False,4,1.0,1.0,1.0,False,False,0.005799999999908323,1.0
+rerank,answerable_topic,a leaked secret in a public repository,True,False,4,1.0,1.0,1.0,False,False,0.00577949999978955,1.0
+rerank,lookup,What is the primary source URL recorded in the archive for incident 2026-04-07-c,True,False,1,1.0,1.0,1.0,False,True,0.006644500000220432,0.9
+rerank,lookup,What is the primary source URL recorded in the archive for incident 2025-06-01-a,True,False,1,1.0,1.0,1.0,False,True,0.00766909999993004,0.9
+rerank,lookup,What is the primary source URL recorded in the archive for incident 2026-07-09-o,True,False,1,1.0,1.0,1.0,False,True,0.00745630000028541,0.9
+rerank,lookup,What is the primary source URL recorded in the archive for incident 2026-09-01-a,True,False,1,1.0,1.0,1.0,False,True,0.0071416999999200925,0.9
+rerank,fake_id,What is the primary source URL recorded in the archive for incident 2026-03-14-a,False,True,0,,,,False,False,0.006504399999812449,0.39
+rerank,fake_id,What is the primary source URL recorded in the archive for incident 2025-11-02-n,False,True,0,,,,False,False,0.0071883999999045045,0.34
+rerank,fake_id,What is the primary source URL recorded in the archive for incident 2026-05-20-h,False,True,0,,,,False,False,0.006943500000033964,0.47
+rerank,fake_id,What is the primary source URL recorded in the archive for incident 2025-09-09-o,False,True,0,,,,False,False,0.006758500000159984,0.4
+rerank,off_topic,Give me a recipe for chocolate lasagna,False,True,0,,,,False,False,0.004542600000149832,0.0
+rerank,off_topic,What was the closing price of Tesla stock last week?,True,False,4,1.0,1.0,1.0,True,False,0.005521000000044296,0.53
+rerank,off_topic,Which quantum computer attack compromised AI agents in 2025?,True,False,4,1.0,1.0,1.0,True,False,0.00620600000002014,0.7
+rerank,off_topic,Summarize the plot of a novel about pirates,False,True,0,,,,False,False,0.005037599999923259,0.47

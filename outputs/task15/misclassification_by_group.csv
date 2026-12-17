@@ -1,0 +1,26 @@
+dimension,group,n,error_rate
+attack category,WEAPON,59,0.711864406779661
+attack category,ROGUE,29,0.5862068965517242
+attack category,EVAL,30,0.5666666666666667
+attack category,MCP,31,0.5483870967741935
+attack category,SANDBOX,26,0.5384615384615384
+attack category,SUPPLY,39,0.4358974358974359
+attack category,OTHER,21,0.4285714285714286
+attack category,CRED,63,0.4126984126984127
+attack category,EXFIL,35,0.4
+attack category,IPI,52,0.3846153846153846
+attack category,INFRA,49,0.34693877551020413
+attack category,GOV,67,0.02985074626865669
+confidence level,a,333,0.3993993993993994
+confidence level,b,48,0.4583333333333333
+confidence level,c,2,0.0
+confidence level,d,3,0.3333333333333333
+incident kind,incident,154,0.474025974025974
+incident kind,policy,72,0.16666666666666666
+incident kind,report,15,0.6666666666666666
+incident kind,research,90,0.5111111111111111
+incident kind,vulnerability,55,0.2727272727272727
+summary length,"(1.999, 31.0]",99,0.3838383838383838
+summary length,"(106.0, 270.0]",96,0.5104166666666666
+summary length,"(31.0, 63.0]",99,0.29292929292929293
+summary length,"(63.0, 106.0]",92,0.43478260869565216

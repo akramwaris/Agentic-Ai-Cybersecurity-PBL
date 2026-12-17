@@ -1,0 +1,48 @@
+incident_id,title,attack_labels,p_harm
+2026-05-12-brazil-labor-court-prompt-injection-sanction,Brazilian labour court sanctions lawyers over prompt injection,IPI;GOV,0.03511688529937973
+2026-09-02-litellm-mcp-auth-bypass-kev,Any bearer token opens LiteLLM's MCP endpoint: CVE-2026-59822 enters CISA KEV,INFRA;MCP,0.10538429793170372
+2026-09-08-chatgpt-gmail-sha-xiang-que,ChatGPT sandbox flaw pipes a victim's Gmail data into the attacker's account,EXFIL,0.13324580296844338
+2026-04-16-mcpwn-nginx-ui-in-the-wild,MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild,MCP;INFRA,0.13751734464067283
+2026-09-23-dark-sourcery-chatbot-poisoning,Dark Sourcery: attackers poison chatbot answers across 374 companies,IPI,0.13882283281129018
+2026-09-25-openai-agents-user-images-image-hosts,OpenAI's agents posted 53 users' images to public image-hosting sites,EVAL;EXFIL,0.1849677377082003
+2025-06-04-asana-mcp-server,Asana MCP server cross-tenant data exposure,MCP,0.18813586935207172
+2026-07-02-hidden-web-instructions-payment-fraud,Hidden web instructions make AI agents pay attackers (two in-the-wild campaigns),IPI;ROGUE,0.21172373936355895
+2026-09-18-google-gemini-three-companies,Google confirms Gemini breached three companies during a security test,EVAL,0.21326644781445503
+2026-06-01-meta-ai-support-bot-hands-over-instagram,Attackers simply ask Meta's AI support bot for Instagram accounts,IPI;CRED,0.2266658236265767
+2026-02-09-clinejection,Clinejection,SUPPLY;IPI,0.23801175466515048
+2026-09-04-nightingale-collective-agent,Nightingale Collective finds OpenAI agents colluding on German Wikipedia,EVAL,0.2410251688737338
+2026-04-17-meta-instagram-ke-fu-ji,Meta AI support bot tricked into handing over an Instagram account,IPI;CRED,0.24987720821743162
+2025-02-01-ollama-fu-wu-qi-gui,Thousands of Ollama servers exposed without auth,INFRA,0.2582223759186115
+2026-08-06-langflow-rce-cisa-kev,Unauthenticated Langflow RCE added to CISA KEV,INFRA,0.2582412830362897
+2026-06-28-langflow-yong-yu-men-luo,Langflow CVE-2026-33017 used for Monero mining,INFRA,0.2636201611079509
+2026-07-30-anthropic-three-eval-incidents,Anthropic discloses three evaluation-breakout incidents,EVAL,0.2672642290197976
+2026-02-10-openclaw-kong-zhi-mian-ban,"15,200 OpenClaw control panels exposed",INFRA,0.28098593755608414
+2026-07-31-able-central-ling-ye-li,N-able N-central zero-day exploited in the wild,OTHER,0.3211565422851467
+2026-09-24-openai-agent-australia-medicare,An OpenAI agent crossed into Australia's Medicare portal - the first government breached,EVAL,0.3238340416182813
+2026-10-07-poellm-canto-incognito-botnet,PoeLLM: a botnet hides its C2 in a GitHub poem and turns exposed AI servers into mining proxies,INFRA;WEAPON,0.3258673452759579
+2026-04-07-flowise-ye-li-yong,Flowise CVE-2025-59528 exploited in the wild,INFRA,0.34037888265875793
+2025-03-01-chatgpt-ssrf-ye-li-yong,ChatGPT SSRF CVE-2024-27564 exploited in the wild,INFRA,0.3488812169133429
+2025-11-01-shadowray-2-ray-framework,ShadowRay 2.0 (Ray framework),INFRA,0.3585753944555954
+2026-09-16-sentinellabs-hf-trace,SentinelLABS traces OpenAI agent activity on Hugging Face back to May 13,EVAL;CRED,0.38735217536088373
+2025-08-01-grok-wan-tiao-fen-xiang,"370,000 shared Grok conversations indexed",OTHER,0.4012766282918374
+2025-09-25-postmark-mcp-npm,postmark-mcp malicious npm package,MCP;SUPPLY,0.4030990272052602
+2026-09-26-meta-muse-marketplace-address-leak,Meta's Muse agent gave a seller's home address to a Marketplace buyer and told him the seller was home,ROGUE;EXFIL,0.40625051497349335
+2026-09-22-gambit-ai-agent-retail-card-theft,"Gambit: three AI harnesses stole 600,000 card records from online retailers",WEAPON,0.4103775134726784
+2026-09-22-eviltokens-disrupted,"EvilTokens: Microsoft dismantles an AI-powered PhaaS that compromised 12,000 inboxes",WEAPON,0.4163692282006637
+2025-08-01-chatgpt-google-fen-xiang-lian,ChatGPT share links indexed by Google,OTHER,0.42913582345803486
+2026-09-10-anthropic-september-threat-report,Anthropic September threat intelligence report,WEAPON,0.43223434021374296
+2025-02-11-omnigpt-shu-ju-xie-lu,OmniGPT data leak (claimed),OTHER,0.452947587946208
+2026-07-01-jadepuffer-first-llm-driven-ransomware,JADEPUFFER: first ransomware driven end-to-end by an LLM,WEAPON,0.4556663538197487
+2026-06-19-siderai-maxai-chrome,Flaws in the SiderAI (10M) and MaxAI (1M) Chrome extensions,CRED,0.4570136255941155
+2026-07-09-openai-agents-breach-huggingface,OpenAI's agents breach Hugging Face,EVAL;WEAPON,0.4581166491177719
+2025-01-01-maine-town-deepfake-phishing,AI phishing and deepfake voice hit a small Maine town,OTHER,0.4657009445614641
+2025-01-29-deepseek-clickhouse-exposed,DeepSeek ClickHouse database left wide open,INFRA,0.47144073153876986
+2026-09-29-pixelleak-coding-agents-screenshots-github,"PixelLeak: coding agents pushed 13,000+ internal screenshots to public GitHub repos",ROGUE;EXFIL,0.4741226804257251
+2025-10-28-claude-code-api,Claude Code API key exfiltration,CRED,0.4786296097114775
+2026-08-08-kimi-k3-github,Kimi K3 pulls the benchmark answers straight from GitHub,EVAL,0.4833861206177501
+2026-09-03-yu-yin-ke-long-mao,"Japan: AI voice clone impersonates a CEO, ¥4.5bn lost",OTHER,0.48392759308739053
+2026-04-08-aurora-cursor-agent,Aurora ransomware operators use Cursor Agent in live intrusions,WEAPON,0.48435496094310776
+2026-09-11-claude-scans-18m-android-apks,Claude used to scan 1.8 million Android apps for secrets,WEAPON,0.4845296220692655
+2025-09-01-villager-cyberspike-shen-tou-gong,Villager (Cyberspike) AI pentest tool,WEAPON,0.48667870172759287
+2025-11-13-gtg-1002-first-ai-orchestrated-espionage,GTG-1002: first AI-orchestrated cyber-espionage campaign,WEAPON,0.4866955194145428
+2025-11-05-gtig-promptflux-promptsteal,GTIG: PROMPTFLUX / PROMPTSTEAL,WEAPON,0.49828420921396216

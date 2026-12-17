@@ -1,0 +1,5 @@
+mode,faithfulness,citation_valid,url_valid,halluc_rate_all,lookup_accuracy,trap_abstention,halluc_rate_traps,false_refusal,median_latency_s
+llm_alone,,,,,,,,,
+keyword,1.0,1.0,1.0,0.045454545454545456,1.0,0.75,0.25,0.05555555555555555,0.006083100000068953
+semantic,1.0,1.0,1.0,0.022727272727272728,1.0,0.875,0.125,0.25,0.005202849999704995
+rerank,1.0,1.0,1.0,0.045454545454545456,1.0,0.75,0.25,0.1111111111111111,0.0066300500000124885

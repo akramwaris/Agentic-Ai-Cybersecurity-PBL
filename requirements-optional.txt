@@ -1,0 +1,11 @@
+# Optional packages that the assignment asks for. Tasks 05, 06, 07 and 10 use them automatically when they are installed.
+# Install into a Python 3.12 virtual environment (some of these have no wheels for Python 3.14 yet):
+#   py -3.12 -m venv .venv ; .venv\Scripts\activate ; pip install -r requirements.txt -r requirements-optional.txt
+statsmodels
+prophet
+xgboost
+sentence-transformers
+faiss-cpu
+spacy
+umap-learn
+wordcloud

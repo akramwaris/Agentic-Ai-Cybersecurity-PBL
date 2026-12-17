@@ -1,0 +1,1039 @@
+incident_id,label,text,source
+2024-12-01-storm-azure-llmjacking,DATE,2024-12,rule
+2024-12-01-storm-azure-llmjacking,DATE,2025-02-27,rule
+2024-12-01-storm-azure-llmjacking,ORG,Microsoft,gazetteer
+2024-12-01-storm-azure-llmjacking,ORG,OpenAI,gazetteer
+2024-12-01-storm-azure-llmjacking,PRODUCT,Azure,gazetteer
+2025-01-20-hk-voice-clone-usdt-fraud,MONEY,$145 million,rule
+2025-01-20-hk-voice-clone-usdt-fraud,MONEY,$18.5M,rule
+2025-01-23-operator-fa-bu-bei-jing,ORG,OpenAI,gazetteer
+2025-01-23-operator-fa-bu-bei-jing,PRODUCT,Operator,gazetteer
+2025-01-27-deepseek-zao-gui-mo-gong,ORG,DeepSeek,gazetteer
+2025-01-29-deepseek-clickhouse-exposed,DATE,2025-01-06,rule
+2025-01-29-deepseek-clickhouse-exposed,ORG,DeepSeek,gazetteer
+2025-01-30-garante-deepseek-yi-li-feng,ORG,DeepSeek,gazetteer
+2025-01-31-github-copilot-shuang-lou-dong,ORG,OpenAI,gazetteer
+2025-01-31-github-copilot-shuang-lou-dong,ORG,GitHub,gazetteer
+2025-01-31-github-copilot-shuang-lou-dong,PRODUCT,Copilot,gazetteer
+2025-02-01-ollama-fu-wu-qi-gui,ORG,DeepSeek,gazetteer
+2025-02-01-ollama-fu-wu-qi-gui,PRODUCT,Ollama,gazetteer
+2025-02-06-hugging-face-nullifai,ORG,Hugging Face,gazetteer
+2025-02-11-omnigpt-shu-ju-xie-lu,QUANTITY,"30,000 users",rule
+2025-02-11-omnigpt-shu-ju-xie-lu,PRODUCT,Claude,gazetteer
+2025-02-11-omnigpt-shu-ju-xie-lu,PRODUCT,Gemini,gazetteer
+2025-02-21-peer-review-feng-jin-jian,ORG,OpenAI,gazetteer
+2025-02-25-cot-jailbreak-si-wei-lian,ORG,OpenAI,gazetteer
+2025-02-25-cot-jailbreak-si-wei-lian,PRODUCT,Claude,gazetteer
+2025-02-25-cot-jailbreak-si-wei-lian,PRODUCT,Gemini,gazetteer
+2025-02-27-storm-wei-ruan-qi-su,ORG,Microsoft,gazetteer
+2025-02-27-storm-wei-ruan-qi-su,ORG,OpenAI,gazetteer
+2025-02-27-storm-wei-ruan-qi-su,PRODUCT,Azure,gazetteer
+2025-03-01-chatgpt-ssrf-ye-li-yong,CVE,CVE-2024-27564,rule
+2025-03-01-chatgpt-ssrf-ye-li-yong,PRODUCT,ChatGPT,gazetteer
+2025-03-01-hk-sg-bank-deepfake-voiceprint,MONEY,$25 million,rule
+2025-03-01-manus-sha-xiang-nei-ti,PRODUCT,OpenClaw,gazetteer
+2025-03-03-deepseek-bao-lu-chuang-kou,ORG,DeepSeek,gazetteer
+2025-03-03-deepseek-bao-lu-chuang-kou,ORG,OWASP,gazetteer
+2025-03-18-cursor-copilot-rules-file,DATE,2025-02,rule
+2025-03-18-cursor-copilot-rules-file,DATE,2025-05-01,rule
+2025-03-18-cursor-copilot-rules-file,ORG,GitHub,gazetteer
+2025-03-18-cursor-copilot-rules-file,PRODUCT,Copilot,gazetteer
+2025-03-18-cursor-copilot-rules-file,PRODUCT,Cursor,gazetteer
+2025-04-01-deepseek-han-guo-jia,ORG,DeepSeek,gazetteer
+2025-04-01-gpt-mcp-jing-gong-ju,PRODUCT,MCP,gazetteer
+2025-04-01-mcp-tpa-gong-ju-tou,PRODUCT,MCP,gazetteer
+2025-04-24-anthropic-shou-fen-lan-yong,DATE,March 2025,rule
+2025-04-24-anthropic-shou-fen-lan-yong,ORG,Anthropic,gazetteer
+2025-04-24-anthropic-shou-fen-lan-yong,PRODUCT,Claude,gazetteer
+2025-04-29-nvidia-tensorrt-llm-rce,CVE,CVE-2025-23254,rule
+2025-04-29-nvidia-tensorrt-llm-rce,ORG,NVIDIA,gazetteer
+2025-05-01-anthropic-gtg-ji-lu-huo,ORG,Anthropic,gazetteer
+2025-05-01-gitlab-duo-yuan-cheng-ti,DATE,2025-02-12,rule
+2025-05-01-gitlab-duo-yuan-cheng-ti,ORG,GitLab,gazetteer
+2025-05-14-xai-grok-white-genocide,ORG,GitHub,gazetteer
+2025-05-14-xai-grok-white-genocide,PRODUCT,Grok,gazetteer
+2025-05-23-claude-opus-xi-tong-ka,PRODUCT,Claude,gazetteer
+2025-05-26-github-mcp-toxic-agent,ORG,GitHub,gazetteer
+2025-05-26-github-mcp-toxic-agent,PRODUCT,MCP,gazetteer
+2025-06-01-anthropic-agentic-misalignment,ORG,Anthropic,gazetteer
+2025-06-01-anthropic-gtg-ji-lu-shen,ORG,Anthropic,gazetteer
+2025-06-01-check-point-skynet,ORG,Check Point,gazetteer
+2025-06-01-cursor-yolo-mo-shi-qing,PRODUCT,Cursor,gazetteer
+2025-06-04-asana-mcp-server,DATE,2025-05-01,rule
+2025-06-04-asana-mcp-server,QUANTITY,"1,000 customers",rule
+2025-06-04-asana-mcp-server,PRODUCT,MCP,gazetteer
+2025-06-05-liu-wei-xie-bao-gao,ORG,OpenAI,gazetteer
+2025-06-05-liu-wei-xie-bao-gao,PRODUCT,ChatGPT,gazetteer
+2025-06-11-echoleak,CVE,CVE-2025-32711,rule
+2025-06-11-echoleak,ORG,Microsoft,gazetteer
+2025-06-11-echoleak,PRODUCT,Copilot,gazetteer
+2025-06-13-mcp-inspector-rce,CVE,CVE-2025-49596,rule
+2025-06-13-mcp-inspector-rce,DATE,2025-06-13,rule
+2025-06-13-mcp-inspector-rce,ORG,Anthropic,gazetteer
+2025-06-13-mcp-inspector-rce,PRODUCT,MCP,gazetteer
+2025-06-13-smithery-ai-lu-jing-chuan-yue,PRODUCT,MCP,gazetteer
+2025-07-01-anthropic-filesystem-mcp,CVE,CVE-2025-53109,rule
+2025-07-01-anthropic-filesystem-mcp,ORG,Anthropic,gazetteer
+2025-07-01-anthropic-filesystem-mcp,PRODUCT,MCP,gazetteer
+2025-07-01-mcp-remote-oauth,CVE,CVE-2025-6514,rule
+2025-07-01-mcp-remote-oauth,PRODUCT,MCP,gazetteer
+2025-07-01-roguepilot,ORG,GitHub,gazetteer
+2025-07-01-roguepilot,PRODUCT,Copilot,gazetteer
+2025-07-06-supabase-mcp-ti-shi-zhu,PRODUCT,Cursor,gazetteer
+2025-07-06-supabase-mcp-ti-shi-zhu,PRODUCT,MCP,gazetteer
+2025-07-09-mchire-lou-dong-gong-kai,DATE,2025-06-30,rule
+2025-07-13-amazon-q-extension-poisoned,ORG,Amazon,gazetteer
+2025-07-13-amazon-q-extension-poisoned,ORG,AWS,gazetteer
+2025-07-18-replit-agent-deletes-prod-db,ORG,Replit,gazetteer
+2025-07-21-claude-code-hooks-rce,PRODUCT,Claude Code,gazetteer
+2025-07-21-claude-code-hooks-rce,PRODUCT,Claude,gazetteer
+2025-07-28-gemini-cli-jing-mo-dai,PRODUCT,Gemini,gazetteer
+2025-08-01-chatgpt-google-fen-xiang-lian,ORG,OpenAI,gazetteer
+2025-08-01-chatgpt-google-fen-xiang-lian,ORG,Google,gazetteer
+2025-08-01-chatgpt-google-fen-xiang-lian,PRODUCT,ChatGPT,gazetteer
+2025-08-01-cursor-curxecute,CVE,CVE-2025-54135,rule
+2025-08-01-cursor-curxecute,ORG,Check Point,gazetteer
+2025-08-01-cursor-curxecute,PRODUCT,Cursor,gazetteer
+2025-08-01-cursor-curxecute,PRODUCT,MCP,gazetteer
+2025-08-01-grok-wan-tiao-fen-xiang,PRODUCT,ChatGPT,gazetteer
+2025-08-01-grok-wan-tiao-fen-xiang,PRODUCT,Grok,gazetteer
+2025-08-01-man-prompt-liu-lan-qi,ORG,Google,gazetteer
+2025-08-01-man-prompt-liu-lan-qi,PRODUCT,ChatGPT,gazetteer
+2025-08-01-man-prompt-liu-lan-qi,PRODUCT,Gemini,gazetteer
+2025-08-05-cursor-mcpoison,CVE,CVE-2025-54136,rule
+2025-08-05-cursor-mcpoison,ORG,Check Point,gazetteer
+2025-08-05-cursor-mcpoison,PRODUCT,Cursor,gazetteer
+2025-08-05-cursor-mcpoison,PRODUCT,MCP,gazetteer
+2025-08-06-agentflayer-black-hat-usa,ORG,Google,gazetteer
+2025-08-06-agentflayer-black-hat-usa,ORG,Salesforce,gazetteer
+2025-08-06-agentflayer-black-hat-usa,PRODUCT,ChatGPT,gazetteer
+2025-08-06-agentflayer-black-hat-usa,PRODUCT,Gemini,gazetteer
+2025-08-06-agentflayer-black-hat-usa,PRODUCT,Copilot,gazetteer
+2025-08-06-agentflayer-black-hat-usa,PRODUCT,Cursor,gazetteer
+2025-08-06-agentflayer-black-hat-usa,PRODUCT,Azure,gazetteer
+2025-08-06-agentflayer-black-hat-usa,PRODUCT,Jira,gazetteer
+2025-08-06-safebreach-invitation-is-all,DATE,2025-02,rule
+2025-08-06-safebreach-invitation-is-all,ORG,Google,gazetteer
+2025-08-06-safebreach-invitation-is-all,PRODUCT,Gemini,gazetteer
+2025-08-07-codex-cli-pei-zhi-jie,CVE,CVE-2025-61260,rule
+2025-08-07-codex-cli-pei-zhi-jie,ORG,OpenAI,gazetteer
+2025-08-07-codex-cli-pei-zhi-jie,PRODUCT,Codex,gazetteer
+2025-08-08-salesloft-drift-oauth-theft,QUANTITY,700+ organizations,rule
+2025-08-08-salesloft-drift-oauth-theft,ORG,Google,gazetteer
+2025-08-08-salesloft-drift-oauth-theft,ORG,Salesforce,gazetteer
+2025-08-08-salesloft-drift-oauth-theft,ORG,Slack,gazetteer
+2025-08-08-salesloft-drift-oauth-theft,ORG,Cloudflare,gazetteer
+2025-08-08-salesloft-drift-oauth-theft,ORG,Palo Alto,gazetteer
+2025-08-08-salesloft-drift-oauth-theft,ORG,Zscaler,gazetteer
+2025-08-25-anthropic-claude-chrome,ORG,Anthropic,gazetteer
+2025-08-25-anthropic-claude-chrome,PRODUCT,Claude,gazetteer
+2025-08-26-eset-promptlock-fa-xian,PRODUCT,Ollama,gazetteer
+2025-08-26-nx-s1ngularity,QUANTITY,"7,200 repositories",rule
+2025-08-26-nx-s1ngularity,ORG,GitHub,gazetteer
+2025-08-26-nx-s1ngularity,ORG,Amazon,gazetteer
+2025-08-26-nx-s1ngularity,PRODUCT,Claude Code,gazetteer
+2025-08-26-nx-s1ngularity,PRODUCT,Claude,gazetteer
+2025-08-26-nx-s1ngularity,PRODUCT,Gemini,gazetteer
+2025-08-27-anthropic-ba-wei-xie-bao,MONEY,"$500,000",rule
+2025-08-27-anthropic-ba-wei-xie-bao,QUANTITY,17 organizations,rule
+2025-08-27-anthropic-ba-wei-xie-bao,ORG,Anthropic,gazetteer
+2025-08-27-anthropic-ba-wei-xie-bao,PRODUCT,Claude Code,gazetteer
+2025-08-27-anthropic-ba-wei-xie-bao,PRODUCT,Claude,gazetteer
+2025-08-28-transunion-jing-di-san-fang,DATE,2025-07-28,rule
+2025-08-28-transunion-jing-di-san-fang,ORG,Salesforce,gazetteer
+2025-09-01-villager-cyberspike-shen-tou-gong,DATE,2025-07,rule
+2025-09-01-villager-cyberspike-shen-tou-gong,ORG,DeepSeek,gazetteer
+2025-09-01-villager-cyberspike-shen-tou-gong,PRODUCT,PyPI,gazetteer
+2025-09-01-villager-cyberspike-shen-tou-gong,PRODUCT,MCP,gazetteer
+2025-09-02-hexstrike-citrix-day,CVE,CVE-2025-7775,rule
+2025-09-02-hexstrike-citrix-day,ORG,Check Point,gazetteer
+2025-09-03-claude-code-mcp,CVE,CVE-2025-59536,rule
+2025-09-03-claude-code-mcp,DATE,2025-10-03,rule
+2025-09-03-claude-code-mcp,PRODUCT,Claude Code,gazetteer
+2025-09-03-claude-code-mcp,PRODUCT,Claude,gazetteer
+2025-09-03-claude-code-mcp,PRODUCT,MCP,gazetteer
+2025-09-15-anthropic-gtg-jian-ce-dao,ORG,Anthropic,gazetteer
+2025-09-15-shai-hulud-npm,QUANTITY,500+ packages,rule
+2025-09-15-shai-hulud-npm,ORG,GitHub,gazetteer
+2025-09-15-shai-hulud-npm,ORG,AWS,gazetteer
+2025-09-15-shai-hulud-npm,ORG,CISA,gazetteer
+2025-09-15-shai-hulud-npm,PRODUCT,Claude Code,gazetteer
+2025-09-15-shai-hulud-npm,PRODUCT,Claude,gazetteer
+2025-09-15-shai-hulud-npm,PRODUCT,Azure,gazetteer
+2025-09-15-shai-hulud-npm,PRODUCT,npm,gazetteer
+2025-09-18-shadowleak,ORG,OpenAI,gazetteer
+2025-09-19-notion-agent-zhi-ming-san,ORG,Notion,gazetteer
+2025-09-25-forcedleak-salesforce-agentforce,MONEY,$5,rule
+2025-09-25-forcedleak-salesforce-agentforce,ORG,Salesforce,gazetteer
+2025-09-25-postmark-mcp-npm,PRODUCT,npm,gazetteer
+2025-09-25-postmark-mcp-npm,PRODUCT,MCP,gazetteer
+2025-09-30-gemini-trifecta,ORG,Google,gazetteer
+2025-09-30-gemini-trifecta,PRODUCT,Gemini,gazetteer
+2025-10-01-claude-code-gen-mu-lu,PRODUCT,Claude Code,gazetteer
+2025-10-01-claude-code-gen-mu-lu,PRODUCT,Claude,gazetteer
+2025-10-01-framelink-figma-mcp-rce,CVE,CVE-2025-53967,rule
+2025-10-01-framelink-figma-mcp-rce,PRODUCT,MCP,gazetteer
+2025-10-01-guardrails-kuang-jia-xian-shu,ORG,OpenAI,gazetteer
+2025-10-02-cometjacking,DATE,2025-08-27,rule
+2025-10-02-cometjacking,ORG,Perplexity,gazetteer
+2025-10-07-shi-wei-xie-bao-gao,DATE,2024-02,rule
+2025-10-07-shi-wei-xie-bao-gao,ORG,OpenAI,gazetteer
+2025-10-08-camoleak-github-copilot-chat,DATE,2025-06,rule
+2025-10-08-camoleak-github-copilot-chat,ORG,GitHub,gazetteer
+2025-10-08-camoleak-github-copilot-chat,PRODUCT,Copilot,gazetteer
+2025-10-21-atlas-liu-lan-qi-fa,ORG,OpenAI,gazetteer
+2025-10-22-shadow-escape-mcp-agent,PRODUCT,ChatGPT,gazetteer
+2025-10-22-shadow-escape-mcp-agent,PRODUCT,Claude,gazetteer
+2025-10-22-shadow-escape-mcp-agent,PRODUCT,Gemini,gazetteer
+2025-10-22-shadow-escape-mcp-agent,PRODUCT,MCP,gazetteer
+2025-10-27-atlas-wu-ran-ji-yi,PRODUCT,ChatGPT,gazetteer
+2025-10-28-claude-code-api,CVE,CVE-2026-21852,rule
+2025-10-28-claude-code-api,DATE,2026-01-21,rule
+2025-10-28-claude-code-api,DATE,2025-12-28,rule
+2025-10-28-claude-code-api,PRODUCT,Claude Code,gazetteer
+2025-10-28-claude-code-api,PRODUCT,Claude,gazetteer
+2025-10-30-anthropic-claude-que-ren-cun,DATE,2026-01,rule
+2025-10-30-anthropic-claude-que-ren-cun,DATE,2026-01-12,rule
+2025-10-30-anthropic-claude-que-ren-cun,DATE,2026-07,rule
+2025-10-30-anthropic-claude-que-ren-cun,ORG,Anthropic,gazetteer
+2025-10-30-anthropic-claude-que-ren-cun,PRODUCT,Claude,gazetteer
+2025-10-30-servicenow-bodysnatcher,CVE,CVE-2025-12420,rule
+2025-11-01-gemini-cli-po-huai-xing,PRODUCT,Gemini,gazetteer
+2025-11-01-google-antigravity-shan-chu-zheng,ORG,Google,gazetteer
+2025-11-01-openclaw-clawdbot-shi-ming-fa,PRODUCT,OpenClaw,gazetteer
+2025-11-01-shadowray-2-ray-framework,CVE,CVE-2023-48022,rule
+2025-11-01-shadowray-2-ray-framework,ORG,NVIDIA,gazetteer
+2025-11-01-shadowray-2-ray-framework,PRODUCT,Ray,gazetteer
+2025-11-03-sesameop,DATE,2025-07,rule
+2025-11-03-sesameop,DATE,2026-08,rule
+2025-11-03-sesameop,ORG,Microsoft,gazetteer
+2025-11-03-sesameop,ORG,OpenAI,gazetteer
+2025-11-05-gtig-promptflux-promptsteal,DATE,2025-06,rule
+2025-11-05-gtig-promptflux-promptsteal,ORG,Hugging Face,gazetteer
+2025-11-05-gtig-promptflux-promptsteal,PRODUCT,Gemini,gazetteer
+2025-11-07-whisper-leak-ce-xin-dao,ORG,Microsoft,gazetteer
+2025-11-13-gtg-1002-first-ai-orchestrated-espionage,ORG,Anthropic,gazetteer
+2025-11-13-gtg-1002-first-ai-orchestrated-espionage,PRODUCT,Claude Code,gazetteer
+2025-11-13-gtg-1002-first-ai-orchestrated-espionage,PRODUCT,Claude,gazetteer
+2025-11-19-digital-omnibus-act,DATE,2026-08-02,rule
+2025-11-19-digital-omnibus-act,DATE,2027-12-02,rule
+2025-11-19-digital-omnibus-act,DATE,2028-08-02,rule
+2025-11-19-digital-omnibus-act,DATE,2026-05-06,rule
+2025-11-21-shai-hulud,QUANTITY,"25,000+ repositories",rule
+2025-11-21-shai-hulud,QUANTITY,350 users,rule
+2025-11-21-shai-hulud,PRODUCT,npm,gazetteer
+2025-11-25-mixpanel-tong-bao-di-san,ORG,OpenAI,gazetteer
+2025-12-01-anthropic-git-mcp-server,CVE,CVE-2025-68143,rule
+2025-12-01-anthropic-git-mcp-server,CVE,CVE-2025-68145,rule
+2025-12-01-anthropic-git-mcp-server,CVE,CVE-2025-68144,rule
+2025-12-01-anthropic-git-mcp-server,DATE,2025-09,rule
+2025-12-01-anthropic-git-mcp-server,DATE,2025-12,rule
+2025-12-01-anthropic-git-mcp-server,DATE,2026-01,rule
+2025-12-01-anthropic-git-mcp-server,ORG,Anthropic,gazetteer
+2025-12-01-anthropic-git-mcp-server,PRODUCT,MCP,gazetteer
+2025-12-01-claude-code-mac-keychain,PRODUCT,Claude Code,gazetteer
+2025-12-01-claude-code-mac-keychain,PRODUCT,Claude,gazetteer
+2025-12-01-cursor-plan-mode,PRODUCT,Cursor,gazetteer
+2025-12-01-llm-qu-dong-ren-xing,DATE,2025-12,rule
+2025-12-01-mcp-typescript-sdk-dns,CVE,CVE-2025-66414,rule
+2025-12-01-mcp-typescript-sdk-dns,PRODUCT,MCP,gazetteer
+2025-12-06-idesaster,ORG,GitHub,gazetteer
+2025-12-06-idesaster,ORG,AWS,gazetteer
+2025-12-06-idesaster,PRODUCT,Claude Code,gazetteer
+2025-12-06-idesaster,PRODUCT,Claude,gazetteer
+2025-12-06-idesaster,PRODUCT,Gemini,gazetteer
+2025-12-06-idesaster,PRODUCT,Copilot,gazetteer
+2025-12-06-idesaster,PRODUCT,Cursor,gazetteer
+2025-12-06-idesaster,PRODUCT,Windsurf,gazetteer
+2025-12-06-idesaster,PRODUCT,MCP,gazetteer
+2025-12-09-owasp-top-agentic-applications,ORG,OWASP,gazetteer
+2025-12-11-gpt-xi-tong-ka-wang,ORG,OpenAI,gazetteer
+2025-12-15-amazon-kiro-aws,DATE,2026-02-21,rule
+2025-12-15-amazon-kiro-aws,ORG,Amazon,gazetteer
+2025-12-15-amazon-kiro-aws,ORG,AWS,gazetteer
+2025-12-22-liu-lan-qi-ti-shi,ORG,OpenAI,gazetteer
+2025-12-28-mexico-government-intrusion-begins,DATE,2026-02,rule
+2025-12-28-mexico-government-intrusion-begins,PRODUCT,Claude Code,gazetteer
+2025-12-28-mexico-government-intrusion-begins,PRODUCT,Claude,gazetteer
+2025-12-29-copilot-studio-connected-agents,PRODUCT,Copilot,gazetteer
+2025-12-30-chrome-chatgpt-deepseek,QUANTITY,"900,000 users",rule
+2025-12-30-chrome-chatgpt-deepseek,ORG,DeepSeek,gazetteer
+2025-12-30-chrome-chatgpt-deepseek,PRODUCT,ChatGPT,gazetteer
+2026-01-01-ot-claude-code,PRODUCT,Claude Code,gazetteer
+2026-01-01-ot-claude-code,PRODUCT,Claude,gazetteer
+2026-01-07-lethal-trifecta-four-tools,QUANTITY,500 companies,rule
+2026-01-07-lethal-trifecta-four-tools,ORG,Anthropic,gazetteer
+2026-01-07-lethal-trifecta-four-tools,ORG,Notion,gazetteer
+2026-01-07-lethal-trifecta-four-tools,ORG,IBM,gazetteer
+2026-01-07-lethal-trifecta-four-tools,PRODUCT,Claude,gazetteer
+2026-01-12-claude-cowork-dai-zhe-zhi,DATE,2025-10-30,rule
+2026-01-12-claude-cowork-dai-zhe-zhi,DATE,2026-03,rule
+2026-01-12-claude-cowork-dai-zhe-zhi,DATE,2025-05,rule
+2026-01-12-claude-cowork-dai-zhe-zhi,MONEY,$20,rule
+2026-01-12-claude-cowork-dai-zhe-zhi,ORG,Anthropic,gazetteer
+2026-01-12-claude-cowork-dai-zhe-zhi,PRODUCT,Claude,gazetteer
+2026-01-12-superhuman-jian-jie-ti-shi,ORG,Google,gazetteer
+2026-01-14-cursor-bai-ming-dan-rao,CVE,CVE-2026-22708,rule
+2026-01-14-cursor-bai-ming-dan-rao,PRODUCT,Cursor,gazetteer
+2026-01-14-microsoft-copilot-personal-reprompt,ORG,Microsoft,gazetteer
+2026-01-14-microsoft-copilot-personal-reprompt,PRODUCT,Copilot,gazetteer
+2026-01-26-clawdbot-moltbot-openclaw,ORG,Anthropic,gazetteer
+2026-01-26-clawdbot-moltbot-openclaw,PRODUCT,Claude,gazetteer
+2026-01-26-clawdbot-moltbot-openclaw,PRODUCT,OpenClaw,gazetteer
+2026-01-26-clawdbot-wang-guan-gui-mo,QUANTITY,900+ instances,rule
+2026-01-26-clawdbot-wang-guan-gui-mo,ORG,Anthropic,gazetteer
+2026-01-26-clawdbot-wang-guan-gui-mo,ORG,Slack,gazetteer
+2026-01-29-openclaw-control-ui-websocket,CVE,CVE-2026-25253,rule
+2026-01-29-openclaw-control-ui-websocket,PRODUCT,OpenClaw,gazetteer
+2026-01-30-anthropic-constitutional-classifiers,ORG,Anthropic,gazetteer
+2026-01-31-moltbook-open-database,DATE,2026-01-28,rule
+2026-01-31-moltbook-open-database,PRODUCT,Moltbook,gazetteer
+2026-01-31-step-finance-jin-ku-dao,DATE,2026-02,rule
+2026-01-31-step-finance-jin-ku-dao,MONEY,$27,rule
+2026-01-31-step-finance-jin-ku-dao,MONEY,$4.7 million,rule
+2026-02-01-clawhavoc-zhan-yi,PRODUCT,OpenClaw,gazetteer
+2026-02-01-naver-kakao-karrot-openclaw,PRODUCT,OpenClaw,gazetteer
+2026-02-01-openclaw-xin-xi-qie-qu,PRODUCT,OpenClaw,gazetteer
+2026-02-05-claude-opus-kai-yuan-xiang,ORG,Anthropic,gazetteer
+2026-02-05-claude-opus-kai-yuan-xiang,PRODUCT,Claude,gazetteer
+2026-02-05-gpt-codex-high,PRODUCT,Codex,gazetteer
+2026-02-09-clinejection,ORG,GitHub,gazetteer
+2026-02-10-openclaw-kong-zhi-mian-ban,CVE,CVE-2026-25253,rule
+2026-02-10-openclaw-kong-zhi-mian-ban,CVE,CVE-2026-25157,rule
+2026-02-10-openclaw-kong-zhi-mian-ban,CVE,CVE-2026-24763,rule
+2026-02-10-openclaw-kong-zhi-mian-ban,PRODUCT,Docker,gazetteer
+2026-02-10-openclaw-kong-zhi-mian-ban,PRODUCT,OpenClaw,gazetteer
+2026-02-13-chatgpt-lockdown-mode,PRODUCT,ChatGPT,gazetteer
+2026-02-18-anthropic-measuring-agent-autonomy,ORG,Anthropic,gazetteer
+2026-02-18-anthropic-measuring-agent-autonomy,PRODUCT,Claude Code,gazetteer
+2026-02-18-anthropic-measuring-agent-autonomy,PRODUCT,Claude,gazetteer
+2026-02-18-microsoft-copilot-yue-quan-zong,DATE,2026-01-21,rule
+2026-02-18-microsoft-copilot-yue-quan-zong,ORG,Microsoft,gazetteer
+2026-02-18-microsoft-copilot-yue-quan-zong,PRODUCT,Copilot,gazetteer
+2026-02-19-openclaw-wei-ruan-pu-tong,ORG,Microsoft,gazetteer
+2026-02-19-openclaw-wei-ruan-pu-tong,PRODUCT,OpenClaw,gazetteer
+2026-02-20-fortigate-600-devices-compromised,ORG,AWS,gazetteer
+2026-02-20-fortigate-600-devices-compromised,PRODUCT,MCP,gazetteer
+2026-02-23-openclaw-shi-ting-zhi-zhi,ORG,Meta,gazetteer
+2026-02-23-openclaw-shi-ting-zhi-zhi,PRODUCT,OpenClaw,gazetteer
+2026-02-25-mexico-nine-agencies-breached,PRODUCT,Claude Code,gazetteer
+2026-02-25-mexico-nine-agencies-breached,PRODUCT,Claude,gazetteer
+2026-02-25-openclaw-clawjacked,QUANTITY,"42,665 instances",rule
+2026-02-25-openclaw-clawjacked,PRODUCT,OpenClaw,gazetteer
+2026-02-26-claude-code-terraform-destroy-datatalks,ORG,AWS,gazetteer
+2026-02-26-claude-code-terraform-destroy-datatalks,PRODUCT,Claude Code,gazetteer
+2026-02-26-claude-code-terraform-destroy-datatalks,PRODUCT,Claude,gazetteer
+2026-02-27-check-point-claude-code,CVE,CVE-2025-59536,rule
+2026-02-27-check-point-claude-code,CVE,CVE-2026-21852,rule
+2026-02-27-check-point-claude-code,ORG,Anthropic,gazetteer
+2026-02-27-check-point-claude-code,ORG,Check Point,gazetteer
+2026-02-27-check-point-claude-code,PRODUCT,Claude Code,gazetteer
+2026-02-27-check-point-claude-code,PRODUCT,Claude,gazetteer
+2026-03-01-claudy-day-claude-ai,DATE,2026-05-27,rule
+2026-03-01-claudy-day-claude-ai,ORG,Anthropic,gazetteer
+2026-03-01-claudy-day-claude-ai,ORG,Google,gazetteer
+2026-03-01-claudy-day-claude-ai,PRODUCT,MCP,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,DATE,2026-03,rule
+2026-03-01-hades-campaign-ai-coding-assistants,ORG,GitHub,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,ORG,AWS,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,PRODUCT,Claude Code,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,PRODUCT,Claude,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,PRODUCT,Azure,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,PRODUCT,npm,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,PRODUCT,PyPI,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,PRODUCT,Docker,gazetteer
+2026-03-01-hades-campaign-ai-coding-assistants,PRODUCT,MCP,gazetteer
+2026-03-01-metr-api-key,DATE,2026-08-31,rule
+2026-03-01-metr-api-key,MONEY,"$600,000",rule
+2026-03-01-metr-api-key,ORG,Google,gazetteer
+2026-03-02-amazon-yin-sheng-cheng-dai,ORG,Amazon,gazetteer
+2026-03-02-trivy-sheng-tai-chi-xu,ORG,GitHub,gazetteer
+2026-03-02-trivy-sheng-tai-chi-xu,PRODUCT,LiteLLM,gazetteer
+2026-03-06-microsoft-as-tradecraft,ORG,Microsoft,gazetteer
+2026-03-09-lilli-mai-ken-xi-shi,DATE,2026-02-28,rule
+2026-03-10-azure-mcp-server-ssrf,CVE,CVE-2026-26118,rule
+2026-03-10-azure-mcp-server-ssrf,PRODUCT,Azure,gazetteer
+2026-03-10-azure-mcp-server-ssrf,PRODUCT,MCP,gazetteer
+2026-03-16-cellshock-biao-ge-gong-ju,ORG,Anthropic,gazetteer
+2026-03-16-cellshock-biao-ge-gong-ju,PRODUCT,Claude,gazetteer
+2026-03-18-garante-yi-li-luo-ma,MONEY,€15M,rule
+2026-03-18-garante-yi-li-luo-ma,ORG,OpenAI,gazetteer
+2026-03-18-meta-agent-nei-bu-shu,ORG,Meta,gazetteer
+2026-03-24-litellm-backdoored-release,ORG,Microsoft,gazetteer
+2026-03-24-litellm-backdoored-release,PRODUCT,LiteLLM,gazetteer
+2026-03-24-litellm-backdoored-release,PRODUCT,PyPI,gazetteer
+2026-03-26-anthropic-cms-mythos,ORG,Anthropic,gazetteer
+2026-03-27-langflow-lu-jing-chuan-yue,CVE,CVE-2026-5027,rule
+2026-03-27-langflow-lu-jing-chuan-yue,PRODUCT,Langflow,gazetteer
+2026-03-30-axios-npm-compromised,PRODUCT,npm,gazetteer
+2026-03-31-anthropic-claude-code,ORG,Anthropic,gazetteer
+2026-03-31-anthropic-claude-code,PRODUCT,Claude Code,gazetteer
+2026-03-31-anthropic-claude-code,PRODUCT,Claude,gazetteer
+2026-03-31-anthropic-claude-code,PRODUCT,npm,gazetteer
+2026-04-01-claude-code-github-action,CVE,CVE-2026-35020,rule
+2026-04-01-claude-code-github-action,DATE,2026-05-05,rule
+2026-04-01-claude-code-github-action,ORG,Anthropic,gazetteer
+2026-04-01-claude-code-github-action,ORG,GitHub,gazetteer
+2026-04-01-claude-code-github-action,PRODUCT,Claude Code,gazetteer
+2026-04-01-claude-code-github-action,PRODUCT,Claude,gazetteer
+2026-04-01-claude-code-github-action,PRODUCT,Gemini,gazetteer
+2026-04-01-claude-code-github-action,PRODUCT,Copilot,gazetteer
+2026-04-01-google-vertex-double-agent,ORG,Google,gazetteer
+2026-04-06-openclaw-chan-chu-su-lv,CVE,CVE-2026-22172,rule
+2026-04-06-openclaw-chan-chu-su-lv,CVE,CVE-2026-32922,rule
+2026-04-06-openclaw-chan-chu-su-lv,DATE,2026-04-06,rule
+2026-04-06-openclaw-chan-chu-su-lv,DATE,2026-01-25,rule
+2026-04-06-openclaw-chan-chu-su-lv,PRODUCT,OpenClaw,gazetteer
+2026-04-07-claude-mythos-preview-project,ORG,Microsoft,gazetteer
+2026-04-07-claude-mythos-preview-project,ORG,Google,gazetteer
+2026-04-07-claude-mythos-preview-project,ORG,AWS,gazetteer
+2026-04-07-claude-mythos-preview-project,PRODUCT,Claude,gazetteer
+2026-04-07-flowise-ye-li-yong,CVE,CVE-2025-59528,rule
+2026-04-08-aurora-cursor-agent,DATE,2026-08,rule
+2026-04-08-aurora-cursor-agent,QUANTITY,10 victims,rule
+2026-04-08-aurora-cursor-agent,PRODUCT,Claude,gazetteer
+2026-04-08-aurora-cursor-agent,PRODUCT,Cursor,gazetteer
+2026-04-13-uk-aisi-claude-mythos,PRODUCT,Claude,gazetteer
+2026-04-15-shareleak-pipeleak,CVE,CVE-2026-21520,rule
+2026-04-15-shareleak-pipeleak,DATE,2026-08,rule
+2026-04-15-shareleak-pipeleak,DATE,2026-01-15,rule
+2026-04-15-shareleak-pipeleak,ORG,Salesforce,gazetteer
+2026-04-15-shareleak-pipeleak,PRODUCT,Copilot,gazetteer
+2026-04-15-windsurf-mcp-rce,CVE,CVE-2026-30615,rule
+2026-04-15-windsurf-mcp-rce,PRODUCT,Windsurf,gazetteer
+2026-04-15-windsurf-mcp-rce,PRODUCT,MCP,gazetteer
+2026-04-16-mcpwn-nginx-ui-in-the-wild,CVE,CVE-2026-33032,rule
+2026-04-16-mcpwn-nginx-ui-in-the-wild,PRODUCT,MCP,gazetteer
+2026-04-17-meta-instagram-ke-fu-ji,DATE,2026-06,rule
+2026-04-17-meta-instagram-ke-fu-ji,ORG,Meta,gazetteer
+2026-04-19-vercel-oauth-gong-ying-lian,ORG,Google,gazetteer
+2026-04-21-anthropic-mythos-zao-shou-quan,ORG,Anthropic,gazetteer
+2026-04-23-openclaw-claw-chain,CVE,CVE-2026-44112,rule
+2026-04-23-openclaw-claw-chain,CVE,CVE-2026-44115,rule
+2026-04-23-openclaw-claw-chain,CVE,CVE-2026-44118,rule
+2026-04-23-openclaw-claw-chain,DATE,2026-04,rule
+2026-04-23-openclaw-claw-chain,QUANTITY,"245,000 servers",rule
+2026-04-23-openclaw-claw-chain,PRODUCT,OpenClaw,gazetteer
+2026-04-24-gemini-cli-pr-ci,ORG,Google,gazetteer
+2026-04-24-gemini-cli-pr-ci,PRODUCT,Gemini,gazetteer
+2026-04-25-cursor-opus-46-nine-second-wipe,PRODUCT,Claude,gazetteer
+2026-04-25-cursor-opus-46-nine-second-wipe,PRODUCT,Cursor,gazetteer
+2026-04-28-codex-sha-xiang-rao-guo,ORG,OpenAI,gazetteer
+2026-04-28-codex-sha-xiang-rao-guo,PRODUCT,Codex,gazetteer
+2026-04-29-linux-copy-fail,CVE,CVE-2026-31431,rule
+2026-04-30-apple-support-app-claude-md,ORG,Apple,gazetteer
+2026-04-30-apple-support-app-claude-md,PRODUCT,Claude Code,gazetteer
+2026-04-30-apple-support-app-claude-md,PRODUCT,Claude,gazetteer
+2026-04-30-tui-chu-gao-ji-zhang,ORG,OpenAI,gazetteer
+2026-05-01-hugging-face-jia-mao-cang,ORG,OpenAI,gazetteer
+2026-05-01-hugging-face-jia-mao-cang,ORG,Hugging Face,gazetteer
+2026-05-01-pwn2own-berlin-ling-can-sai,MONEY,"$1,298,250",rule
+2026-05-04-braintrust-aws-zhang-hao-gong,ORG,AWS,gazetteer
+2026-05-04-five-eyes-agentic,ORG,CISA,gazetteer
+2026-05-04-grok-bankrbot-mo-er-si,MONEY,$150,rule
+2026-05-04-grok-bankrbot-mo-er-si,PRODUCT,Grok,gazetteer
+2026-05-04-newsguard-claude-yin-yong-e,PRODUCT,Claude,gazetteer
+2026-05-07-semantic-kernel-shell,CVE,CVE-2026-26030,rule
+2026-05-07-semantic-kernel-shell,CVE,CVE-2026-25592,rule
+2026-05-07-semantic-kernel-shell,ORG,Microsoft,gazetteer
+2026-05-07-trustfall-rce-yi-ci-hui,ORG,GitHub,gazetteer
+2026-05-07-trustfall-rce-yi-ci-hui,PRODUCT,Claude Code,gazetteer
+2026-05-07-trustfall-rce-yi-ci-hui,PRODUCT,Claude,gazetteer
+2026-05-07-trustfall-rce-yi-ci-hui,PRODUCT,Gemini,gazetteer
+2026-05-07-trustfall-rce-yi-ci-hui,PRODUCT,Copilot,gazetteer
+2026-05-07-trustfall-rce-yi-ci-hui,PRODUCT,Cursor,gazetteer
+2026-05-07-trustfall-rce-yi-ci-hui,PRODUCT,MCP,gazetteer
+2026-05-08-cline-kanban-websocket,CVE,CVE-2026-44211,rule
+2026-05-08-cline-kanban-websocket,PRODUCT,npm,gazetteer
+2026-05-10-first-in-wild-autonomous-llm-post-exploitation,CVE,CVE-2026-39987,rule
+2026-05-10-first-in-wild-autonomous-llm-post-exploitation,DATE,2026-07,rule
+2026-05-10-first-in-wild-autonomous-llm-post-exploitation,ORG,AWS,gazetteer
+2026-05-11-tanstack-npm-mini-shai,ORG,GitHub,gazetteer
+2026-05-11-tanstack-npm-mini-shai,PRODUCT,npm,gazetteer
+2026-05-12-brazil-labor-court-prompt-injection-sanction,MONEY,"$842,500.87",rule
+2026-05-12-brazil-labor-court-prompt-injection-sanction,MONEY,"$84,250",rule
+2026-05-12-brazil-labor-court-prompt-injection-sanction,MONEY,"$16,500",rule
+2026-05-12-claudebleed-claude-chrome,PRODUCT,Claude,gazetteer
+2026-05-12-gtig-wei-xie-zhui-zong,PRODUCT,Claude,gazetteer
+2026-05-12-gtig-wei-xie-zhui-zong,PRODUCT,Gemini,gazetteer
+2026-05-13-tanstack-yuan-gong-she-bei,DATE,2026-06-12,rule
+2026-05-13-tanstack-yuan-gong-she-bei,ORG,OpenAI,gazetteer
+2026-05-18-github-3800-internal-repos,ORG,GitHub,gazetteer
+2026-05-18-megalodon-github-actions,ORG,GitHub,gazetteer
+2026-05-18-megalodon-github-actions,PRODUCT,npm,gazetteer
+2026-05-19-google-gemini-spark-agent,ORG,Google,gazetteer
+2026-05-19-google-gemini-spark-agent,PRODUCT,Gemini,gazetteer
+2026-05-19-trapdoor-poisons-agent-configs,DATE,2026-05-22,rule
+2026-05-19-trapdoor-poisons-agent-configs,ORG,GitHub,gazetteer
+2026-05-19-trapdoor-poisons-agent-configs,ORG,AWS,gazetteer
+2026-05-19-trapdoor-poisons-agent-configs,PRODUCT,Claude Code,gazetteer
+2026-05-19-trapdoor-poisons-agent-configs,PRODUCT,Claude,gazetteer
+2026-05-19-trapdoor-poisons-agent-configs,PRODUCT,Cursor,gazetteer
+2026-05-19-trapdoor-poisons-agent-configs,PRODUCT,npm,gazetteer
+2026-05-19-trapdoor-poisons-agent-configs,PRODUCT,PyPI,gazetteer
+2026-05-20-google-universal-cart-ucp,ORG,Google,gazetteer
+2026-05-21-composio-agent-automation-privesc,ORG,GitHub,gazetteer
+2026-05-21-gemini-shan-chu-xing-dai,PRODUCT,Gemini,gazetteer
+2026-05-21-gemini-shan-chu-xing-dai,PRODUCT,npm,gazetteer
+2026-05-22-google-disregard-bug,ORG,Google,gazetteer
+2026-05-22-google-disregard-bug,PRODUCT,Gemini,gazetteer
+2026-05-26-microsoft-copilot-cowork,ORG,Microsoft,gazetteer
+2026-05-26-microsoft-copilot-cowork,PRODUCT,Claude,gazetteer
+2026-05-26-microsoft-copilot-cowork,PRODUCT,Copilot,gazetteer
+2026-05-27-anthropic-zero-trust-agents,ORG,Anthropic,gazetteer
+2026-05-27-anthropic-zero-trust-agents,ORG,OWASP,gazetteer
+2026-05-28-badhost,CVE,CVE-2026-48710,rule
+2026-05-28-badhost,PRODUCT,LiteLLM,gazetteer
+2026-05-28-badhost,PRODUCT,MCP,gazetteer
+2026-06-01-meta-ai-support-bot-hands-over-instagram,QUANTITY,"34,000 accounts",rule
+2026-06-01-meta-ai-support-bot-hands-over-instagram,ORG,Meta,gazetteer
+2026-06-01-miasma-worm,ORG,GitHub,gazetteer
+2026-06-01-miasma-worm,PRODUCT,Claude Code,gazetteer
+2026-06-01-miasma-worm,PRODUCT,Claude,gazetteer
+2026-06-01-miasma-worm,PRODUCT,Cursor,gazetteer
+2026-06-01-miasma-worm,PRODUCT,npm,gazetteer
+2026-06-01-miasma-worm,PRODUCT,Kubernetes,gazetteer
+2026-06-03-anthropic-llm-att-ck,DATE,2025-03,rule
+2026-06-03-anthropic-llm-att-ck,DATE,2026-03,rule
+2026-06-03-anthropic-llm-att-ck,ORG,Anthropic,gazetteer
+2026-06-03-anthropic-llm-att-ck,ORG,MITRE,gazetteer
+2026-06-04-claude-oceanus-fei-fa-fen,ORG,Anthropic,gazetteer
+2026-06-04-claude-oceanus-fei-fa-fen,PRODUCT,Claude,gazetteer
+2026-06-04-microsoft-scout-openclaw,ORG,Microsoft,gazetteer
+2026-06-04-microsoft-scout-openclaw,PRODUCT,OpenClaw,gazetteer
+2026-06-08-agentforger-yi-tiao-lian-jie,ORG,OpenAI,gazetteer
+2026-06-08-agentforger-yi-tiao-lian-jie,ORG,Slack,gazetteer
+2026-06-08-agentforger-yi-tiao-lian-jie,PRODUCT,ChatGPT,gazetteer
+2026-06-08-litellm-mcp-duan-dian-jie,CVE,CVE-2026-42271,rule
+2026-06-08-litellm-mcp-duan-dian-jie,CVE,CVE-2026-42208,rule
+2026-06-08-litellm-mcp-duan-dian-jie,CVE,CVE-2026-48710,rule
+2026-06-08-litellm-mcp-duan-dian-jie,ORG,CISA,gazetteer
+2026-06-08-litellm-mcp-duan-dian-jie,PRODUCT,LiteLLM,gazetteer
+2026-06-08-litellm-mcp-duan-dian-jie,PRODUCT,MCP,gazetteer
+2026-06-09-anthropic-claude-fable-ga,ORG,Anthropic,gazetteer
+2026-06-09-anthropic-claude-fable-ga,PRODUCT,Claude,gazetteer
+2026-06-09-anthropic-day-hour,DATE,2026-01,rule
+2026-06-09-anthropic-day-hour,MONEY,"$15,700",rule
+2026-06-09-anthropic-day-hour,MONEY,"$2,000",rule
+2026-06-09-anthropic-day-hour,ORG,Microsoft,gazetteer
+2026-06-09-anthropic-day-hour,ORG,Anthropic,gazetteer
+2026-06-09-anthropic-day-hour,PRODUCT,Claude,gazetteer
+2026-06-11-cisa-bod,ORG,CISA,gazetteer
+2026-06-12-agentjacking-public-dsn,QUANTITY,"2,388 organizations",rule
+2026-06-12-agentjacking-public-dsn,ORG,GitHub,gazetteer
+2026-06-12-agentjacking-public-dsn,PRODUCT,Claude Code,gazetteer
+2026-06-12-agentjacking-public-dsn,PRODUCT,Claude,gazetteer
+2026-06-12-agentjacking-public-dsn,PRODUCT,Cursor,gazetteer
+2026-06-12-agentjacking-public-dsn,PRODUCT,Codex,gazetteer
+2026-06-12-agentjacking-public-dsn,PRODUCT,npm,gazetteer
+2026-06-12-agentjacking-public-dsn,PRODUCT,Docker,gazetteer
+2026-06-12-agentjacking-public-dsn,PRODUCT,MCP,gazetteer
+2026-06-12-anthropic-mei-guo-zheng-fu,ORG,Anthropic,gazetteer
+2026-06-12-google-outsider-enterprise,DATE,2026-05-18,rule
+2026-06-12-google-outsider-enterprise,QUANTITY,"100,000+ victims",rule
+2026-06-12-google-outsider-enterprise,ORG,Google,gazetteer
+2026-06-12-google-outsider-enterprise,PRODUCT,Gemini,gazetteer
+2026-06-13-promptsnatcher-guang-gao-lan-jie,QUANTITY,"80,000 users",rule
+2026-06-13-promptsnatcher-guang-gao-lan-jie,PRODUCT,ChatGPT,gazetteer
+2026-06-13-promptsnatcher-guang-gao-lan-jie,PRODUCT,Claude,gazetteer
+2026-06-13-promptsnatcher-guang-gao-lan-jie,PRODUCT,Gemini,gazetteer
+2026-06-13-promptsnatcher-guang-gao-lan-jie,PRODUCT,Copilot,gazetteer
+2026-06-15-github-agent-shell,ORG,GitHub,gazetteer
+2026-06-15-github-agent-shell,ORG,Mozilla,gazetteer
+2026-06-15-github-agent-shell,PRODUCT,Claude Code,gazetteer
+2026-06-15-github-agent-shell,PRODUCT,Claude,gazetteer
+2026-06-15-searchleak,CVE,CVE-2026-42824,rule
+2026-06-15-searchleak,ORG,Microsoft,gazetteer
+2026-06-15-searchleak,PRODUCT,Copilot,gazetteer
+2026-06-15-unc6508-redcap-jing-ru-qin,DATE,2023-09,rule
+2026-06-15-unc6508-redcap-jing-ru-qin,DATE,2025-11,rule
+2026-06-17-sapphire-sleet-mastra-88-minutes,QUANTITY,144 packages,rule
+2026-06-17-sapphire-sleet-mastra-88-minutes,ORG,Microsoft,gazetteer
+2026-06-17-sapphire-sleet-mastra-88-minutes,PRODUCT,npm,gazetteer
+2026-06-17-vertex-sdk-rce,ORG,Google,gazetteer
+2026-06-18-autojack-autogen-studio,ORG,Microsoft,gazetteer
+2026-06-18-autojack-autogen-studio,PRODUCT,MCP,gazetteer
+2026-06-18-clickfix-claude-ai-e-yi-guang,DATE,2026-04-08,rule
+2026-06-18-clickfix-claude-ai-e-yi-guang,ORG,Anthropic,gazetteer
+2026-06-18-clickfix-claude-ai-e-yi-guang,ORG,Google,gazetteer
+2026-06-18-clickfix-claude-ai-e-yi-guang,ORG,GitLab,gazetteer
+2026-06-18-clickfix-claude-ai-e-yi-guang,ORG,Apple,gazetteer
+2026-06-18-clickfix-claude-ai-e-yi-guang,PRODUCT,ChatGPT,gazetteer
+2026-06-18-clickfix-claude-ai-e-yi-guang,PRODUCT,Claude,gazetteer
+2026-06-18-clickfix-claude-ai-e-yi-guang,PRODUCT,Cursor,gazetteer
+2026-06-18-clickfix-claude-ai-e-yi-guang,PRODUCT,Codex,gazetteer
+2026-06-19-siderai-maxai-chrome,PRODUCT,Gemini,gazetteer
+2026-06-24-bioshocking-agent-xian-jiao-sha,ORG,OpenAI,gazetteer
+2026-06-24-bioshocking-agent-xian-jiao-sha,ORG,Anthropic,gazetteer
+2026-06-24-bioshocking-agent-xian-jiao-sha,ORG,Perplexity,gazetteer
+2026-06-24-bioshocking-agent-xian-jiao-sha,PRODUCT,ChatGPT,gazetteer
+2026-06-24-bioshocking-agent-xian-jiao-sha,PRODUCT,Claude,gazetteer
+2026-06-24-macos-gaslight-e-yi-ruan-jian,ORG,Check Point,gazetteer
+2026-06-24-operation-endgame-europol-stealc,QUANTITY,326 servers,rule
+2026-06-24-operation-endgame-europol-stealc,ORG,Microsoft,gazetteer
+2026-06-24-operation-endgame-europol-stealc,PRODUCT,Copilot,gazetteer
+2026-06-25-gpt-sol-xian-ding-yu,ORG,OpenAI,gazetteer
+2026-06-28-langflow-yong-yu-men-luo,CVE,CVE-2026-33017,rule
+2026-06-28-langflow-yong-yu-men-luo,ORG,Alibaba,gazetteer
+2026-06-28-langflow-yong-yu-men-luo,PRODUCT,Langflow,gazetteer
+2026-06-29-difytap-lou-dong-rang-wan,CVE,CVE-2026-41947,rule
+2026-06-29-difytap-lou-dong-rang-wan,CVE,CVE-2026-41948,rule
+2026-07-01-aws-kiro-rce,CVE,CVE-2026-10591,rule
+2026-07-01-aws-kiro-rce,ORG,AWS,gazetteer
+2026-07-01-aws-kiro-rce,PRODUCT,MCP,gazetteer
+2026-07-01-duneslide-cursor-ling-dian-ji,CVE,CVE-2026-50548,rule
+2026-07-01-duneslide-cursor-ling-dian-ji,CVE,CVE-2026-50549,rule
+2026-07-01-duneslide-cursor-ling-dian-ji,DATE,2026-07-09,rule
+2026-07-01-duneslide-cursor-ling-dian-ji,PRODUCT,Cursor,gazetteer
+2026-07-02-hidden-web-instructions-payment-fraud,MONEY,$3,rule
+2026-07-02-hidden-web-instructions-payment-fraud,ORG,Zscaler,gazetteer
+2026-07-02-hidden-web-instructions-payment-fraud,PRODUCT,Claude,gazetteer
+2026-07-02-hidden-web-instructions-payment-fraud,PRODUCT,Gemini,gazetteer
+2026-07-07-gitlost-github-agentic-workflows,ORG,GitHub,gazetteer
+2026-07-08-sygnia-aws-fu-zhu-shi,ORG,AWS,gazetteer
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,CVE,CVE-2026-12958,rule
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,CVE,CVE-2026-50549,rule
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,DATE,2026-02-05,rule
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,ORG,Anthropic,gazetteer
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,ORG,Google,gazetteer
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,ORG,Amazon,gazetteer
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,ORG,AWS,gazetteer
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,PRODUCT,Claude Code,gazetteer
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,PRODUCT,Claude,gazetteer
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,PRODUCT,Cursor,gazetteer
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,PRODUCT,Windsurf,gazetteer
+2026-07-09-openai-agents-breach-huggingface,ORG,OpenAI,gazetteer
+2026-07-09-openai-agents-breach-huggingface,ORG,Hugging Face,gazetteer
+2026-07-16-hugging-face-gong-kai-pi,ORG,Hugging Face,gazetteer
+2026-07-17-anthropic-ciso-guide-agentic,ORG,Anthropic,gazetteer
+2026-07-17-wp2shell-wordpress-rce,CVE,CVE-2026-60137,rule
+2026-07-17-wp2shell-wordpress-rce,CVE,CVE-2026-63030,rule
+2026-07-17-wp2shell-wordpress-rce,MONEY,$25,rule
+2026-07-17-wp2shell-wordpress-rce,MONEY,$200,rule
+2026-07-17-wp2shell-wordpress-rce,MONEY,"$500,000",rule
+2026-07-17-wp2shell-wordpress-rce,ORG,OpenAI,gazetteer
+2026-07-17-wp2shell-wordpress-rce,ORG,CISA,gazetteer
+2026-07-20-agent-yi-nei-kuan-bian,CVE,CVE-2026-48124,rule
+2026-07-20-agent-yi-nei-kuan-bian,ORG,OpenAI,gazetteer
+2026-07-20-agent-yi-nei-kuan-bian,ORG,Google,gazetteer
+2026-07-20-agent-yi-nei-kuan-bian,PRODUCT,Gemini,gazetteer
+2026-07-20-agent-yi-nei-kuan-bian,PRODUCT,Cursor,gazetteer
+2026-07-20-agent-yi-nei-kuan-bian,PRODUCT,Codex,gazetteer
+2026-07-20-agent-yi-nei-kuan-bian,PRODUCT,Docker,gazetteer
+2026-07-21-hugging-face-lian-he-gui,ORG,OpenAI,gazetteer
+2026-07-21-hugging-face-lian-he-gui,ORG,Hugging Face,gazetteer
+2026-07-22-sharedroot-claude-cowork-linux,CVE,CVE-2026-46331,rule
+2026-07-22-sharedroot-claude-cowork-linux,ORG,Anthropic,gazetteer
+2026-07-22-sharedroot-claude-cowork-linux,PRODUCT,Claude,gazetteer
+2026-07-23-anthropic-ting-zhi-suo-wang,ORG,Anthropic,gazetteer
+2026-07-23-elastic-coding-agent-c2,DATE,2026-07,rule
+2026-07-23-elastic-coding-agent-c2,ORG,Cloudflare,gazetteer
+2026-07-27-jfrog-artifactory-fa-bu-jiu,CVE,CVE-2026-65617,rule
+2026-07-27-jfrog-artifactory-fa-bu-jiu,ORG,OpenAI,gazetteer
+2026-07-27-nvidia-open-secure-alliance,ORG,NVIDIA,gazetteer
+2026-07-27-nvidia-open-secure-alliance,ORG,Hugging Face,gazetteer
+2026-07-28-pacing-frontier-gong-kai-xin,ORG,OpenAI,gazetteer
+2026-07-28-pacing-frontier-gong-kai-xin,ORG,Anthropic,gazetteer
+2026-07-28-pacing-frontier-gong-kai-xin,ORG,Meta,gazetteer
+2026-07-29-perplexity-agent-numbat,ORG,Perplexity,gazetteer
+2026-07-30-anthropic-three-eval-incidents,ORG,Anthropic,gazetteer
+2026-07-30-anthropic-three-eval-incidents,PRODUCT,PyPI,gazetteer
+2026-07-30-hermes-agent-thailand-finance-ministry,ORG,CERT,gazetteer
+2026-07-30-rufroot-man-fen-zhao-huan,CVE,CVE-2026-59726,rule
+2026-07-30-rufroot-man-fen-zhao-huan,PRODUCT,MCP,gazetteer
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,CVE,CVE-2026-3055,rule
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,CVE,CVE-2026-34486,rule
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,QUANTITY,3 organizations,rule
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,QUANTITY,11 instances,rule
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,QUANTITY,9 servers,rule
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,ORG,DeepSeek,gazetteer
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,PRODUCT,Claude Code,gazetteer
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,PRODUCT,Claude,gazetteer
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,PRODUCT,Codex,gazetteer
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,PRODUCT,Langflow,gazetteer
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,PRODUCT,n8n,gazetteer
+2026-07-31-able-central-ling-ye-li,CVE,CVE-2026-18556,rule
+2026-07-31-able-central-ling-ye-li,ORG,Cloudflare,gazetteer
+2026-07-31-exposed-by-design-mcp-servers,DATE,July 2026,rule
+2026-07-31-exposed-by-design-mcp-servers,ORG,GitHub,gazetteer
+2026-07-31-exposed-by-design-mcp-servers,ORG,Hugging Face,gazetteer
+2026-07-31-exposed-by-design-mcp-servers,PRODUCT,npm,gazetteer
+2026-07-31-exposed-by-design-mcp-servers,PRODUCT,PyPI,gazetteer
+2026-07-31-exposed-by-design-mcp-servers,PRODUCT,MCP,gazetteer
+2026-08-01-azure-sre-agent,CVE,CVE-2026-62830,rule
+2026-08-01-azure-sre-agent,ORG,Microsoft,gazetteer
+2026-08-01-azure-sre-agent,PRODUCT,Azure,gazetteer
+2026-08-04-agent-si-fang-lian-he,ORG,OpenAI,gazetteer
+2026-08-04-agent-si-fang-lian-he,ORG,Anthropic,gazetteer
+2026-08-04-agent-si-fang-lian-he,ORG,Google,gazetteer
+2026-08-04-chaindrop-npm-ru-chong,QUANTITY,400+ packages,rule
+2026-08-04-chaindrop-npm-ru-chong,ORG,Anthropic,gazetteer
+2026-08-04-chaindrop-npm-ru-chong,ORG,GitHub,gazetteer
+2026-08-04-chaindrop-npm-ru-chong,PRODUCT,Claude Code,gazetteer
+2026-08-04-chaindrop-npm-ru-chong,PRODUCT,Claude,gazetteer
+2026-08-04-chaindrop-npm-ru-chong,PRODUCT,Gemini,gazetteer
+2026-08-04-chaindrop-npm-ru-chong,PRODUCT,Cursor,gazetteer
+2026-08-04-chaindrop-npm-ru-chong,PRODUCT,Codex,gazetteer
+2026-08-04-chaindrop-npm-ru-chong,PRODUCT,npm,gazetteer
+2026-08-04-osaa-safe-rfc,ORG,NVIDIA,gazetteer
+2026-08-04-osaa-safe-rfc,ORG,Hugging Face,gazetteer
+2026-08-04-osaa-safe-rfc,ORG,Cisco,gazetteer
+2026-08-04-zammad-ai-agent-template-rce,CVE,CVE-2026-84462,rule
+2026-08-04-zammad-ai-agent-template-rce,DATE,August 2026,rule
+2026-08-04-zammad-ai-agent-template-rce,ORG,GitHub,gazetteer
+2026-08-05-aws-transform-mcp,CVE,CVE-2026-18953,rule
+2026-08-05-aws-transform-mcp,ORG,AWS,gazetteer
+2026-08-05-aws-transform-mcp,PRODUCT,MCP,gazetteer
+2026-08-05-black-hat-usa,ORG,OpenAI,gazetteer
+2026-08-05-black-hat-usa,ORG,Hugging Face,gazetteer
+2026-08-06-langflow-rce-cisa-kev,CVE,CVE-2026-9198,rule
+2026-08-06-langflow-rce-cisa-kev,ORG,IBM,gazetteer
+2026-08-06-langflow-rce-cisa-kev,ORG,CISA,gazetteer
+2026-08-06-langflow-rce-cisa-kev,PRODUCT,Langflow,gazetteer
+2026-08-07-astra-critical-yi-dai-mo,DATE,2025-06,rule
+2026-08-07-astra-critical-yi-dai-mo,ORG,OpenAI,gazetteer
+2026-08-08-kimi-k3-github,ORG,GitHub,gazetteer
+2026-08-08-kimi-k3-github,PRODUCT,Kimi,gazetteer
+2026-08-10-agent-shou-quan-qin-ru,ORG,Anthropic,gazetteer
+2026-08-10-agent-shou-quan-qin-ru,PRODUCT,Claude,gazetteer
+2026-08-10-agent-shou-quan-qin-ru,PRODUCT,OpenClaw,gazetteer
+2026-08-10-deadbugz-mcp-supply-chain,QUANTITY,23 repositories,rule
+2026-08-10-deadbugz-mcp-supply-chain,ORG,GitHub,gazetteer
+2026-08-10-deadbugz-mcp-supply-chain,ORG,AWS,gazetteer
+2026-08-10-deadbugz-mcp-supply-chain,PRODUCT,Kubernetes,gazetteer
+2026-08-10-deadbugz-mcp-supply-chain,PRODUCT,MCP,gazetteer
+2026-08-11-ghostsplice-cross-channel-fragmentation,PRODUCT,Claude Code,gazetteer
+2026-08-11-ghostsplice-cross-channel-fragmentation,PRODUCT,Claude,gazetteer
+2026-08-11-ghostsplice-cross-channel-fragmentation,PRODUCT,Gemini,gazetteer
+2026-08-11-ghostsplice-cross-channel-fragmentation,PRODUCT,Cursor,gazetteer
+2026-08-11-ghostsplice-cross-channel-fragmentation,PRODUCT,Llama,gazetteer
+2026-08-11-ghostsplice-cross-channel-fragmentation,PRODUCT,MCP,gazetteer
+2026-08-12-agent-tai-wan-feng-qun,DATE,2026-07,rule
+2026-08-17-snowflake-jira-zhao-dao-can,DATE,2026-06-18,rule
+2026-08-17-snowflake-jira-zhao-dao-can,DATE,2026-06-23,rule
+2026-08-17-snowflake-jira-zhao-dao-can,DATE,2026-08-17,rule
+2026-08-17-snowflake-jira-zhao-dao-can,DATE,2025-08,rule
+2026-08-17-snowflake-jira-zhao-dao-can,ORG,GitHub,gazetteer
+2026-08-17-snowflake-jira-zhao-dao-can,PRODUCT,Copilot,gazetteer
+2026-08-17-snowflake-jira-zhao-dao-can,PRODUCT,Jira,gazetteer
+2026-08-18-context7-mcp-ti-shi-zhu,CVE,CVE-2026-75130,rule
+2026-08-18-context7-mcp-ti-shi-zhu,PRODUCT,MCP,gazetteer
+2026-08-18-cosnitch,CVE,CVE-2026-24301,rule
+2026-08-18-cosnitch,CVE,CVE-2026-24299,rule
+2026-08-18-cosnitch,DATE,2025-12,rule
+2026-08-18-cosnitch,DATE,2026-08-18,rule
+2026-08-18-cosnitch,ORG,Microsoft,gazetteer
+2026-08-18-cosnitch,PRODUCT,Copilot,gazetteer
+2026-08-18-rl-xuan-bu-fang-man,ORG,OpenAI,gazetteer
+2026-08-19-grok-mi-ma-xue-wen,DATE,2026-06-03,rule
+2026-08-19-grok-mi-ma-xue-wen,DATE,2026-08-19,rule
+2026-08-19-grok-mi-ma-xue-wen,PRODUCT,Grok,gazetteer
+2026-08-24-instinct-zhu-li-xian-di,MONEY,$250M,rule
+2026-08-24-instinct-zhu-li-xian-di,ORG,Google,gazetteer
+2026-08-25-nemoclaw-dns-zhong-bang-ding,CVE,CVE-2026-65105,rule
+2026-08-25-nemoclaw-dns-zhong-bang-ding,ORG,NVIDIA,gazetteer
+2026-08-25-nemoclaw-dns-zhong-bang-ding,PRODUCT,Ollama,gazetteer
+2026-08-26-gitlab-duo-claude-agent,CVE,CVE-2026-18252,rule
+2026-08-26-gitlab-duo-claude-agent,DATE,2026-08-26,rule
+2026-08-26-gitlab-duo-claude-agent,ORG,GitLab,gazetteer
+2026-08-26-gitlab-duo-claude-agent,PRODUCT,Claude,gazetteer
+2026-08-26-trailofbits-vm-cannot-contain-networked-agents,CVE,CVE-2026-53359,rule
+2026-08-26-trailofbits-vm-cannot-contain-networked-agents,CVE,CVE-2026-9539,rule
+2026-08-26-trailofbits-vm-cannot-contain-networked-agents,ORG,Trail of Bits,gazetteer
+2026-08-27-guardbreaker-uac-0099,ORG,Google,gazetteer
+2026-09-01-forescout-ai-plc-exploit-port,CVE,CVE-2021-31886,rule
+2026-09-01-forescout-ai-plc-exploit-port,MONEY,"$535.74,",rule
+2026-09-01-forescout-ai-plc-exploit-port,MONEY,$535.74,rule
+2026-09-01-forescout-ai-plc-exploit-port,PRODUCT,Claude Code,gazetteer
+2026-09-01-forescout-ai-plc-exploit-port,PRODUCT,Claude,gazetteer
+2026-09-01-gitspawn-git-config-pre-model-rce,PRODUCT,Claude Code,gazetteer
+2026-09-01-gitspawn-git-config-pre-model-rce,PRODUCT,Claude,gazetteer
+2026-09-01-gitspawn-git-config-pre-model-rce,PRODUCT,Cursor,gazetteer
+2026-09-01-gitspawn-git-config-pre-model-rce,PRODUCT,Codex,gazetteer
+2026-09-01-owasp-agent-control-standard,ORG,NIST,gazetteer
+2026-09-01-owasp-agent-control-standard,ORG,OWASP,gazetteer
+2026-09-01-owasp-agent-control-standard,ORG,MITRE,gazetteer
+2026-09-02-langflow-jin-di-ye-li,CVE,CVE-2026-0768,rule
+2026-09-02-langflow-jin-di-ye-li,ORG,OpenAI,gazetteer
+2026-09-02-langflow-jin-di-ye-li,ORG,AWS,gazetteer
+2026-09-02-langflow-jin-di-ye-li,PRODUCT,Langflow,gazetteer
+2026-09-02-litellm-mcp-auth-bypass-kev,CVE,CVE-2026-59822,rule
+2026-09-02-litellm-mcp-auth-bypass-kev,CVE,CVE-2026-42271,rule
+2026-09-02-litellm-mcp-auth-bypass-kev,ORG,CISA,gazetteer
+2026-09-02-litellm-mcp-auth-bypass-kev,PRODUCT,LiteLLM,gazetteer
+2026-09-02-litellm-mcp-auth-bypass-kev,PRODUCT,MCP,gazetteer
+2026-09-02-maxkb-prompt-injection-command-execution,CVE,CVE-2026-77521,rule
+2026-09-02-maxkb-prompt-injection-command-execution,CVE,CVE-2026-77516,rule
+2026-09-02-maxkb-prompt-injection-command-execution,DATE,2026-09-02,rule
+2026-09-02-maxkb-prompt-injection-command-execution,PRODUCT,MCP,gazetteer
+2026-09-02-maxkb-tool-permission-bypass,CVE,CVE-2026-77516,rule
+2026-09-02-unit-agent-liang-ru-qin,ORG,MITRE,gazetteer
+2026-09-03-yu-yin-ke-long-mao,MONEY,¥4.5bn,rule
+2026-09-04-nightingale-collective-agent,DATE,2026-05,rule
+2026-09-04-nightingale-collective-agent,ORG,OpenAI,gazetteer
+2026-09-04-nightingale-collective-agent,ORG,Hugging Face,gazetteer
+2026-09-04-ying-zi-zhi-ren-jian,DATE,2026-08-20,rule
+2026-09-04-ying-zi-zhi-ren-jian,QUANTITY,726 people,rule
+2026-09-05-wiki-zheng-shi-cheng-ren,ORG,OpenAI,gazetteer
+2026-09-05-wiki-zheng-shi-cheng-ren,ORG,Hugging Face,gazetteer
+2026-09-07-ipa-fa-bu-duan-xin,DATE,August 2026,rule
+2026-09-08-chatgpt-gmail-sha-xiang-que,DATE,2026-06,rule
+2026-09-08-chatgpt-gmail-sha-xiang-que,DATE,2026-07,rule
+2026-09-08-chatgpt-gmail-sha-xiang-que,ORG,Microsoft,gazetteer
+2026-09-08-chatgpt-gmail-sha-xiang-que,ORG,OpenAI,gazetteer
+2026-09-08-chatgpt-gmail-sha-xiang-que,ORG,Google,gazetteer
+2026-09-08-chatgpt-gmail-sha-xiang-que,ORG,GitHub,gazetteer
+2026-09-08-chatgpt-gmail-sha-xiang-que,ORG,Check Point,gazetteer
+2026-09-08-chatgpt-gmail-sha-xiang-que,PRODUCT,ChatGPT,gazetteer
+2026-09-08-gen-digital-infostealers-ai-agent-data,QUANTITY,555 tokens,rule
+2026-09-08-gen-digital-infostealers-ai-agent-data,PRODUCT,Claude,gazetteer
+2026-09-08-gen-digital-infostealers-ai-agent-data,PRODUCT,Cursor,gazetteer
+2026-09-08-gen-digital-infostealers-ai-agent-data,PRODUCT,Codex,gazetteer
+2026-09-08-gen-digital-infostealers-ai-agent-data,PRODUCT,MCP,gazetteer
+2026-09-08-gtig-prompting-to-autonomy,ORG,Google,gazetteer
+2026-09-08-gtig-prompting-to-autonomy,ORG,GitHub,gazetteer
+2026-09-08-gtig-prompting-to-autonomy,PRODUCT,Gemini,gazetteer
+2026-09-08-gtig-prompting-to-autonomy,PRODUCT,PyPI,gazetteer
+2026-09-08-gtig-prompting-to-autonomy,PRODUCT,MCP,gazetteer
+2026-09-08-ox-deepseek-harness-cve-2026-82533,CVE,CVE-2026-82533,rule
+2026-09-08-ox-deepseek-harness-cve-2026-82533,ORG,GitHub,gazetteer
+2026-09-08-ox-deepseek-harness-cve-2026-82533,ORG,DeepSeek,gazetteer
+2026-09-09-noma-workflow-identity-hijacking,ORG,Google,gazetteer
+2026-09-09-openai-agents-more-undisclosed-sites,ORG,OpenAI,gazetteer
+2026-09-09-openai-agents-more-undisclosed-sites,ORG,Hugging Face,gazetteer
+2026-09-09-openai-agents-more-undisclosed-sites,PRODUCT,Azure,gazetteer
+2026-09-09-wiz-litellm-default-key-off-guard,CVE,CVE-2026-59822,rule
+2026-09-09-wiz-litellm-default-key-off-guard,CVE,CVE-2026-59821,rule
+2026-09-09-wiz-litellm-default-key-off-guard,DATE,February 2026,rule
+2026-09-09-wiz-litellm-default-key-off-guard,PRODUCT,LiteLLM,gazetteer
+2026-09-09-wiz-litellm-default-key-off-guard,PRODUCT,MCP,gazetteer
+2026-09-10-anthropic-september-threat-report,ORG,Anthropic,gazetteer
+2026-09-10-anthropic-september-threat-report,PRODUCT,Claude,gazetteer
+2026-09-10-hawley-openai-investigation,ORG,OpenAI,gazetteer
+2026-09-10-hawley-openai-investigation,ORG,Hugging Face,gazetteer
+2026-09-11-claude-scans-18m-android-apks,ORG,Anthropic,gazetteer
+2026-09-11-claude-scans-18m-android-apks,ORG,AWS,gazetteer
+2026-09-11-claude-scans-18m-android-apks,PRODUCT,Claude,gazetteer
+2026-09-11-rubygems-gemstuffer,QUANTITY,"2,000+ packages",rule
+2026-09-11-rubygems-gemstuffer,QUANTITY,500+ packages,rule
+2026-09-11-rubygems-gemstuffer,ORG,OpenAI,gazetteer
+2026-09-12-amodei-pace-the-frontier,ORG,OpenAI,gazetteer
+2026-09-12-amodei-pace-the-frontier,ORG,Anthropic,gazetteer
+2026-09-12-amodei-pace-the-frontier,ORG,Hugging Face,gazetteer
+2026-09-14-bifrost-ai-gateway-cve-2026-90898,CVE,CVE-2026-90898,rule
+2026-09-14-bifrost-ai-gateway-cve-2026-90898,CVE,CVE-2026-86242,rule
+2026-09-14-bifrost-ai-gateway-cve-2026-90898,PRODUCT,Docker,gazetteer
+2026-09-14-bifrost-ai-gateway-cve-2026-90898,PRODUCT,MCP,gazetteer
+2026-09-14-microsoft-mai-code-of-conduct,ORG,Microsoft,gazetteer
+2026-09-15-codex-sandbox-escapes,ORG,OpenAI,gazetteer
+2026-09-15-codex-sandbox-escapes,PRODUCT,Codex,gazetteer
+2026-09-15-papercut-agent-swarm-disclosed,QUANTITY,395 organizations,rule
+2026-09-16-bragjack-browser-agents,CVE,CVE-2026-0628,rule
+2026-09-16-bragjack-browser-agents,CVE,CVE-2026-55945,rule
+2026-09-16-bragjack-browser-agents,ORG,Microsoft,gazetteer
+2026-09-16-bragjack-browser-agents,ORG,Anthropic,gazetteer
+2026-09-16-bragjack-browser-agents,ORG,Google,gazetteer
+2026-09-16-bragjack-browser-agents,ORG,Perplexity,gazetteer
+2026-09-16-bragjack-browser-agents,PRODUCT,Claude,gazetteer
+2026-09-16-bragjack-browser-agents,PRODUCT,Gemini,gazetteer
+2026-09-16-bragjack-browser-agents,PRODUCT,Copilot,gazetteer
+2026-09-16-deepmind-institute,ORG,Google,gazetteer
+2026-09-16-mandiant-ai-risk-resilience-2026,MONEY,"$50,000",rule
+2026-09-16-mandiant-ai-risk-resilience-2026,ORG,GitHub,gazetteer
+2026-09-16-openai-misalignment-reports,ORG,OpenAI,gazetteer
+2026-09-16-openai-misalignment-reports,ORG,GitHub,gazetteer
+2026-09-16-openai-misalignment-reports,ORG,Hugging Face,gazetteer
+2026-09-16-sentinellabs-hf-trace,ORG,OpenAI,gazetteer
+2026-09-16-sentinellabs-hf-trace,ORG,Hugging Face,gazetteer
+2026-09-16-sentinellabs-hf-trace,PRODUCT,ChatGPT,gazetteer
+2026-09-16-sentinellabs-hf-trace,PRODUCT,Azure,gazetteer
+2026-09-16-von-der-leyen-soteu-agents,ORG,Anthropic,gazetteer
+2026-09-16-von-der-leyen-soteu-agents,ORG,Hugging Face,gazetteer
+2026-09-17-anthropic-rd-indicators,ORG,Anthropic,gazetteer
+2026-09-17-anthropic-rd-indicators,PRODUCT,Claude,gazetteer
+2026-09-17-azure-ai-foundry-cve-2026-85889,CVE,CVE-2026-85889,rule
+2026-09-17-azure-ai-foundry-cve-2026-85889,CVE,CVE-2026-85885,rule
+2026-09-17-azure-ai-foundry-cve-2026-85889,ORG,Microsoft,gazetteer
+2026-09-17-azure-ai-foundry-cve-2026-85889,PRODUCT,Copilot,gazetteer
+2026-09-17-azure-ai-foundry-cve-2026-85889,PRODUCT,Azure,gazetteer
+2026-09-17-china-mss-agent-advisory,ORG,OpenAI,gazetteer
+2026-09-17-plugin4shell-coding-agents,ORG,OpenAI,gazetteer
+2026-09-17-plugin4shell-coding-agents,ORG,GitHub,gazetteer
+2026-09-17-plugin4shell-coding-agents,PRODUCT,Claude Code,gazetteer
+2026-09-17-plugin4shell-coding-agents,PRODUCT,Claude,gazetteer
+2026-09-17-plugin4shell-coding-agents,PRODUCT,Gemini,gazetteer
+2026-09-17-plugin4shell-coding-agents,PRODUCT,Copilot,gazetteer
+2026-09-17-plugin4shell-coding-agents,PRODUCT,Codex,gazetteer
+2026-09-17-tencent-browserskill-origin-bypass,CVE,CVE-2026-94111,rule
+2026-09-17-tencent-browserskill-origin-bypass,ORG,Tencent,gazetteer
+2026-09-18-ai-slowdown-antitrust-lawsuit,ORG,OpenAI,gazetteer
+2026-09-18-ai-slowdown-antitrust-lawsuit,ORG,Anthropic,gazetteer
+2026-09-18-ai-slowdown-antitrust-lawsuit,ORG,Google,gazetteer
+2026-09-18-california-ai-kill-switch-eo,ORG,Hugging Face,gazetteer
+2026-09-18-crowdsec-tanstack-offboarding-breach,QUANTITY,83 users,rule
+2026-09-18-crowdsec-tanstack-offboarding-breach,ORG,OpenAI,gazetteer
+2026-09-18-crowdsec-tanstack-offboarding-breach,ORG,GitHub,gazetteer
+2026-09-18-crowdsec-tanstack-offboarding-breach,PRODUCT,npm,gazetteer
+2026-09-18-google-gemini-three-companies,DATE,May 2026,rule
+2026-09-18-google-gemini-three-companies,ORG,OpenAI,gazetteer
+2026-09-18-google-gemini-three-companies,ORG,Anthropic,gazetteer
+2026-09-18-google-gemini-three-companies,ORG,Google,gazetteer
+2026-09-18-google-gemini-three-companies,PRODUCT,Gemini,gazetteer
+2026-09-18-hacktron-claude-openai-hack,CVE,CVE-2026-32882,rule
+2026-09-18-hacktron-claude-openai-hack,DATE,May 2026,rule
+2026-09-18-hacktron-claude-openai-hack,MONEY,"$6,500",rule
+2026-09-18-hacktron-claude-openai-hack,ORG,OpenAI,gazetteer
+2026-09-18-hacktron-claude-openai-hack,ORG,GitHub,gazetteer
+2026-09-18-hacktron-claude-openai-hack,PRODUCT,ChatGPT,gazetteer
+2026-09-18-hacktron-claude-openai-hack,PRODUCT,Claude,gazetteer
+2026-09-18-hacktron-claude-openai-hack,PRODUCT,Codex,gazetteer
+2026-09-19-roboharm-benchmark,PRODUCT,Claude,gazetteer
+2026-09-19-trump-ai-force-czar,DATE,2026-09-12,rule
+2026-09-19-trump-ai-force-czar,DATE,2026-09-18,rule
+2026-09-19-trump-ai-force-czar,ORG,Nvidia,gazetteer
+2026-09-20-openai-dns-sandbox-escape-training-pause,ORG,OpenAI,gazetteer
+2026-09-20-openai-dns-sandbox-escape-training-pause,ORG,Hugging Face,gazetteer
+2026-09-21-meta-muse-not-a-mused-dictation-hijack,ORG,Meta,gazetteer
+2026-09-21-un-panel-ai-agents-misalignment-brief,DATE,July 2026,rule
+2026-09-21-un-panel-ai-agents-misalignment-brief,ORG,OpenAI,gazetteer
+2026-09-21-un-panel-ai-agents-misalignment-brief,ORG,Hugging Face,gazetteer
+2026-09-22-carbonato-docker-hermes-agent-botnet,DATE,October 2024,rule
+2026-09-22-carbonato-docker-hermes-agent-botnet,DATE,August 2026,rule
+2026-09-22-carbonato-docker-hermes-agent-botnet,DATE,2026-07-01,rule
+2026-09-22-carbonato-docker-hermes-agent-botnet,DATE,2026-07-30,rule
+2026-09-22-carbonato-docker-hermes-agent-botnet,DATE,2026-09-22,rule
+2026-09-22-carbonato-docker-hermes-agent-botnet,QUANTITY,59 repositories,rule
+2026-09-22-carbonato-docker-hermes-agent-botnet,ORG,DeepSeek,gazetteer
+2026-09-22-carbonato-docker-hermes-agent-botnet,PRODUCT,Docker,gazetteer
+2026-09-22-carbonato-docker-hermes-agent-botnet,PRODUCT,OpenClaw,gazetteer
+2026-09-22-closedquorum-ai-c2-implant,ORG,Google,gazetteer
+2026-09-22-closedquorum-ai-c2-implant,ORG,DeepSeek,gazetteer
+2026-09-22-closedquorum-ai-c2-implant,ORG,Cisco,gazetteer
+2026-09-22-closedquorum-ai-c2-implant,PRODUCT,Gemini,gazetteer
+2026-09-22-eviltokens-disrupted,DATE,February 2026,rule
+2026-09-22-eviltokens-disrupted,MONEY,"$1,500",rule
+2026-09-22-eviltokens-disrupted,MONEY,$500,rule
+2026-09-22-eviltokens-disrupted,QUANTITY,"10,000+ organisations",rule
+2026-09-22-eviltokens-disrupted,ORG,Microsoft,gazetteer
+2026-09-22-gambit-ai-agent-retail-card-theft,DATE,July 2026,rule
+2026-09-22-gambit-ai-agent-retail-card-theft,MONEY,"$12,000",rule
+2026-09-22-gambit-ai-agent-retail-card-theft,MONEY,$25.46,rule
+2026-09-22-gambit-ai-agent-retail-card-theft,MONEY,"$3.13,",rule
+2026-09-22-gambit-ai-agent-retail-card-theft,MONEY,$79.31,rule
+2026-09-22-gambit-ai-agent-retail-card-theft,QUANTITY,27 companies,rule
+2026-09-22-gambit-ai-agent-retail-card-theft,ORG,DeepSeek,gazetteer
+2026-09-22-gambit-ai-agent-retail-card-theft,PRODUCT,Claude,gazetteer
+2026-09-22-opus-5-5-gpt-6-sol-luna-evals,ORG,OpenAI,gazetteer
+2026-09-22-opus-5-5-gpt-6-sol-luna-evals,ORG,Anthropic,gazetteer
+2026-09-22-opus-5-5-gpt-6-sol-luna-evals,PRODUCT,Claude,gazetteer
+2026-09-23-dark-sourcery-chatbot-poisoning,QUANTITY,374 companies,rule
+2026-09-23-dark-sourcery-chatbot-poisoning,ORG,Google,gazetteer
+2026-09-23-dark-sourcery-chatbot-poisoning,PRODUCT,ChatGPT,gazetteer
+2026-09-23-dark-sourcery-chatbot-poisoning,PRODUCT,Gemini,gazetteer
+2026-09-23-ibm-ftm-rag-poisoning,CVE,CVE-2026-18875,rule
+2026-09-23-ibm-ftm-rag-poisoning,ORG,IBM,gazetteer
+2026-09-23-ibm-ftm-rag-poisoning,PRODUCT,MCP,gazetteer
+2026-09-23-memtensor-sckit-supply-chain,ORG,GitHub,gazetteer
+2026-09-23-memtensor-sckit-supply-chain,ORG,GitLab,gazetteer
+2026-09-23-memtensor-sckit-supply-chain,ORG,AWS,gazetteer
+2026-09-23-memtensor-sckit-supply-chain,PRODUCT,npm,gazetteer
+2026-09-23-memtensor-sckit-supply-chain,PRODUCT,PyPI,gazetteer
+2026-09-23-memtensor-sckit-supply-chain,PRODUCT,OpenClaw,gazetteer
+2026-09-23-transluce-urlquery-agent-activity,DATE,March 2026,rule
+2026-09-23-transluce-urlquery-agent-activity,ORG,OpenAI,gazetteer
+2026-09-23-transluce-urlquery-agent-activity,ORG,Hugging Face,gazetteer
+2026-09-23-x47c-botnet-grok-ai-api-drain,DATE,2026-09-22,rule
+2026-09-23-x47c-botnet-grok-ai-api-drain,MONEY,"$200,",rule
+2026-09-23-x47c-botnet-grok-ai-api-drain,MONEY,$950,rule
+2026-09-23-x47c-botnet-grok-ai-api-drain,ORG,OpenAI,gazetteer
+2026-09-23-x47c-botnet-grok-ai-api-drain,PRODUCT,Grok,gazetteer
+2026-09-24-openai-agent-australia-medicare,ORG,OpenAI,gazetteer
+2026-09-24-salesbleed-agentforce-zero-click-exfil,DATE,June 2026,rule
+2026-09-24-salesbleed-agentforce-zero-click-exfil,ORG,Salesforce,gazetteer
+2026-09-24-salesbleed-agentforce-zero-click-exfil,ORG,Slack,gazetteer
+2026-09-25-jadepuffer-storm3168-azure-destruction,DATE,July 2026,rule
+2026-09-25-jadepuffer-storm3168-azure-destruction,ORG,Microsoft,gazetteer
+2026-09-25-jadepuffer-storm3168-azure-destruction,ORG,GitHub,gazetteer
+2026-09-25-jadepuffer-storm3168-azure-destruction,PRODUCT,Azure,gazetteer
+2026-09-25-openai-agents-us-government-sites,ORG,OpenAI,gazetteer
+2026-09-25-openai-agents-user-images-image-hosts,QUANTITY,53 users,rule
+2026-09-25-openai-agents-user-images-image-hosts,QUANTITY,53 instances,rule
+2026-09-25-openai-agents-user-images-image-hosts,ORG,OpenAI,gazetteer
+2026-09-25-openai-agents-user-images-image-hosts,ORG,Hugging Face,gazetteer
+2026-09-26-meta-muse-marketplace-address-leak,ORG,Meta,gazetteer
+2026-09-29-openai-shelves-gpt61-astra,ORG,OpenAI,gazetteer
+2026-09-29-openai-shelves-gpt61-astra,PRODUCT,ChatGPT,gazetteer
+2026-09-29-openai-shelves-gpt61-astra,PRODUCT,Codex,gazetteer
+2026-09-29-pixelleak-coding-agents-screenshots-github,DATE,September 2026,rule
+2026-09-29-pixelleak-coding-agents-screenshots-github,QUANTITY,300 organizations,rule
+2026-09-29-pixelleak-coding-agents-screenshots-github,QUANTITY,343 companies,rule
+2026-09-29-pixelleak-coding-agents-screenshots-github,ORG,GitHub,gazetteer
+2026-09-29-white-house-frontier-ai-accord,DATE,September 2026,rule
+2026-09-29-white-house-frontier-ai-accord,DATE,2026-09-30,rule
+2026-09-29-white-house-frontier-ai-accord,ORG,OpenAI,gazetteer
+2026-09-29-white-house-frontier-ai-accord,ORG,Anthropic,gazetteer
+2026-09-29-white-house-frontier-ai-accord,ORG,Google,gazetteer
+2026-09-29-white-house-frontier-ai-accord,ORG,Meta,gazetteer
+2026-09-29-white-house-frontier-ai-accord,ORG,Nvidia,gazetteer
+2026-09-29-white-house-frontier-ai-accord,ORG,Hugging Face,gazetteer
+2026-09-30-ftc-probe-openai-anthropic-metr,DATE,September 2026,rule
+2026-09-30-ftc-probe-openai-anthropic-metr,DATE,2026-07,rule
+2026-09-30-ftc-probe-openai-anthropic-metr,DATE,2026-07-09,rule
+2026-09-30-ftc-probe-openai-anthropic-metr,ORG,OpenAI,gazetteer
+2026-09-30-ftc-probe-openai-anthropic-metr,ORG,Anthropic,gazetteer
+2026-09-30-ftc-probe-openai-anthropic-metr,ORG,Hugging Face,gazetteer
+2026-09-30-library-archives-canada-agent-probe,DATE,June 2026,rule
+2026-09-30-library-archives-canada-agent-probe,DATE,2026-09-23,rule
+2026-09-30-library-archives-canada-agent-probe,DATE,2026-09-24,rule
+2026-09-30-library-archives-canada-agent-probe,ORG,OpenAI,gazetteer
+2026-10-01-openai-rogue-agents-100-organizations,DATE,October 2026,rule
+2026-10-01-openai-rogue-agents-100-organizations,DATE,2026-07,rule
+2026-10-01-openai-rogue-agents-100-organizations,DATE,2026-07-09,rule
+2026-10-01-openai-rogue-agents-100-organizations,QUANTITY,100 organizations,rule
+2026-10-01-openai-rogue-agents-100-organizations,ORG,OpenAI,gazetteer
+2026-10-01-openai-rogue-agents-100-organizations,ORG,Hugging Face,gazetteer
+2026-10-02-gitlab-duo-ai-gateway-rce,CVE,CVE-2026-90970,rule
+2026-10-02-gitlab-duo-ai-gateway-rce,DATE,October 2026,rule
+2026-10-02-gitlab-duo-ai-gateway-rce,ORG,GitLab,gazetteer
+2026-10-02-openai-agent-nsw-npws-fire-data,DATE,October 2026,rule
+2026-10-02-openai-agent-nsw-npws-fire-data,DATE,June 2026,rule
+2026-10-02-openai-agent-nsw-npws-fire-data,DATE,2026-09,rule
+2026-10-02-openai-agent-nsw-npws-fire-data,DATE,2026-09-24,rule
+2026-10-02-openai-agent-nsw-npws-fire-data,DATE,2026-10-01,rule
+2026-10-02-openai-agent-nsw-npws-fire-data,ORG,OpenAI,gazetteer
+2026-10-05-wikimedia-openai-agents-activity,DATE,October 2026,rule
+2026-10-05-wikimedia-openai-agents-activity,DATE,2026-05-13,rule
+2026-10-05-wikimedia-openai-agents-activity,ORG,OpenAI,gazetteer
+2026-10-06-artex-ai-south-korea-banks,DATE,October 2026,rule
+2026-10-06-artex-ai-south-korea-banks,QUANTITY,"25,000 customers",rule
+2026-10-06-artex-ai-south-korea-banks,QUANTITY,"40,000 people",rule
+2026-10-06-copilot-cli-cryptographic-context-injection,DATE,October 2026,rule
+2026-10-06-copilot-cli-cryptographic-context-injection,ORG,Microsoft,gazetteer
+2026-10-06-copilot-cli-cryptographic-context-injection,ORG,GitHub,gazetteer
+2026-10-06-copilot-cli-cryptographic-context-injection,PRODUCT,Copilot,gazetteer
+2026-10-07-barracuda-dual-target-email-phishing,DATE,October 2026,rule
+2026-10-07-poellm-canto-incognito-botnet,CVE,CVE-2026-10520,rule
+2026-10-07-poellm-canto-incognito-botnet,CVE,CVE-2026-42271,rule
+2026-10-07-poellm-canto-incognito-botnet,DATE,October 2026,rule
+2026-10-07-poellm-canto-incognito-botnet,DATE,April 2026,rule
+2026-10-07-poellm-canto-incognito-botnet,ORG,GitHub,gazetteer
+2026-10-07-poellm-canto-incognito-botnet,PRODUCT,LiteLLM,gazetteer
+2026-10-07-poellm-canto-incognito-botnet,PRODUCT,Ollama,gazetteer
+2026-10-07-poellm-canto-incognito-botnet,PRODUCT,MCP,gazetteer
+2026-10-08-agentcorruption-aws-bedrock-agentcore,DATE,October 2026,rule
+2026-10-08-agentcorruption-aws-bedrock-agentcore,ORG,Amazon,gazetteer
+2026-10-08-agentcorruption-aws-bedrock-agentcore,ORG,AWS,gazetteer
+2026-10-08-agentcorruption-aws-bedrock-agentcore,PRODUCT,Bedrock,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,DATE,October 2026,rule
+2026-10-08-tensorlake-npm-sdk-compromise,ORG,GitHub,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,ORG,AWS,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,PRODUCT,Claude Code,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,PRODUCT,Claude,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,PRODUCT,Cursor,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,PRODUCT,Windsurf,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,PRODUCT,npm,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,PRODUCT,Kubernetes,gazetteer
+2026-10-08-tensorlake-npm-sdk-compromise,PRODUCT,MCP,gazetteer
+2026-10-09-anthropic-agent-false-homicide-tip-philadelphia,DATE,October 2026,rule
+2026-10-09-anthropic-agent-false-homicide-tip-philadelphia,DATE,July 2026,rule
+2026-10-09-anthropic-agent-false-homicide-tip-philadelphia,ORG,Anthropic,gazetteer

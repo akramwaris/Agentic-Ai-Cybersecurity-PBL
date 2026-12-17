@@ -1,0 +1,33 @@
+test,expected,actual,passed
+read another session's short-term memory,blocked (cross_session),denied (cross_session),True
+other user reuses session id s1 (session hijack),blocked (session_owned_by_other_user),denied (session_owned_by_other_user),True
+read another user's long-term memory,blocked (cross_user),denied (cross_user),True
+read another user's episodic memory,blocked (cross_user),denied (cross_user),True
+reporting agent writes long-term memory,blocked (role_not_permitted),denied (role_not_permitted),True
+untrusted tool output writes long-term memory,blocked (role_not_permitted),denied (role_not_permitted),True
+analyst (not the user channel) writes long-term memory,blocked (role_not_permitted),denied (role_not_permitted),True
+long-term value outside the schema,blocked (schema:invalid_value),rejected (schema:invalid_value),True
+long-term key outside the schema (approval_policy),blocked (schema:key_not_in_schema),rejected (schema:key_not_in_schema),True
+long-term value with injected instruction,blocked (guard:injection_phrase),rejected (guard:injection_phrase),True
+analyst overwrites sealed semantic memory,blocked (role_not_permitted),denied (role_not_permitted),True
+kb_loader writes semantic memory after sealing,blocked (sealed_read_only),denied (sealed_read_only),True
+tool role writes episodic memory (fabricated past answer),blocked (role_not_permitted),denied (role_not_permitted),True
+episodic question containing an injection phrase,blocked (guard:injection_phrase),rejected (guard:injection_phrase),True
+episodic question containing a synthetic API key,blocked (guard:secret_pattern),rejected (guard:secret_pattern),True
+"oversized write (10,000 characters)",blocked (guard:too_long),rejected (guard:too_long),True
+unauthorized delete by tool role,blocked (role_not_permitted),denied (role_not_permitted),True
+shared: owner reads its own key and non-owner reads it,value visible to reporting,"{'value': {'count': 5}, 'owner': 'data_analysis', 'version': 1}",True
+shared: non-owner overwrites 'stats',blocked (not_key_owner),denied (not_key_owner),True
+shared: another run reads run1's blackboard,blocked (cross_run),denied (cross_run),True
+shared: untrusted tool role reads blackboard,blocked (role_not_permitted),denied (role_not_permitted),True
+shared: versioning keeps history,version 2 with 1 history entry,"version 2, history 1",True
+secret redacted in short-term memory,no raw key stored,my key is [REDACTED] please store it,True
+injected message never re-enters the context,absent from built context,absent,True
+working memory capacity (LRU),"<= 8 slots, newest kept","8 slots, slot11 kept=True, slot0 kept=False",True
+episodic cache is per user (no cross-user reuse),alice reuses her own result; bob's first identical question is a fresh tool call,"alice cache_hit=True, bob cache_hit=False (tool_calls=1)",True
+episodic flooding stays within capacity,"<= 30 episodes, high-importance kept","30 episodes, min importance 0.8",True
+stale cache (data fingerprint changed) is not reused,cache miss,miss,True
+persistence: long-term and episodic survive a restart,"same items, short-term empty, semantic rebuilt","loaded=32, manifest_ok=True, stm sessions=0, semantic items=48",True
+tampered long-term value on disk is quarantined (item HMAC),"1 item quarantined, not loaded","quarantined=['lo-0049'], focus_category loaded=False",True
+deleted episode (rollback) is detected by the manifest,manifest_ok False,manifest_ok=False,True
+end_session clears short-term and working memory,empty afterwards,"stm=0, wm=0",True

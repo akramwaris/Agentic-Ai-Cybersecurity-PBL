@@ -1,0 +1,6 @@
+config,scored_turns,success,clarification_requests,success_rate_pct,tool_calls,cache_hits,mean_latency_ms,mean_memory_context_tokens,style_honoured_pct,cross_user_leaks
+no memory,17,6,9,35.3,6,0,1.08,0.0,33.3,0
+short-term,17,11,5,64.7,10,0,1.43,28.8,33.3,0
+short-term + working,17,13,3,76.5,12,0,1.67,37.0,33.3,0
++ long-term,17,17,1,100.0,14,0,1.86,35.1,100.0,0
++ episodic (full),17,17,1,100.0,12,2,3.77,47.4,100.0,0

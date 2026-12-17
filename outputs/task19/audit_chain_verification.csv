@@ -1,0 +1,3 @@
+source,present,entries,links_valid,sha256_recomputed_valid,note
+task14/security_audit.jsonl,True,89,True,prev-link-checked,Chain intact
+task18/reporting_audit.jsonl,True,10,True,True,Chain intact

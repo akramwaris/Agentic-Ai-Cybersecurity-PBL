@@ -1,0 +1,13 @@
+category,n_incidents,top_terms
+MCP,31,"mcp, server, cveid, mcp server, malicious, attacker, tool, cvss, code, malicious mcp"
+IPI,52,"instructions, injection, agent, prompt, data, url, prompt injection, user, copilot, attacker"
+ROGUE,31,"deletes, code, agent, deleted, user, rogue, production, company, data, mail"
+CRED,64,"github, api, claude, credentials, token, code, attacker, agent, npm, keys"
+EXFIL,35,"data, user, url, agent, security, instructions, injection, parameter, copilot, prompt"
+WEAPON,61,"campaign, intrusion, attack, actor, malware, claude, agent, report, anthropic, api"
+SUPPLY,39,"github, malicious, code, npm, credentials, packages, repositories, claude, worm, compromised"
+INFRA,50,"cveid, cvss, agent, unauthenticated, cveid cvss, instances, keys, mcp, api, rce"
+SANDBOX,26,"sandbox, cli, cveid, code, cursor, fixed, codex, commands, user, command"
+GOV,67,"openai, frontier, capability, anthropic, models, safety, agents, cyber, agent, publishes"
+EVAL,31,"openai, agents, hugging face, hugging, face, activity, model, anthropic, incident, did"
+OTHER,24,"voice, clawdbot, deepfake voice, deepfake, payments, indexed, openclaw, million, gemini flash, gemini"

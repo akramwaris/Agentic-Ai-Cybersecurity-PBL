@@ -1,0 +1,9 @@
+tool,viewer,analyst,ml_analyst,tester
+search_incidents,allow,allow,allow,allow
+get_incident,allow,allow,allow,allow
+calculate_statistics,allow,allow,allow,allow
+get_taxonomy,allow,allow,allow,allow
+retrieve_similar_incidents,-,allow,allow,-
+predict_severity,-,-,allow,-
+predict_harm,-,-,allow,-
+simulate_slow_query,-,-,-,allow

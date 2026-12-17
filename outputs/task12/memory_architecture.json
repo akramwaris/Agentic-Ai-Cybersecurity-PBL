@@ -1,0 +1,107 @@
+{
+  "short_term": {
+    "scope": "session",
+    "persisted": false,
+    "read": [
+      "analyst",
+      "supervisor"
+    ],
+    "write": [
+      "analyst",
+      "supervisor"
+    ],
+    "bound": "6 raw messages, older ones compacted"
+  },
+  "working": {
+    "scope": "session",
+    "persisted": false,
+    "read": [
+      "analyst",
+      "data_analysis",
+      "knowledge_retrieval",
+      "prediction",
+      "supervisor"
+    ],
+    "write": [
+      "analyst",
+      "data_analysis",
+      "knowledge_retrieval",
+      "prediction",
+      "supervisor"
+    ],
+    "bound": "8 slots, LRU"
+  },
+  "long_term": {
+    "scope": "user",
+    "persisted": true,
+    "read": [
+      "analyst",
+      "reporting",
+      "supervisor",
+      "user_channel"
+    ],
+    "write": [
+      "user_channel"
+    ],
+    "bound": "schema keys only: focus_category, focus_year, answer_style"
+  },
+  "episodic": {
+    "scope": "user",
+    "persisted": true,
+    "read": [
+      "analyst",
+      "supervisor",
+      "verification"
+    ],
+    "write": [
+      "analyst",
+      "supervisor"
+    ],
+    "bound": "30 episodes, evict by importance then age"
+  },
+  "semantic": {
+    "scope": "global (read-only)",
+    "persisted": "rebuilt from KB",
+    "read": [
+      "analyst",
+      "data_analysis",
+      "knowledge_retrieval",
+      "mitigation",
+      "prediction",
+      "reporting",
+      "supervisor",
+      "threat_intel",
+      "verification"
+    ],
+    "write": [
+      "kb_loader"
+    ],
+    "bound": "sealed after build"
+  },
+  "shared": {
+    "scope": "team run",
+    "persisted": false,
+    "read": [
+      "analyst",
+      "data_analysis",
+      "knowledge_retrieval",
+      "mitigation",
+      "prediction",
+      "reporting",
+      "supervisor",
+      "threat_intel",
+      "verification"
+    ],
+    "write": [
+      "data_analysis",
+      "knowledge_retrieval",
+      "mitigation",
+      "prediction",
+      "reporting",
+      "supervisor",
+      "threat_intel",
+      "verification"
+    ],
+    "bound": "key ownership, versioned"
+  }
+}

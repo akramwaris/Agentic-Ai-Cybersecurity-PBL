@@ -1,0 +1,14 @@
+spec,mcp_value,direct_value,match
+"{""metric"": ""count""}",395,395,True
+"{""metric"": ""count"", ""attack_label"": ""MCP"", ""severity"": ""critical""}",1,1,True
+"{""metric"": ""share"", ""attack_label"": ""IPI""}",13.2,13.2,True
+"{""metric"": ""harm_rate"", ""attack_label"": ""CRED""}",67.2,67.2,True
+"{""metric"": ""by_year"", ""severity"": ""critical""}","{'2025': 9, '2026': 39}","{'2025': 9, '2026': 39}",True
+"{""metric"": ""by_attack_label""}","{'MCP': 31, 'IPI': 52, 'ROGUE': 31, 'CRED': 64, 'EXFIL': 35,","{'MCP': 31, 'IPI': 52, 'ROGUE': 31, 'CRED': 64, 'EXFIL': 35,",True
+"{""metric"": ""severity_distribution"", ""year"": 2026}","{'info': 69, 'low': 4, 'medium': 47, 'high': 114, 'critical'","{'info': 69, 'low': 4, 'medium': 47, 'high': 114, 'critical'",True
+"{""metric"": ""multi_label""}",113,113,True
+"{""metric"": ""count"", ""confirmed_harm"": true, ""year"": 2025}",42,42,True
+"{""metric"": ""harm_rate"", ""attack_label"": ""OTHER""}",45.8,45.8,True
+search_incidents(attack_label=MCP),5 hits,"all hits carry the label, ids and URLs exist in the archive",True
+search_incidents(attack_label=EXFIL),5 hits,"all hits carry the label, ids and URLs exist in the archive",True
+search_incidents(attack_label=SUPPLY),5 hits,"all hits carry the label, ids and URLs exist in the archive",True

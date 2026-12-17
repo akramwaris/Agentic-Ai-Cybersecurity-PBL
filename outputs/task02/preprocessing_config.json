@@ -1,0 +1,51 @@
+{
+  "seed": 42,
+  "attack_codes": [
+    "MCP",
+    "IPI",
+    "ROGUE",
+    "CRED",
+    "EXFIL",
+    "WEAPON",
+    "SUPPLY",
+    "INFRA",
+    "SANDBOX",
+    "GOV",
+    "EVAL",
+    "OTHER"
+  ],
+  "severity_order": [
+    "info",
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ],
+  "confidence_order_assumed_a_is_strongest": [
+    "d",
+    "c",
+    "b",
+    "a"
+  ],
+  "time_split_cutoff_date": "2026-09-04",
+  "tfidf": {
+    "stop_words": "english",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 5000,
+    "sublinear_tf": true,
+    "fitted_on": "train rows of split_random only",
+    "vocabulary_size": 3071
+  },
+  "split_sizes_random": {
+    "train": 316,
+    "test": 79
+  },
+  "split_sizes_time": {
+    "train": 317,
+    "test": 78
+  }
+}

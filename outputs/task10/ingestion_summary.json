@@ -1,0 +1,16 @@
+{
+  "n_incidents": 395,
+  "n_incident_chunks": 584,
+  "n_taxonomy_chunks": 60,
+  "embedder": "LSA (TF-IDF + SVD, not a transformer)",
+  "store": "numpy",
+  "reranker": "lexical-feature reranker (0.35 dense + 0.35 BM25 + 0.20 term coverage + 0.10 bigram match; weights fixed in advance)",
+  "generator": "extractive composer",
+  "top_k": 5,
+  "cand_n": 40,
+  "chunk_words": 90,
+  "coverage_threshold": 0.5,
+  "n_queries": 32,
+  "manual_labels": false,
+  "seed": 42
+}

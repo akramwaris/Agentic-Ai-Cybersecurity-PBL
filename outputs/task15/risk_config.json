@@ -1,0 +1,70 @@
+{
+  "formula": "R = 0.40*S + 0.30*H + 0.20*E + 0.10*A",
+  "weights": {
+    "S": 0.4,
+    "H": 0.3,
+    "E": 0.2,
+    "A": 0.1
+  },
+  "severity_map": {
+    "info": 10,
+    "low": 30,
+    "medium": 50,
+    "high": 75,
+    "critical": 100
+  },
+  "region_reach": {
+    "global_": 1.0,
+    "multi": 0.7,
+    "single": 0.4
+  },
+  "kind_exposure": {
+    "incident": 1.0,
+    "vulnerability": 0.8,
+    "report": 0.5,
+    "research": 0.4,
+    "policy": 0.2
+  },
+  "ai_involvement_score": {
+    "confirmed": 1.0,
+    "unverified": 0.5,
+    "disputed": 0.3,
+    "not-applicable": 0.0
+  },
+  "attack_autonomy": {
+    "ROGUE": 1.0,
+    "MCP": 0.9,
+    "IPI": 0.8,
+    "SANDBOX": 0.8,
+    "SUPPLY": 0.6,
+    "EXFIL": 0.6,
+    "CRED": 0.5,
+    "INFRA": 0.4,
+    "WEAPON": 0.4,
+    "OTHER": 0.3,
+    "EVAL": 0.2,
+    "GOV": 0.1
+  },
+  "exposure_formula": "E = 100*(0.40*region_reach + 0.40*kind_exposure + 0.20*landmark)",
+  "autonomy_formula": "A = 100*(0.5*ai_involvement + 0.5*max attack autonomy)",
+  "tiers": [
+    {
+      "min_score": 80,
+      "name": "CRITICAL"
+    },
+    {
+      "min_score": 60,
+      "name": "HIGH"
+    },
+    {
+      "min_score": 35,
+      "name": "MEDIUM"
+    },
+    {
+      "min_score": 0,
+      "name": "LOW"
+    }
+  ],
+  "seed": 42,
+  "status": "heuristic, not a validated standard"
+}

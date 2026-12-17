@@ -1,0 +1,9 @@
+strategy,label_agreement,severity_agreement,parse_rate_at_temp
+zero_shot,1.0,1.0,1.0
+few_shot,1.0,1.0,1.0
+role_based,1.0,1.0,1.0
+structured_json,1.0,1.0,1.0
+react,1.0,1.0,1.0
+plan_execute,1.0,1.0,1.0
+reflection,1.0,1.0,1.0
+grounded,1.0,1.0,1.0

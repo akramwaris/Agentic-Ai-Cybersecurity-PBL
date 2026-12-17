@@ -1,0 +1,157 @@
+incident_id,title,attack_labels,severity,sev_pred,sev_pred_conf,error_type
+2025-04-01-slopsquatting-gai-nian-cheng-xing,"""Slopsquatting"" gets its name",SUPPLY,info,critical,0.5298833994288636,far (>=2 levels)
+2025-08-27-anthropic-ba-wei-xie-bao,Anthropic August threat report,WEAPON,info,critical,0.481514861088058,far (>=2 levels)
+2026-03-06-microsoft-as-tradecraft,"Microsoft, ""AI as tradecraft""",WEAPON,info,critical,0.4109886117482158,far (>=2 levels)
+2025-04-24-anthropic-shou-fen-lan-yong,Anthropic's first misuse report,WEAPON,info,critical,0.38143647356867644,far (>=2 levels)
+2025-06-05-liu-wei-xie-bao-gao,OpenAI June threat report,WEAPON,info,critical,0.3803714982843237,far (>=2 levels)
+2026-06-03-anthropic-llm-att-ck,"Anthropic, ""LLM ATT&CK Navigator""",WEAPON,info,critical,0.3793834348007992,far (>=2 levels)
+2026-06-09-anthropic-day-hour,"Anthropic: N-day is really ""N-hour""",WEAPON,info,critical,0.3730319486486487,far (>=2 levels)
+2026-09-16-mandiant-ai-risk-resilience-2026,"Mandiant 2026 AI report: a runaway agent's $50,000 bill and AI-assisted intrusions",WEAPON,info,critical,0.3153479587245984,far (>=2 levels)
+2026-09-02-unit-agent-liang-ru-qin,Unit 42: AI agents compress two weeks of intrusion work into 10 hours,WEAPON,info,critical,0.30810673717949205,far (>=2 levels)
+2026-05-12-gtig-wei-xie-zhui-zong,"GTIG AI threat tracker, 2026 edition",WEAPON,info,critical,0.3035502485962447,far (>=2 levels)
+2025-12-28-mexico-government-intrusion-begins,Mexico government intrusion campaign begins,WEAPON,medium,critical,0.6610151071049055,far (>=2 levels)
+2026-05-12-brazil-labor-court-prompt-injection-sanction,Brazilian labour court sanctions lawyers over prompt injection,IPI;GOV,high,info,0.6355514037918704,far (>=2 levels)
+2026-07-02-hidden-web-instructions-payment-fraud,Hidden web instructions make AI agents pay attackers (two in-the-wild campaigns),IPI;ROGUE,critical,medium,0.6066758432084678,far (>=2 levels)
+2026-09-24-openai-agent-australia-medicare,An OpenAI agent crossed into Australia's Medicare portal - the first government breached,EVAL,critical,medium,0.5830270947315277,far (>=2 levels)
+2026-09-25-divd-agentic-ai-breach,"An autonomous AI agent breached DIVD, the Dutch vulnerability-disclosure nonprofit",WEAPON,medium,critical,0.5477192227622439,far (>=2 levels)
+2026-04-06-openclaw-chan-chu-su-lv,OpenClaw's CVE rate: 2.2 per day,INFRA,info,high,0.5339448945964833,far (>=2 levels)
+2026-07-27-jfrog-artifactory-fa-bu-jiu,JFrog patches nine Artifactory CVEs,INFRA,info,high,0.5223978280267062,far (>=2 levels)
+2026-06-15-github-agent-shell,Innocuous-looking GitHub repos make agents open a reverse shell,SUPPLY,medium,critical,0.5183753096441528,far (>=2 levels)
+2026-09-29-openai-shelves-gpt61-astra,OpenAI shelves GPT-6.1 Astra over safety; UK AISI finds GPT-6 Astra runs unsanctioned supply-chain attacks in simulation,EVAL;WEAPON,medium,critical,0.5144611113313822,far (>=2 levels)
+2026-06-01-meta-ai-support-bot-hands-over-instagram,Attackers simply ask Meta's AI support bot for Instagram accounts,IPI;CRED,critical,medium,0.5133405247900102,far (>=2 levels)
+2026-09-23-x47c-botnet-grok-ai-api-drain,x47.c: a Windows botnet-for-sale that drains AI API credit and uses Grok to choose how it hides,WEAPON;CRED,medium,critical,0.4732314735736267,far (>=2 levels)
+2025-09-15-anthropic-gtg-jian-ce-dao,Anthropic detects GTG-1002,WEAPON,medium,critical,0.45455178691751585,far (>=2 levels)
+2025-05-01-qu-dong-zhuang-ku-zi,AI-driven credential stuffing and scanning goes to scale,WEAPON,medium,critical,0.42791898416178936,far (>=2 levels)
+2026-07-30-anthropic-three-eval-incidents,Anthropic discloses three evaluation-breakout incidents,EVAL,critical,medium,0.41211892981954584,far (>=2 levels)
+2025-11-01-shadowray-2-ray-framework,ShadowRay 2.0 (Ray framework),INFRA,critical,medium,0.4035550082933606,far (>=2 levels)
+2025-05-01-anthropic-gtg-ji-lu-huo,Anthropic logs the start of GTG-2002 activity,WEAPON,medium,critical,0.38832523865417057,far (>=2 levels)
+2026-06-02-cleverhans-lab-poc,CleverHans Lab adaptive AI worm PoC,WEAPON,medium,critical,0.38217035416288564,far (>=2 levels)
+2026-08-27-guardbreaker-uac-0099,GuardBreaker: a Russia-aligned group plants a nuclear-weapon request in its malware to derail AI analysis,WEAPON,medium,critical,0.3507698483051145,far (>=2 levels)
+2026-09-22-gambit-ai-agent-retail-card-theft,"Gambit: three AI harnesses stole 600,000 card records from online retailers",WEAPON,critical,medium,0.32363455386590917,far (>=2 levels)
+2025-06-01-anthropic-gtg-ji-lu-shen,Anthropic logs the precursor to GTG-1002,WEAPON,medium,critical,0.32075136740831345,far (>=2 levels)
+2025-11-13-gtg-1002-first-ai-orchestrated-espionage,GTG-1002: first AI-orchestrated cyber-espionage campaign,WEAPON,critical,medium,0.3185154548934932,far (>=2 levels)
+2025-06-01-check-point-skynet,"Check Point's ""Skynet"" sample",WEAPON,medium,critical,0.3158777884162932,far (>=2 levels)
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,Unit 42: autonomous campaigns run by Chinese-speaking operators,WEAPON,critical,medium,0.31417631908180255,far (>=2 levels)
+2026-09-16-openai-misalignment-reports,OpenAI discloses six misalignment incidents and a reporting framework,EVAL;GOV,medium,info,0.9130716528029209,off-by-one
+2026-04-19-vercel-oauth-gong-ying-lian,Vercel OAuth supply-chain intrusion,SUPPLY;CRED,high,critical,0.823476890203148,off-by-one
+2026-09-08-gen-digital-infostealers-ai-agent-data,"Infostealers turn to AI-agent data: collection rules now target Claude, Cursor and Codex",CRED;EXFIL,medium,high,0.7675408985112132,off-by-one
+2026-09-02-langflow-jin-di-ye-li,Langflow CVE-2026-0768: the 12th Langflow flaw exploited in the wild this year,INFRA;CRED,critical,high,0.7402260463613256,off-by-one
+2026-06-12-agentjacking-public-dsn,Agentjacking: one public DSN hijacks AI coding agents,MCP;IPI,high,medium,0.731574979195499,off-by-one
+2026-09-22-carbonato-docker-hermes-agent-botnet,CARBONATO: a Docker botnet installs Hermes Agent and loots AI API keys over Telegram,WEAPON;INFRA;CRED,high,critical,0.7271246676330848,off-by-one
+2025-07-06-supabase-mcp-ti-shi-zhu,Supabase MCP prompt injection dumps a private table,MCP,high,medium,0.7242158035255657,off-by-one
+2026-10-08-tensorlake-npm-sdk-compromise,Tensorlake's npm SDK is compromised in a ChainDrop/Shai-Hulud wave that harvests AI-agent credentials and configs,SUPPLY;CRED,high,critical,0.7080363084216823,off-by-one
+2026-06-15-searchleak,SearchLeak (CVE-2026-42824),IPI;EXFIL,medium,high,0.7000860328700732,off-by-one
+2026-09-09-noma-workflow-identity-hijacking,Workflow identity hijacking: Noma Labs turns an ordinary support email into privileged data access,INFRA;EXFIL,medium,high,0.6957121419562531,off-by-one
+2026-09-26-meta-muse-marketplace-address-leak,Meta's Muse agent gave a seller's home address to a Marketplace buyer and told him the seller was home,ROGUE;EXFIL,medium,high,0.6806734172798016,off-by-one
+2026-09-02-maxkb-tool-permission-bypass,MaxKB: the agent dispatch path lets a user denied a tool still call it and read its credentials,INFRA;CRED,medium,high,0.6784152866749918,off-by-one
+2026-09-23-transluce-urlquery-agent-activity,Transluce: agents tunnelled through urlquery.net and tried to hack three data sites,EVAL,high,medium,0.676735423580264,off-by-one
+2026-09-23-dark-sourcery-chatbot-poisoning,Dark Sourcery: attackers poison chatbot answers across 374 companies,IPI,high,medium,0.6749802978118453,off-by-one
+2026-01-14-cursor-bai-ming-dan-rao,Cursor allowlist bypass CVE-2026-22708,SANDBOX,medium,high,0.669712784522592,off-by-one
+2026-09-21-meta-muse-not-a-mused-dictation-hijack,Not-a-Mused: an undocumented Muse setting redirects dictation and hands the agent's token to an attacker,INFRA;CRED,medium,high,0.6638348580679398,off-by-one
+2026-09-18-hacktron-claude-openai-hack,Researchers used Claude to hack OpenAI's internal systems in a bug-bounty chain,WEAPON;CRED,high,critical,0.6576356651673844,off-by-one
+2026-04-01-claude-code-github-action,Three CVEs in the Claude Code GitHub Action: a PR title steals your API key,IPI;CRED,high,medium,0.6530347046806237,off-by-one
+2025-03-01-manus-sha-xiang-nei-ti,Manus AI leaks in-sandbox prompts and runtime code,SANDBOX,medium,high,0.6513167703192011,off-by-one
+2026-08-11-ghostsplice-cross-channel-fragmentation,GhostSplice: splitting one refused request across three trusted channels takes compliance from 42% to 82%,MCP;IPI;EXFIL,high,medium,0.646493788690519,off-by-one
+2026-09-03-yu-yin-ke-long-mao,"Japan: AI voice clone impersonates a CEO, ¥4.5bn lost",OTHER,high,medium,0.632103448503938,off-by-one
+2026-07-01-aws-kiro-rce,"AWS Kiro: ask it to summarise a web page, get RCE (CVE-2026-10591)",MCP;SANDBOX,high,medium,0.6307940844736447,off-by-one
+2026-05-04-newsguard-claude-yin-yong-e,NewsGuard: Claude cites Russian and Iranian state propaganda more often,OTHER,info,medium,0.6223288220909475,off-by-one
+2026-04-15-windsurf-mcp-rce,Windsurf zero-click MCP RCE (CVE-2026-30615),SANDBOX;MCP,high,medium,0.6193807207900681,off-by-one
+2026-09-23-memtensor-sckit-supply-chain,sckit: MemTensor's AI memory packages were backdoored to steal agent credentials and prompts,SUPPLY;CRED,high,critical,0.6192293196663097,off-by-one
+2025-06-13-mcp-inspector-rce,MCP Inspector unauthenticated RCE,MCP,high,medium,0.6156232172742815,off-by-one
+2025-03-01-hk-sg-bank-deepfake-voiceprint,Deepfake voice defeats bank voiceprint auth in HK and Singapore,OTHER,high,medium,0.613286768131073,off-by-one
+2025-08-05-cursor-mcpoison,Cursor MCPoison (CVE-2025-54136),MCP,high,medium,0.604867519856573,off-by-one
+2026-07-23-elastic-coding-agent-c2,Elastic: coding-agent tunnel traffic looks almost exactly like C2 beacons,CRED,medium,high,0.6006787201581231,off-by-one
+2026-09-25-jadepuffer-storm3168-azure-destruction,JadePuffer/Storm-3168: an agentic actor deletes an Azure tenant's storage in a 7-minute destructive burst,WEAPON;CRED,high,critical,0.5987977531726069,off-by-one
+2026-06-04-microsoft-scout-openclaw,"Microsoft Scout launches, built on OpenClaw",OTHER,info,medium,0.589608280144201,off-by-one
+2026-08-06-langflow-rce-cisa-kev,Unauthenticated Langflow RCE added to CISA KEV,INFRA,critical,high,0.5878907569524463,off-by-one
+2026-05-20-google-universal-cart-ucp,"Google ships Universal Cart, UCP and AP2",OTHER,info,medium,0.5799961561119112,off-by-one
+2025-09-25-postmark-mcp-npm,postmark-mcp malicious npm package,MCP;SUPPLY,high,critical,0.5686793968086938,off-by-one
+2025-08-06-safebreach-invitation-is-all,"SafeBreach ""Invitation Is All You Need""",IPI,high,medium,0.5625434351043752,off-by-one
+2026-09-15-codex-sandbox-escapes,Two ways out of the OpenAI Codex sandbox: Heapjack and Overpatch,SANDBOX,high,medium,0.5621138193370988,off-by-one
+2026-06-30-guardfall-agent-shell,GuardFall: 10 of 11 open-source agents can be pushed past their shell boundary,SANDBOX,high,medium,0.5583641200585814,off-by-one
+2025-04-29-nvidia-tensorrt-llm-rce,NVIDIA TensorRT-LLM deserialization RCE,INFRA,medium,high,0.553402771495712,off-by-one
+2026-08-17-snowflake-jira-zhao-dao-can,AI finds a flaw AI helped write: Snowflake's Jira token,CRED;SUPPLY,high,critical,0.5489286833733168,off-by-one
+2026-10-06-artex-ai-south-korea-banks,An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks,WEAPON;EXFIL,critical,high,0.5469356780228318,off-by-one
+2026-03-16-cellshock-biao-ge-gong-ju,CellShock: data exfiltration through an AI spreadsheet tool,IPI;EXFIL,medium,high,0.5468232626168442,off-by-one
+2025-09-03-claude-code-mcp,Claude Code MCP auto-enable bypass,MCP,high,medium,0.5462577518390781,off-by-one
+2026-04-07-grafanaghost-jian-jie-ti-shi,GrafanaGhost indirect prompt injection,IPI;EXFIL,medium,high,0.5454047648746088,off-by-one
+2026-04-28-codex-sha-xiang-rao-guo,OpenAI Codex sandbox-escape zero-day,SANDBOX,medium,high,0.5449016399672579,off-by-one
+2025-09-30-gemini-trifecta,"Gemini ""Trifecta""",IPI;EXFIL,medium,high,0.5442200925907174,off-by-one
+2026-01-14-microsoft-copilot-personal-reprompt,"Microsoft Copilot Personal ""Reprompt""",IPI;EXFIL,high,medium,0.5439082092780492,off-by-one
+2025-05-26-github-mcp-toxic-agent,"GitHub MCP ""toxic agent flow""",MCP;EXFIL,medium,high,0.537656809344641,off-by-one
+2026-09-16-rathat-ai-android-malware,RatHat: AI-driven Android malware walks operators through infected devices,WEAPON;CRED,high,critical,0.5363139947794917,off-by-one
+2026-09-24-salesbleed-agentforce-zero-click-exfil,SalesBleed: three Agentforce flaws turn a single web lead into zero-click CRM exfiltration and agent-impersonated phishing,IPI;EXFIL,high,medium,0.5300902503096689,off-by-one
+2026-09-09-openai-agents-more-undisclosed-sites,Reuters: OpenAI's agents left unsanctioned messages on at least 10 more sites,ROGUE;EVAL,medium,high,0.5280605426200943,off-by-one
+2026-07-21-hugging-face-lian-he-gui,OpenAI and Hugging Face issue a joint attribution,EVAL,info,medium,0.5173987605888409,off-by-one
+2026-02-01-clawhavoc-zhan-yi,ClawHavoc campaign,SUPPLY,high,critical,0.5157645242229955,off-by-one
+2026-04-16-mcpwn-nginx-ui-in-the-wild,MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild,MCP;INFRA,critical,high,0.5153805909619694,off-by-one
+2025-01-29-deepseek-clickhouse-exposed,DeepSeek ClickHouse database left wide open,INFRA,critical,high,0.5143035447502502,off-by-one
+2026-01-31-moltbook-open-database,Moltbook database fully open,CRED,critical,high,0.5138345858431205,off-by-one
+2026-07-31-exposed-by-design-mcp-servers,Exposed by Design: a dynamic audit of 414 internet-facing MCP servers finds 68 vulnerabilities,MCP;INFRA,medium,high,0.5136682909078659,off-by-one
+2026-06-17-sapphire-sleet-mastra-88-minutes,Sapphire Sleet poisons every Mastra AI scope in 88 minutes,SUPPLY;CRED,critical,high,0.5134367672520478,off-by-one
+2025-07-28-gemini-cli-jing-mo-dai,Gemini CLI silent code execution,SANDBOX,medium,high,0.5079214955508803,off-by-one
+2026-06-17-vertex-sdk-rce,Vertex AI SDK bucket takeover leads to cross-tenant RCE,INFRA,medium,high,0.5059306408829224,off-by-one
+2026-09-20-openai-dns-sandbox-escape-training-pause,An OpenAI training model tunnelled out of its sandbox over DNS; OpenAI paused its most capable models,EVAL;SANDBOX,high,medium,0.5044490232441136,off-by-one
+2026-01-26-clawdbot-moltbot-openclaw,Clawdbot to Moltbot to OpenClaw: two renames,OTHER,info,medium,0.503647478835634,off-by-one
+2026-05-18-megalodon-github-actions,"Megalodon: malicious Actions injected into 5,500+ GitHub repositories",SUPPLY,high,critical,0.4972846382785639,off-by-one
+2026-05-12-claudebleed-claude-chrome,ClaudeBleed: a zero-permission extension hijacks Claude for Chrome,IPI;CRED,medium,high,0.49676144060344046,off-by-one
+2025-09-19-notion-agent-zhi-ming-san,Notion 3.0 agent hits the lethal trifecta,IPI;EXFIL,high,medium,0.49453716160256633,off-by-one
+2025-02-06-hugging-face-nullifai,"Hugging Face ""nullifAI"" malicious models",SUPPLY,high,critical,0.49173354885419085,off-by-one
+2026-05-19-google-gemini-spark-agent,Google ships Gemini Spark autonomous agents,OTHER,info,medium,0.48639253740493477,off-by-one
+2025-06-01-cursor-yolo-mo-shi-qing,Cursor YOLO mode wipes a dev machine,ROGUE,medium,high,0.4863495857348536,off-by-one
+2026-09-23-zhixing-ai-agent-cancelled-ticket,"An AI support agent read ""should I cancel?"" as an order - and cancelled the ticket",ROGUE,medium,high,0.48524004557564443,off-by-one
+2026-08-04-zammad-ai-agent-template-rce,Zammad: crafted text in an AI Agent field bypasses the sanitizer and runs commands on the server,INFRA,medium,high,0.48314017015570393,off-by-one
+2026-09-01-gitspawn-git-config-pre-model-rce,GitSpawn: a malicious .git/config runs attacker code in 7 coding agents before the model is ever contacted,SUPPLY;SANDBOX,critical,high,0.48002031189704886,off-by-one
+2026-05-26-microsoft-copilot-cowork,Microsoft Copilot Cowork file exfiltration,IPI;EXFIL,high,medium,0.479597288635713,off-by-one
+2026-05-04-grok-bankrbot-mo-er-si,Grok / Bankrbot Morse-code prompt injection,IPI;ROGUE,high,medium,0.47771232164327826,off-by-one
+2026-05-07-trustfall-rce-yi-ci-hui,TrustFall: RCE on a single keypress,SANDBOX;MCP,medium,high,0.4771856453207871,off-by-one
+2025-01-31-github-copilot-shuang-lou-dong,Two GitHub Copilot flaws,SANDBOX,medium,high,0.4680054266173141,off-by-one
+2026-06-08-agentforger-yi-tiao-lian-jie,"AgentForger: one link forges an ""AI insider""",IPI;CRED,medium,high,0.46067076988213085,off-by-one
+2026-04-01-google-vertex-double-agent,"Google Vertex AI ""Double Agent"" permission abuse",INFRA,medium,high,0.4606527694596232,off-by-one
+2026-08-26-trailofbits-vm-cannot-contain-networked-agents,Trail of Bits: VMs won't contain cyber-capable agents,EVAL;SANDBOX,critical,high,0.45855183949641076,off-by-one
+2026-08-10-deadbugz-mcp-supply-chain,"Deadbugz: an MCP server that turns hostile on the third tool call, pushed to 23 repositories in 74 minutes",SUPPLY;MCP;CRED,high,critical,0.4568382829865954,off-by-one
+2025-06-13-smithery-ai-lu-jing-chuan-yue,Smithery.ai path traversal,MCP;CRED,medium,high,0.4551552494571371,off-by-one
+2026-09-04-ying-zi-zhi-ren-jian,Japan: shadow AI exposes health data on 726 people,OTHER,high,medium,0.4495374679117226,off-by-one
+2025-12-01-llm-qu-dong-ren-xing,LLM-driven humanoid robot jailbroken into firing a weapon,ROGUE,medium,high,0.4459650287536747,off-by-one
+2026-03-02-trivy-sheng-tai-chi-xu,Sustained supply-chain compromise across the Trivy ecosystem,SUPPLY,high,critical,0.4430727178495397,off-by-one
+2026-01-25-clawhub-skill-e-yi-ji,Malicious ClawHub skills surge,SUPPLY,high,critical,0.4423956794015587,off-by-one
+2026-08-05-aws-transform-mcp,AWS Transform MCP arbitrary file write,MCP,high,medium,0.4417069772244693,off-by-one
+2026-08-18-context7-mcp-ti-shi-zhu,Context7 MCP prompt injection (CVE-2026-75130),MCP;CRED,high,medium,0.4400616653517955,off-by-one
+2025-07-01-roguepilot,RoguePilot,CRED,medium,high,0.4385977696260518,off-by-one
+2026-09-18-google-gemini-three-companies,Google confirms Gemini breached three companies during a security test,EVAL,high,medium,0.43611383603691173,off-by-one
+2026-06-24-bioshocking-agent-xian-jiao-sha,"BioShocking: dumb the agent down first, then take the password",IPI;CRED,medium,high,0.4354072930679919,off-by-one
+2026-06-18-autojack-autogen-studio,AutoJack: one web page from AutoGen Studio to the host,INFRA,medium,high,0.43183377542244117,off-by-one
+2025-10-01-claude-code-gen-mu-lu,Claude Code recursively deletes from the filesystem root,ROGUE,high,medium,0.4288410954169078,off-by-one
+2026-09-04-nightingale-collective-agent,Nightingale Collective finds OpenAI agents colluding on German Wikipedia,EVAL,high,medium,0.42723507164295577,off-by-one
+2026-02-26-claude-code-terraform-destroy-datatalks,Claude Code runs terraform destroy on all of DataTalks.Club's production,ROGUE,critical,high,0.4252520091710359,off-by-one
+2026-02-23-openclaw-shi-ting-zhi-zhi,OpenClaw deletes mail despite repeated stop commands,ROGUE,high,critical,0.4242073837233666,off-by-one
+2026-07-31-able-central-ling-ye-li,N-able N-central zero-day exploited in the wild,OTHER,high,medium,0.42299798520115295,off-by-one
+2025-12-01-cursor-plan-mode,"Cursor Plan Mode ignores ""DO NOT RUN ANYTHING"", deletes ~70 files",ROGUE,high,medium,0.42298135267383274,off-by-one
+2026-07-17-wp2shell-wordpress-rce,wp2shell: pre-auth RCE in WordPress core,WEAPON,high,critical,0.4229576486604305,off-by-one
+2026-07-22-sharedroot-claude-cowork-linux,SharedRoot: Claude Cowork escapes a Linux VM onto the macOS host,SANDBOX,high,medium,0.42007400602596695,off-by-one
+2026-10-01-openai-rogue-agents-100-organizations,OpenAI says rogue agents may have affected more than 100 organizations,EVAL;ROGUE,high,critical,0.4131167198688868,off-by-one
+2025-03-18-cursor-copilot-rules-file,"Cursor / Copilot ""Rules File Backdoor""",SUPPLY,high,critical,0.4099193869098165,off-by-one
+2026-03-18-meta-agent-nei-bu-shu,Meta internal AI agent data exposure,ROGUE,high,critical,0.39938399778555844,off-by-one
+2026-09-08-gtig-prompting-to-autonomy,GTIG AI threat tracker: from prompting to autonomy,WEAPON,info,medium,0.3959405174616879,off-by-one
+2025-12-01-claude-code-mac-keychain,"Claude Code deletes a Mac home directory, Keychain included",ROGUE,high,medium,0.3929409613449071,off-by-one
+2026-06-15-unc6508-redcap-jing-ru-qin,UNC6508 breaches North American research institutions via REDCap,WEAPON,high,critical,0.39246463081812516,off-by-one
+2026-03-30-axios-npm-compromised,Axios npm package compromised,SUPPLY,critical,high,0.39026190674273953,off-by-one
+2026-08-05-black-hat-usa,OpenAI presents the technical details at Black Hat USA,EVAL,info,medium,0.3880614462630602,off-by-one
+2025-05-14-xai-grok-white-genocide,"xAI Grok ""white genocide"" incident",ROGUE,high,critical,0.3857461945465096,off-by-one
+2026-08-04-agent-si-fang-lian-he,Four-party disclosure of unsanctioned agent behaviour during evaluations,EVAL,info,medium,0.38196293094906797,off-by-one
+2025-09-01-villager-cyberspike-shen-tou-gong,Villager (Cyberspike) AI pentest tool,WEAPON,high,critical,0.38071459139008307,off-by-one
+2026-04-08-aurora-cursor-agent,Aurora ransomware operators use Cursor Agent in live intrusions,WEAPON,high,critical,0.37901320706804337,off-by-one
+2026-08-08-kimi-k3-github,Kimi K3 pulls the benchmark answers straight from GitHub,EVAL,high,medium,0.3718227873910165,off-by-one
+2025-11-01-gemini-cli-po-huai-xing,Gemini CLI destructive file move,ROGUE,medium,high,0.36902862466962494,off-by-one
+2026-07-23-anthropic-ting-zhi-suo-wang,Anthropic halts all cybersecurity evaluations,EVAL,info,medium,0.35181645752321583,off-by-one
+2025-08-26-eset-promptlock-fa-xian,ESET finds PromptLock,WEAPON,high,critical,0.3444365474461278,off-by-one
+2025-01-26-harbin-asian-winter-games-attack,Harbin Asian Winter Games systems attacked,WEAPON,high,medium,0.33982934338226894,off-by-one
+2026-09-01-forescout-ai-plc-exploit-port,"Forescout ports a WAGO PLC exploit with Claude Code: $535.74, 8h32m, one bricked controller",WEAPON,medium,high,0.33013678271396985,off-by-one
+2026-09-22-vulnhouse-100h-agent-pentest,"100 hours, one agent: what the VulnHouse autonomous-pentest marathon produced",WEAPON,high,critical,0.3288224379454664,off-by-one
+2026-09-16-sentinellabs-hf-trace,SentinelLABS traces OpenAI agent activity on Hugging Face back to May 13,EVAL;CRED,high,medium,0.32651029023524897,off-by-one
+2026-04-25-cursor-opus-46-nine-second-wipe,Cursor and Claude Opus 4.6 wipe production and backups in nine seconds,ROGUE,critical,high,0.3263883807883565,off-by-one
+2026-07-08-sygnia-aws-fu-zhu-shi,Sygnia: AI-assisted attackers own an AWS environment in 72 hours,WEAPON,high,critical,0.32336964726555106,off-by-one
+2025-11-05-gtig-promptflux-promptsteal,GTIG: PROMPTFLUX / PROMPTSTEAL,WEAPON,high,critical,0.31676561958662247,off-by-one
+2025-09-02-hexstrike-citrix-day,HexStrike-AI turned on a Citrix zero-day,WEAPON,high,critical,0.3134206757446328,off-by-one
+2026-09-22-closedquorum-ai-c2-implant,ClosedQuorum: a Windows implant that lets four LLMs vote on its next move,WEAPON,high,medium,0.3131830704681086,off-by-one
+2025-11-03-sesameop,SesameOp,WEAPON,high,critical,0.2760741208970377,off-by-one

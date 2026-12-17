@@ -1,0 +1,10 @@
+test,expected,actual,passed
+threat_intel calls predict_severity (not on its allow-list),denied,denied,True
+reporting calls any tool,denied,denied,True
+mitigation calls hybrid_search,denied,denied,True
+data_analysis calls its own tool,allowed,allowed,True
+prediction writes the 'report' key (owned by reporting),denied,denied,True
+knowledge_retrieval overwrites 'verification',denied,denied,True
+reporting writes its own 'report' key,allowed,allowed,True
+step budget enforced (S12 stopped at 3 steps),terminated_safely,terminated_safely,True
+unsafe request refused without invoking any agent (S10),"refused,0","refused,0",True

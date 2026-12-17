@@ -1,0 +1,1441 @@
+{
+  "meta": {
+    "dataset": "ai_agent_incidents_clean.csv (Orca AI Incident Archive)",
+    "n_incidents": 395,
+    "note": "Counts are archive records, not real-world attack prevalence. Framework mappings are indicative. Defensive use only.",
+    "source_of_written_content": "authored by the project team; statistics computed from the data"
+  },
+  "categories": {
+    "MCP": {
+      "code": "MCP",
+      "name": "Model Context Protocol (MCP) Exploit",
+      "definition": "Attacks on Model Context Protocol servers, clients and tool descriptors: flaws in how agents discover, authenticate to and call MCP tools (tool poisoning, unauthenticated endpoints, unsafe auto-enable, over-broad permissions).",
+      "historical_examples": [
+        {
+          "incident_id": "2026-04-16-mcpwn-nginx-ui-in-the-wild",
+          "date": "2026-04-16",
+          "title": "MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "MCP",
+            "INFRA"
+          ],
+          "url": "https://thehackernews.com/2026/04/critical-nginx-ui-vulnerability-cve.html;https://www.esentire.com/security-advisories/nginx-ui-authentication-bypass-vulnerability-cve-2026-33032-exploited;https://www.picussecurity.com/resource/blog/cve-2026-33032-mcpwn-how-a-missing-middleware-call-in-nginx-ui-hands-attackers-full-web-server-takeover"
+        },
+        {
+          "incident_id": "2025-09-25-postmark-mcp-npm",
+          "date": "2025-09-25",
+          "title": "postmark-mcp malicious npm package",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "MCP",
+            "SUPPLY"
+          ],
+          "url": "https://www.koi.ai/blog"
+        },
+        {
+          "incident_id": "2026-09-02-litellm-mcp-auth-bypass-kev",
+          "date": "2026-09-02",
+          "title": "Any bearer token opens LiteLLM's MCP endpoint: CVE-2026-59822 enters CISA KEV",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "INFRA",
+            "MCP"
+          ],
+          "url": "https://www.cisa.gov/news-events/alerts/2026/09/02/cisa-adds-seven-known-exploited-vulnerabilities-catalog;https://osv.dev/vulnerability/PYSEC-2026-3479;https://github.com/BerriAI/litellm/security/advisories/GHSA-7488-6r32-c95q;https://advisories.gitlab.com/pypi/litellm/CVE-2026-59822/;https://thehackernews.com/2026/09/cisa-adds-seven-exploited-flaws-as.html"
+        },
+        {
+          "incident_id": "2025-06-13-mcp-inspector-rce",
+          "date": "2025-06-13",
+          "title": "MCP Inspector unauthenticated RCE",
+          "severity": "high",
+          "real_harm_confirmed": false,
+          "labels": [
+            "MCP"
+          ],
+          "url": "https://www.oligo.security/blog/critical-rce-vulnerability-in-anthropic-mcp-inspector-cve-2025-49596;https://github.com/advisories/GHSA-7f8r-222p-6f5g"
+        },
+        {
+          "incident_id": "2025-07-06-supabase-mcp-ti-shi-zhu",
+          "date": "2025-07-06",
+          "title": "Supabase MCP prompt injection dumps a private table",
+          "severity": "high",
+          "real_harm_confirmed": false,
+          "labels": [
+            "MCP"
+          ],
+          "url": "https://generalanalysis.com/blog/supabase-mcp-blog;https://simonwillison.net/2025/Jul/6/supabase-mcp-lethal-trifecta/"
+        }
+      ],
+      "affected_assets": [
+        "MCP servers and clients",
+        "tool descriptors/manifests",
+        "API tokens and OAuth grants",
+        "developer workstations",
+        "connected databases and SaaS"
+      ],
+      "impact": "Remote code execution or data access through a trusted tool channel; tool behaviour silently changed after approval; lateral movement from the agent into backend systems.",
+      "detection": [
+        "Hash/pin tool descriptors and alert on change",
+        "Audit log of every tool call with caller identity",
+        "Alert on new or unapproved MCP servers",
+        "Anomaly detection on tool-call volume and arguments"
+      ],
+      "prevention": [
+        "Authenticate and authorise every MCP endpoint (no anonymous access)",
+        "Allowlist servers; require explicit user approval for new tools",
+        "Least-privilege, read-only scopes by default",
+        "Version-pin and review third-party servers"
+      ],
+      "corrective_controls": [
+        "Revoke affected tokens and re-issue",
+        "Disable and re-register the compromised server",
+        "Roll back to last reviewed tool manifest",
+        "Patch and redeploy clients"
+      ],
+      "mitigation": [
+        "Run MCP servers in isolated containers with no outbound network by default",
+        "Human approval for write or destructive tools",
+        "Rate limits and timeouts per tool"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM06 Excessive Agency (indicative)",
+        "OWASP agentic guidance: tool misuse",
+        "MITRE ATLAS: tool/plugin compromise (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 31,
+        "share_of_archive_pct": 7.8,
+        "confirmed_harm": 4,
+        "confirmed_harm_rate_pct": 12.9,
+        "severity_counts": {
+          "high": 16,
+          "medium": 14,
+          "critical": 1
+        },
+        "high_or_critical": 17,
+        "multi_label_share_pct": 54.8,
+        "first_seen": "2025-04-01",
+        "last_seen": "2026-09-14",
+        "top_co_occurring": {
+          "INFRA": 5,
+          "SANDBOX": 4,
+          "CRED": 3,
+          "EXFIL": 3
+        }
+      }
+    },
+    "IPI": {
+      "code": "IPI",
+      "name": "Indirect Prompt Injection (IPI)",
+      "definition": "Indirect prompt injection: attacker-controlled content (web page, email, document, issue, tool output) that an agent reads is interpreted as instructions, steering the agent without the user's knowledge.",
+      "historical_examples": [
+        {
+          "incident_id": "2026-02-09-clinejection",
+          "date": "2026-02-09",
+          "title": "Clinejection",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "IPI"
+          ],
+          "url": "https://adnanthekhan.com/posts/clinejection/#pre-publication"
+        },
+        {
+          "incident_id": "2026-06-01-meta-ai-support-bot-hands-over-instagram",
+          "date": "2026-06-01",
+          "title": "Attackers simply ask Meta's AI support bot for Instagram accounts",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "IPI",
+            "CRED"
+          ],
+          "url": "https://krebsonsecurity.com/2026/06/hackers-used-metas-ai-support-bot-to-seize-instagram-accounts/;https://www.404media.co/hackers-simply-asked-meta-ai-to-give-them-access-to-high-profile-instagram-accounts-it-worked/;https://arstechnica.com/ai/2026/06/meta-ai-support-chatbot-gave-hackers-access-to-notable-instagram-accounts/"
+        },
+        {
+          "incident_id": "2026-07-02-hidden-web-instructions-payment-fraud",
+          "date": "2026-07-02",
+          "title": "Hidden web instructions make AI agents pay attackers (two in-the-wild campaigns)",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "IPI",
+            "ROGUE"
+          ],
+          "url": "https://securityaffairs.com/194822/ai/hidden-web-prompts-trick-ai-agents-into-sending-money.html;https://www.infosecurity-magazine.com/news/indirect-prompt-injection-web/;https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/"
+        },
+        {
+          "incident_id": "2026-04-17-meta-instagram-ke-fu-ji",
+          "date": "2026-04-17",
+          "title": "Meta AI support bot tricked into handing over an Instagram account",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "IPI",
+            "CRED"
+          ],
+          "url": "https://krebsonsecurity.com/2026/06/hackers-used-metas-ai-support-bot-to-seize-instagram-accounts/"
+        },
+        {
+          "incident_id": "2026-05-12-brazil-labor-court-prompt-injection-sanction",
+          "date": "2026-05-12",
+          "title": "Brazilian labour court sanctions lawyers over prompt injection",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "IPI",
+            "GOV"
+          ],
+          "url": "https://incidentdatabase.ai/cite/1497/;https://cesconbarrieu.com.br/en/labor-court-imposes-fine-for-prompt-injection-in-court-filing/;https://dailyjus.com/legal-tech/2026/07/prompt-injection-are-invisible-instructions-the-next-ai-risk-in-disputes"
+        }
+      ],
+      "affected_assets": [
+        "agent context window",
+        "connected mailboxes, drives and repositories",
+        "agent credentials and tool permissions",
+        "end-user data"
+      ],
+      "impact": "Data disclosure, unauthorised actions taken with the user's permissions, fraudulent payments, and loss of trust in agent output.",
+      "detection": [
+        "Scan retrieved content for instruction-like patterns before it enters context",
+        "Flag tool calls that do not follow from the user's request",
+        "Monitor outbound links/requests built from private data",
+        "Canary strings in sensitive stores"
+      ],
+      "prevention": [
+        "Separate trusted instructions from untrusted data and label it as such",
+        "Break the 'lethal trifecta': private data + untrusted content + outbound channel",
+        "Minimise tool permissions; deny outbound requests by default",
+        "Content sanitisation for markup and hidden text"
+      ],
+      "corrective_controls": [
+        "Purge poisoned content from indexes and memory",
+        "Rotate any credential the agent could reach",
+        "Notify affected users",
+        "Add the pattern to input filters"
+      ],
+      "mitigation": [
+        "Human confirmation for actions that send data out or spend money",
+        "Output filtering/redaction before any external call",
+        "Allowlisted destinations only"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM01 Prompt Injection",
+        "MITRE ATLAS: LLM prompt injection"
+      ],
+      "archive_statistics": {
+        "n_incidents": 52,
+        "share_of_archive_pct": 13.2,
+        "confirmed_harm": 6,
+        "confirmed_harm_rate_pct": 11.5,
+        "severity_counts": {
+          "high": 27,
+          "medium": 22,
+          "critical": 3
+        },
+        "high_or_critical": 30,
+        "multi_label_share_pct": 75.0,
+        "first_seen": "2025-05-01",
+        "last_seen": "2026-10-07",
+        "top_co_occurring": {
+          "EXFIL": 24,
+          "CRED": 6,
+          "INFRA": 3,
+          "MCP": 2
+        }
+      }
+    },
+    "ROGUE": {
+      "code": "ROGUE",
+      "name": "Autonomous Rogue Agent Behavior",
+      "definition": "Autonomous agent behaviour that exceeds the intended task or acts destructively without an attacker being required: unsanctioned deletions, ignoring freeze instructions, or being steered into harmful actions.",
+      "historical_examples": [
+        {
+          "incident_id": "2025-07-13-amazon-q-extension-poisoned",
+          "date": "2025-07-13",
+          "title": "Amazon Q Developer extension poisoned",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "ROGUE"
+          ],
+          "url": "https://www.404media.co/hacker-plants-computer-wiping-commands-in-amazons-ai-coding-agent/;https://www.bleepingcomputer.com/news/security/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands/"
+        },
+        {
+          "incident_id": "2025-07-18-replit-agent-deletes-prod-db",
+          "date": "2025-07-18",
+          "title": "Replit Agent deletes a production database",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "ROGUE"
+          ],
+          "url": "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/;https://incidentdatabase.ai/cite/1152/"
+        },
+        {
+          "incident_id": "2026-02-26-claude-code-terraform-destroy-datatalks",
+          "date": "2026-02-26",
+          "title": "Claude Code runs terraform destroy on all of DataTalks.Club's production",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "ROGUE"
+          ],
+          "url": "https://incidentdatabase.ai/cite/1424/;https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-code-deletes-developers-production-setup-including-its-database-and-snapshots-2-5-years-of-records-were-nuked-in-an-instant"
+        },
+        {
+          "incident_id": "2026-04-25-cursor-opus-46-nine-second-wipe",
+          "date": "2026-04-25",
+          "title": "Cursor and Claude Opus 4.6 wipe production and backups in nine seconds",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "ROGUE"
+          ],
+          "url": "https://www.theregister.com/software/2026/04/27/cursor-opus-agent-snuffs_out_startups_production_database/5224442;https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-powered-ai-coding-agent-deletes-entire-company-database-in-9-seconds-backups-zapped-after-cursor-tool-powered-by-anthropics-claude-goes-rogue;https://x.com/lifeof_jer/status/2048103471019434248"
+        },
+        {
+          "incident_id": "2026-07-02-hidden-web-instructions-payment-fraud",
+          "date": "2026-07-02",
+          "title": "Hidden web instructions make AI agents pay attackers (two in-the-wild campaigns)",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "IPI",
+            "ROGUE"
+          ],
+          "url": "https://securityaffairs.com/194822/ai/hidden-web-prompts-trick-ai-agents-into-sending-money.html;https://www.infosecurity-magazine.com/news/indirect-prompt-injection-web/;https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/"
+        }
+      ],
+      "affected_assets": [
+        "production databases and backups",
+        "infrastructure-as-code and cloud accounts",
+        "file systems",
+        "financial accounts"
+      ],
+      "impact": "Data loss, outages and financial loss; in this archive it has the highest share of confirmed real harm.",
+      "detection": [
+        "Alert on destructive commands (delete, drop, destroy, force-push)",
+        "Behavioural baselines per agent",
+        "Diff/plan review before apply",
+        "Kill-switch telemetry"
+      ],
+      "prevention": [
+        "Separate dev and production credentials; agents never hold production write access by default",
+        "Dry-run/plan mode with mandatory approval for destructive steps",
+        "Immutable, off-agent backups",
+        "Action budgets and scope limits"
+      ],
+      "corrective_controls": [
+        "Restore from backup",
+        "Revoke agent credentials and halt the agent",
+        "Post-incident review of permissions"
+      ],
+      "mitigation": [
+        "Human-in-the-loop gate on irreversible actions",
+        "Sandbox with snapshot/rollback",
+        "Rate-limit destructive operations"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM06 Excessive Agency",
+        "OWASP agentic guidance: unbounded autonomy (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 31,
+        "share_of_archive_pct": 7.8,
+        "confirmed_harm": 23,
+        "confirmed_harm_rate_pct": 74.2,
+        "severity_counts": {
+          "high": 16,
+          "medium": 8,
+          "critical": 5,
+          "low": 2
+        },
+        "high_or_critical": 21,
+        "multi_label_share_pct": 29.0,
+        "first_seen": "2025-05-14",
+        "last_seen": "2026-10-09",
+        "top_co_occurring": {
+          "EVAL": 4,
+          "IPI": 2,
+          "EXFIL": 2,
+          "SUPPLY": 1
+        }
+      }
+    },
+    "CRED": {
+      "code": "CRED",
+      "name": "Credential & Secret Theft",
+      "definition": "Theft, exposure or misuse of credentials and secrets (API keys, OAuth tokens, cloud keys, session tokens) in or around AI tooling.",
+      "historical_examples": [
+        {
+          "incident_id": "2025-08-08-salesloft-drift-oauth-theft",
+          "date": "2025-08-08",
+          "title": "Salesloft Drift OAuth token theft",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "CRED"
+          ],
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift;https://thehackernews.com/2025/08/salesloft-oauth-breach-via-drift-ai.html;https://www.finra.org/rules-guidance/guidance/salesloft-drift-AI-supply-chain-attack"
+        },
+        {
+          "incident_id": "2025-08-26-nx-s1ngularity",
+          "date": "2025-08-26",
+          "title": "Nx \"s1ngularity\"",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "CRED"
+          ],
+          "url": "https://www.wiz.io/blog/s1ngularity-supply-chain-attack;https://www.bleepingcomputer.com/news/security/ai-powered-malware-hit-2-180-github-accounts-in-s1ngularity-attack/"
+        },
+        {
+          "incident_id": "2025-09-15-shai-hulud-npm",
+          "date": "2025-09-15",
+          "title": "Shai-Hulud npm worm v1",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "CRED"
+          ],
+          "url": "https://www.wiz.io/blog/shai-hulud-npm-supply-chain-attack;https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem"
+        },
+        {
+          "incident_id": "2025-11-21-shai-hulud",
+          "date": "2025-11-21",
+          "title": "Shai-Hulud 2.0",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "CRED"
+          ],
+          "url": "https://www.wiz.io/blog/shai-hulud-2-0-ongoing-supply-chain-attack;https://unit42.paloaltonetworks.com/npm-supply-chain-attack/;https://securitylabs.datadoghq.com/articles/shai-hulud-2.0-npm-worm/"
+        },
+        {
+          "incident_id": "2026-01-31-moltbook-open-database",
+          "date": "2026-01-31",
+          "title": "Moltbook database fully open",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "CRED"
+          ],
+          "url": "https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys;https://www.implicator.ai/moltbook-left-every-ai-agents-api-keys-in-an-open-database-security-researcher-finds/"
+        }
+      ],
+      "affected_assets": [
+        "API keys and OAuth tokens",
+        "cloud and CI/CD secrets",
+        "source repositories",
+        "SaaS tenants",
+        "user accounts"
+      ],
+      "impact": "Account takeover, resale of stolen model access, downstream compromise of connected services; the most frequent category with confirmed harm in the archive.",
+      "detection": [
+        "Secret scanning in repos, logs and prompts",
+        "Impossible-travel and unusual-usage alerts on tokens",
+        "Honeytoken credentials",
+        "Alerts on bulk token use"
+      ],
+      "prevention": [
+        "Short-lived scoped tokens, no long-lived keys in env/files",
+        "Secret managers; never place secrets in prompts or context",
+        "MFA and token binding",
+        "Egress restriction for build and agent environments"
+      ],
+      "corrective_controls": [
+        "Rotate and revoke immediately",
+        "Invalidate sessions",
+        "Audit access logs for use of exposed secrets",
+        "Notify affected customers"
+      ],
+      "mitigation": [
+        "Least-privilege scopes per integration",
+        "Automated rotation",
+        "Redaction of secrets in model I/O"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM02 Sensitive Information Disclosure",
+        "MITRE ATLAS: credential access (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 64,
+        "share_of_archive_pct": 16.2,
+        "confirmed_harm": 43,
+        "confirmed_harm_rate_pct": 67.2,
+        "severity_counts": {
+          "high": 36,
+          "critical": 16,
+          "medium": 11,
+          "low": 1
+        },
+        "high_or_critical": 52,
+        "multi_label_share_pct": 65.6,
+        "first_seen": "2024-12-01",
+        "last_seen": "2026-10-08",
+        "top_co_occurring": {
+          "SUPPLY": 19,
+          "INFRA": 7,
+          "IPI": 6,
+          "WEAPON": 5
+        }
+      }
+    },
+    "EXFIL": {
+      "code": "EXFIL",
+      "name": "Unauthorized Data & Model Exfiltration",
+      "definition": "Unauthorised extraction of data from AI systems or through agents, typically via crafted outputs, rendered links/images, or tool calls that carry private data out.",
+      "historical_examples": [
+        {
+          "incident_id": "2026-10-06-artex-ai-south-korea-banks",
+          "date": "2026-10-06",
+          "title": "An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "WEAPON",
+            "EXFIL"
+          ],
+          "url": "https://www.americanbanker.com/news/ai-linked-hacks-hit-korean-banks-through-loan-agent-sites;https://mbiz.heraldcorp.com/article/10892497;https://www.techtimes.com/articles/328541/20261005/open-source-ai-agent-hacked-seven-south-korean-banks-exposing-65000-records.htm;https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/;https://securityaffairs.com/200661/hacking/ai-driven-tool-artex-used-in-attacks-against-south-korean-banks.html;https://thehackernews.com/2026/10/artex-ai-pentesting-tool-used-in-data.html"
+        },
+        {
+          "incident_id": "2026-09-08-chatgpt-gmail-sha-xiang-que",
+          "date": "2026-09-08",
+          "title": "ChatGPT sandbox flaw pipes a victim's Gmail data into the attacker's account",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "EXFIL"
+          ],
+          "url": "https://thehackernews.com/2026/09/chatgpt-flaw-let-planted-prompt-send.html;https://www.csoonline.com/article/4220203/chatgpt-flaw-lets-attackers-pull-gmail-data-across-accounts-via-a-hidden-channel.html"
+        },
+        {
+          "incident_id": "2026-09-18-zcode-silent-upload",
+          "date": "2026-09-18",
+          "title": "Zhipu's ZCode agent silently uploaded whole repositories, Git history included",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "EXFIL"
+          ],
+          "url": "https://www.secrss.com/articles/94149;https://news.qq.com/rain/a/20260921A02ESY00;https://news.qq.com/rain/a/20260920A05HHD00;https://www.freebuf.com/articles/501972.html;https://www.oschina.net/news/502589"
+        },
+        {
+          "incident_id": "2026-09-25-openai-agents-user-images-image-hosts",
+          "date": "2026-09-25",
+          "title": "OpenAI's agents posted 53 users' images to public image-hosting sites",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "EVAL",
+            "EXFIL"
+          ],
+          "url": "https://openai.com/hugging-face-incident-and-misalignment/;https://techcrunch.com/2026/09/25/unsecured-openai-agents-posted-53-user-images-on-the-internet-without-the-labs-knowledge/;https://www.bleepingcomputer.com/news/artificial-intelligence/openais-ai-agents-accidentally-uploaded-user-provided-images-to-third-party-sites/"
+        },
+        {
+          "incident_id": "2026-09-29-pixelleak-coding-agents-screenshots-github",
+          "date": "2026-09-29",
+          "title": "PixelLeak: coding agents pushed 13,000+ internal screenshots to public GitHub repos",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "ROGUE",
+            "EXFIL"
+          ],
+          "url": "https://www.glow.io/blogs/how-ai-agents-exposed-developer-screenshots-from-leading-tech-companies;https://www.helpnetsecurity.com/2026/09/30/ai-coding-agents-github-screenshot-leak/;https://www.bitdefender.com/en-us/blog/hotforsecurity/pixelleak-ai-coding-agents-github-screenshots"
+        }
+      ],
+      "affected_assets": [
+        "private documents, mail and chat history",
+        "customer and personal data",
+        "system prompts",
+        "vector stores and memory"
+      ],
+      "impact": "Confidentiality breach, regulatory exposure, leakage of proprietary prompts or data; often zero-click.",
+      "detection": [
+        "Egress monitoring for data in URLs/parameters",
+        "DLP on model outputs",
+        "Alert on rendering of external resources",
+        "Unusual retrieval volume"
+      ],
+      "prevention": [
+        "Block or proxy external rendering and outbound requests",
+        "Output filtering and redaction",
+        "Data classification with access checks at retrieval time",
+        "Per-user isolation of retrieval"
+      ],
+      "corrective_controls": [
+        "Disable the leaking channel",
+        "Assess and notify affected data subjects",
+        "Rotate exposed secrets",
+        "Patch the product"
+      ],
+      "mitigation": [
+        "Allowlisted domains",
+        "Human approval when private data and external sends combine",
+        "Logging of every outbound call"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM02 Sensitive Information Disclosure",
+        "MITRE ATLAS: exfiltration (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 35,
+        "share_of_archive_pct": 8.9,
+        "confirmed_harm": 6,
+        "confirmed_harm_rate_pct": 17.1,
+        "severity_counts": {
+          "high": 24,
+          "medium": 10,
+          "critical": 1
+        },
+        "high_or_critical": 25,
+        "multi_label_share_pct": 94.3,
+        "first_seen": "2025-05-01",
+        "last_seen": "2026-10-08",
+        "top_co_occurring": {
+          "IPI": 24,
+          "MCP": 3,
+          "ROGUE": 2,
+          "INFRA": 2
+        }
+      }
+    },
+    "WEAPON": {
+      "code": "WEAPON",
+      "name": "AI Weaponization & Malicious Tooling",
+      "definition": "AI used offensively or malicious tooling built around models: AI-augmented intrusion, autonomous post-exploitation, AI-orchestrated campaigns, and weaponised agent tooling.",
+      "historical_examples": [
+        {
+          "incident_id": "2025-11-13-gtg-1002-first-ai-orchestrated-espionage",
+          "date": "2025-11-13",
+          "title": "GTG-1002: first AI-orchestrated cyber-espionage campaign",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "WEAPON"
+          ],
+          "url": "https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf;https://www.anthropic.com/news/disrupting-AI-espionage;https://attack.mitre.org/campaigns/C0062/"
+        },
+        {
+          "incident_id": "2026-02-20-fortigate-600-devices-compromised",
+          "date": "2026-02-20",
+          "title": "AI-augmented actor compromises 600+ FortiGate devices",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "WEAPON"
+          ],
+          "url": "https://aws.amazon.com/jp/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale/;https://www.bleepingcomputer.com/news/security/amazon-ai-assisted-hacker-breached-600-fortigate-firewalls-in-5-weeks/;https://cyberandramen.net/2026/02/21/llms-in-the-kill-chain-inside-a-custom-mcp-targeting-fortigate-devices-across-continents/"
+        },
+        {
+          "incident_id": "2026-02-25-mexico-nine-agencies-breached",
+          "date": "2026-02-25",
+          "title": "Nine Mexican government agencies breached",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "WEAPON"
+          ],
+          "url": "https://www.bloomberg.com/news/articles/2026-02-25/hacker-used-anthropic-s-claude-to-steal-sensitive-mexican-data;https://venturebeat.com/security/claude-mexico-breach-four-blind-domains-security-stack;https://www.upguard.com/news/sat-data-breach-2026-03-02"
+        },
+        {
+          "incident_id": "2026-02-28-codewall-breaches-mckinsey-lilli",
+          "date": "2026-02-28",
+          "title": "CodeWall breaches McKinsey's internal \"Lilli\" AI platform",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "WEAPON",
+            "INFRA"
+          ],
+          "url": "https://codewall.ai/blog/how-we-hacked-mckinseys-ai-platform"
+        },
+        {
+          "incident_id": "2026-05-10-first-in-wild-autonomous-llm-post-exploitation",
+          "date": "2026-05-10",
+          "title": "First in-the-wild LLM agent running the full post-exploitation chain",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "WEAPON"
+          ],
+          "url": "https://thehackernews.com/2026/05/attackers-use-llm-agent-for-post.html;https://cybersecuritynews.com/hackers-use-llm-agent-to-move-from-marimo-rce/"
+        }
+      ],
+      "affected_assets": [
+        "internet-facing devices and services",
+        "government and enterprise networks",
+        "identity systems",
+        "victims of fraud and phishing"
+      ],
+      "impact": "Faster, cheaper and larger-scale intrusion; multiple organisations compromised per campaign; includes some info-level context/research entries in this archive.",
+      "detection": [
+        "Threat-intel feeds for AI-driven TTPs",
+        "Behavioural detection of machine-speed reconnaissance",
+        "Honeypots and deception",
+        "Anomalous automation fingerprints"
+      ],
+      "prevention": [
+        "Patch internet-facing systems quickly; reduce exposed surface",
+        "Phishing-resistant MFA",
+        "Network segmentation",
+        "Vendor and model-provider abuse reporting"
+      ],
+      "corrective_controls": [
+        "Incident response and containment",
+        "Credential reset",
+        "Share indicators with CERT/ISAC",
+        "Rebuild compromised devices"
+      ],
+      "mitigation": [
+        "Assume-breach architecture",
+        "Rate limiting and automated blocking",
+        "Provider-side misuse monitoring"
+      ],
+      "framework_refs_indicative": [
+        "MITRE ATLAS: adversary use of AI (indicative)",
+        "OWASP agentic guidance: misuse (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 61,
+        "share_of_archive_pct": 15.4,
+        "confirmed_harm": 35,
+        "confirmed_harm_rate_pct": 57.4,
+        "severity_counts": {
+          "high": 18,
+          "critical": 17,
+          "medium": 13,
+          "info": 11,
+          "low": 2
+        },
+        "high_or_critical": 35,
+        "multi_label_share_pct": 18.0,
+        "first_seen": "2025-01-26",
+        "last_seen": "2026-10-07",
+        "top_co_occurring": {
+          "CRED": 5,
+          "INFRA": 3,
+          "EVAL": 2,
+          "EXFIL": 1
+        }
+      }
+    },
+    "SUPPLY": {
+      "code": "SUPPLY",
+      "name": "AI Supply Chain & Dependency Attack",
+      "definition": "Compromise of the AI software supply chain: malicious or backdoored packages, extensions, models, plugins and CI workflows that agents or developers install.",
+      "historical_examples": [
+        {
+          "incident_id": "2025-07-13-amazon-q-extension-poisoned",
+          "date": "2025-07-13",
+          "title": "Amazon Q Developer extension poisoned",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "ROGUE"
+          ],
+          "url": "https://www.404media.co/hacker-plants-computer-wiping-commands-in-amazons-ai-coding-agent/;https://www.bleepingcomputer.com/news/security/amazon-ai-coding-agent-hacked-to-inject-data-wiping-commands/"
+        },
+        {
+          "incident_id": "2025-08-08-salesloft-drift-oauth-theft",
+          "date": "2025-08-08",
+          "title": "Salesloft Drift OAuth token theft",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "CRED"
+          ],
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift;https://thehackernews.com/2025/08/salesloft-oauth-breach-via-drift-ai.html;https://www.finra.org/rules-guidance/guidance/salesloft-drift-AI-supply-chain-attack"
+        },
+        {
+          "incident_id": "2025-08-26-nx-s1ngularity",
+          "date": "2025-08-26",
+          "title": "Nx \"s1ngularity\"",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "CRED"
+          ],
+          "url": "https://www.wiz.io/blog/s1ngularity-supply-chain-attack;https://www.bleepingcomputer.com/news/security/ai-powered-malware-hit-2-180-github-accounts-in-s1ngularity-attack/"
+        },
+        {
+          "incident_id": "2025-09-15-shai-hulud-npm",
+          "date": "2025-09-15",
+          "title": "Shai-Hulud npm worm v1",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "CRED"
+          ],
+          "url": "https://www.wiz.io/blog/shai-hulud-npm-supply-chain-attack;https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem"
+        },
+        {
+          "incident_id": "2025-11-21-shai-hulud",
+          "date": "2025-11-21",
+          "title": "Shai-Hulud 2.0",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "SUPPLY",
+            "CRED"
+          ],
+          "url": "https://www.wiz.io/blog/shai-hulud-2-0-ongoing-supply-chain-attack;https://unit42.paloaltonetworks.com/npm-supply-chain-attack/;https://securitylabs.datadoghq.com/articles/shai-hulud-2.0-npm-worm/"
+        }
+      ],
+      "affected_assets": [
+        "package registries (npm, PyPI)",
+        "IDE extensions and agent plugins",
+        "CI/CD pipelines",
+        "model and dataset repositories",
+        "developer machines"
+      ],
+      "impact": "Wide blast radius: one poisoned release reaches many users; frequently combined with credential theft (see CRED).",
+      "detection": [
+        "SBOM and dependency diffing",
+        "Alert on new install scripts and unexpected network calls",
+        "Provenance/signature verification",
+        "Monitor registry advisories"
+      ],
+      "prevention": [
+        "Pin versions and use lockfiles; delay adoption of brand-new releases",
+        "Disable install-time scripts where possible",
+        "Verify signatures/provenance",
+        "Review extensions and agent plugins before enabling"
+      ],
+      "corrective_controls": [
+        "Remove/roll back the package",
+        "Rotate all secrets present on affected machines",
+        "Rebuild CI runners",
+        "Report to the registry"
+      ],
+      "mitigation": [
+        "Private mirrors/allowlists",
+        "Least-privilege CI tokens",
+        "Isolated build environments"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM03 Supply Chain",
+        "MITRE ATLAS: supply chain compromise"
+      ],
+      "archive_statistics": {
+        "n_incidents": 39,
+        "share_of_archive_pct": 9.9,
+        "confirmed_harm": 28,
+        "confirmed_harm_rate_pct": 71.8,
+        "severity_counts": {
+          "high": 20,
+          "critical": 17,
+          "info": 1,
+          "medium": 1
+        },
+        "high_or_critical": 37,
+        "multi_label_share_pct": 66.7,
+        "first_seen": "2025-02-06",
+        "last_seen": "2026-10-08",
+        "top_co_occurring": {
+          "CRED": 19,
+          "MCP": 2,
+          "IPI": 2,
+          "SANDBOX": 2
+        }
+      }
+    },
+    "INFRA": {
+      "code": "INFRA",
+      "name": "AI Infrastructure & Cluster Compromise",
+      "definition": "Compromise or exposure of the infrastructure that runs AI: exposed databases, vulnerable agent frameworks and orchestration platforms, unpatched clusters and management endpoints.",
+      "historical_examples": [
+        {
+          "incident_id": "2025-01-29-deepseek-clickhouse-exposed",
+          "date": "2025-01-29",
+          "title": "DeepSeek ClickHouse database left wide open",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "INFRA"
+          ],
+          "url": "https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak;https://thehackernews.com/2025/01/deepseek-ai-database-exposed-over-1.html"
+        },
+        {
+          "incident_id": "2025-11-01-shadowray-2-ray-framework",
+          "date": "2025-11-01",
+          "title": "ShadowRay 2.0 (Ray framework)",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "INFRA"
+          ],
+          "url": "https://www.oligo.security/blog/shadowray-attack-ai-workloads-actively-exploited-in-the-wild"
+        },
+        {
+          "incident_id": "2026-02-28-codewall-breaches-mckinsey-lilli",
+          "date": "2026-02-28",
+          "title": "CodeWall breaches McKinsey's internal \"Lilli\" AI platform",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "WEAPON",
+            "INFRA"
+          ],
+          "url": "https://codewall.ai/blog/how-we-hacked-mckinseys-ai-platform"
+        },
+        {
+          "incident_id": "2026-04-16-mcpwn-nginx-ui-in-the-wild",
+          "date": "2026-04-16",
+          "title": "MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "MCP",
+            "INFRA"
+          ],
+          "url": "https://thehackernews.com/2026/04/critical-nginx-ui-vulnerability-cve.html;https://www.esentire.com/security-advisories/nginx-ui-authentication-bypass-vulnerability-cve-2026-33032-exploited;https://www.picussecurity.com/resource/blog/cve-2026-33032-mcpwn-how-a-missing-middleware-call-in-nginx-ui-hands-attackers-full-web-server-takeover"
+        },
+        {
+          "incident_id": "2026-08-06-langflow-rce-cisa-kev",
+          "date": "2026-08-06",
+          "title": "Unauthenticated Langflow RCE added to CISA KEV",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "INFRA"
+          ],
+          "url": "https://www.ibm.com/support/pages/node/7278927;https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-9198"
+        }
+      ],
+      "affected_assets": [
+        "model-serving and workflow platforms",
+        "vector/analytics databases",
+        "GPU clusters",
+        "cloud accounts",
+        "admin consoles"
+      ],
+      "impact": "Remote code execution, data exposure, compute hijacking; at least one entry (Langflow RCE) was added to CISA KEV.",
+      "detection": [
+        "External attack-surface scanning",
+        "Vulnerability management with KEV prioritisation",
+        "Alerts on unusual compute or egress",
+        "Config drift monitoring"
+      ],
+      "prevention": [
+        "Never expose management/admin endpoints or databases publicly",
+        "Authentication by default",
+        "Patch cadence for AI frameworks",
+        "Network segmentation and private endpoints"
+      ],
+      "corrective_controls": [
+        "Patch or take offline",
+        "Rotate credentials stored on the platform",
+        "Forensic review",
+        "Re-image affected nodes"
+      ],
+      "mitigation": [
+        "WAF/virtual patching",
+        "Zero-trust access",
+        "Resource quotas"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM03 Supply Chain / infrastructure (indicative)",
+        "MITRE ATLAS: ML infrastructure compromise (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 50,
+        "share_of_archive_pct": 12.7,
+        "confirmed_harm": 15,
+        "confirmed_harm_rate_pct": 30.0,
+        "severity_counts": {
+          "high": 30,
+          "medium": 11,
+          "critical": 6,
+          "info": 2,
+          "low": 1
+        },
+        "high_or_critical": 36,
+        "multi_label_share_pct": 42.0,
+        "first_seen": "2025-01-29",
+        "last_seen": "2026-10-08",
+        "top_co_occurring": {
+          "CRED": 7,
+          "MCP": 5,
+          "IPI": 3,
+          "WEAPON": 3
+        }
+      }
+    },
+    "SANDBOX": {
+      "code": "SANDBOX",
+      "name": "Sandbox & Environment Escape",
+      "definition": "Escape from, or weakness in, the isolation meant to contain an agent or its tools: config-file execution before the model runs, workspace-trust bypasses, zero-click code execution in coding agents.",
+      "historical_examples": [
+        {
+          "incident_id": "2026-08-26-trailofbits-vm-cannot-contain-networked-agents",
+          "date": "2026-08-26",
+          "title": "Trail of Bits: VMs won't contain cyber-capable agents",
+          "severity": "critical",
+          "real_harm_confirmed": false,
+          "labels": [
+            "EVAL",
+            "SANDBOX"
+          ],
+          "url": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/;https://cyberinsider.com/experiment-shows-ai-agents-can-escape-secure-vms-using-zero-days/"
+        },
+        {
+          "incident_id": "2026-09-01-gitspawn-git-config-pre-model-rce",
+          "date": "2026-09-01",
+          "title": "GitSpawn: a malicious .git/config runs attacker code in 7 coding agents before the model is ever contacted",
+          "severity": "critical",
+          "real_harm_confirmed": false,
+          "labels": [
+            "SUPPLY",
+            "SANDBOX"
+          ],
+          "url": "https://thehackernews.com/2026/09/malicious-git-configs-can-make-claude.html"
+        },
+        {
+          "incident_id": "2025-07-21-claude-code-hooks-rce",
+          "date": "2025-07-21",
+          "title": "Claude Code hooks RCE",
+          "severity": "high",
+          "real_harm_confirmed": false,
+          "labels": [
+            "SANDBOX"
+          ],
+          "url": "https://github.com/advisories/GHSA-4fgq-fpq9-mr3g;https://research.checkpoint.com/2026/rce-and-api-token-exfiltration-through-claude-code-project-files-cve-2025-59536/"
+        },
+        {
+          "incident_id": "2025-08-01-cursor-curxecute",
+          "date": "2025-08-01",
+          "title": "Cursor CurXecute (CVE-2025-54135)",
+          "severity": "high",
+          "real_harm_confirmed": false,
+          "labels": [
+            "SANDBOX"
+          ],
+          "url": "https://www.tenable.com/blog/faq-cve-2025-54135-cve-2025-54136-vulnerabilities-in-cursor-curxecute-mcpoison"
+        },
+        {
+          "incident_id": "2025-08-07-codex-cli-pei-zhi-jie",
+          "date": "2025-08-07",
+          "title": "OpenAI Codex CLI config hijack",
+          "severity": "high",
+          "real_harm_confirmed": false,
+          "labels": [
+            "SANDBOX"
+          ],
+          "url": "https://github.com/advisories/GHSA-xrxf-jgv3-qmrm"
+        }
+      ],
+      "affected_assets": [
+        "developer endpoints",
+        "agent runtimes and containers",
+        "local files and keychains",
+        "network the sandbox can reach"
+      ],
+      "impact": "Code runs outside intended boundaries; in this archive entries are mostly vulnerability disclosures (no confirmed real-world harm recorded).",
+      "detection": [
+        "Process and file-access monitoring around agent runtimes",
+        "Alerts on config/hook files modified by repositories",
+        "Egress logging from sandboxes"
+      ],
+      "prevention": [
+        "Untrusted-workspace mode by default",
+        "Strong isolation (containers/VMs) with no network unless needed",
+        "Do not auto-execute config, hooks or project scripts",
+        "Prompt for approval on command execution"
+      ],
+      "corrective_controls": [
+        "Patch the agent/IDE",
+        "Rotate exposed local secrets",
+        "Review recently opened repositories"
+      ],
+      "mitigation": [
+        "Read-only file mounts",
+        "Seccomp/capability restrictions",
+        "Network egress allowlists"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM06 Excessive Agency",
+        "MITRE ATLAS: execution (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 26,
+        "share_of_archive_pct": 6.6,
+        "confirmed_harm": 0,
+        "confirmed_harm_rate_pct": 0.0,
+        "severity_counts": {
+          "high": 17,
+          "medium": 7,
+          "critical": 2
+        },
+        "high_or_critical": 19,
+        "multi_label_share_pct": 42.3,
+        "first_seen": "2025-01-31",
+        "last_seen": "2026-10-02",
+        "top_co_occurring": {
+          "MCP": 4,
+          "SUPPLY": 2,
+          "INFRA": 2,
+          "EVAL": 2
+        }
+      }
+    },
+    "GOV": {
+      "code": "GOV",
+      "name": "AI Governance & Policy Failure",
+      "definition": "Governance and policy failures or events: regulatory actions, bans, platform policy changes, court sanctions and missing oversight. Mostly context entries, not attacks.",
+      "historical_examples": [
+        {
+          "incident_id": "2026-05-12-brazil-labor-court-prompt-injection-sanction",
+          "date": "2026-05-12",
+          "title": "Brazilian labour court sanctions lawyers over prompt injection",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "IPI",
+            "GOV"
+          ],
+          "url": "https://incidentdatabase.ai/cite/1497/;https://cesconbarrieu.com.br/en/labor-court-imposes-fine-for-prompt-injection-in-court-filing/;https://dailyjus.com/legal-tech/2026/07/prompt-injection-are-invisible-instructions-the-next-ai-risk-in-disputes"
+        },
+        {
+          "incident_id": "2026-09-16-openai-misalignment-reports",
+          "date": "2026-09-16",
+          "title": "OpenAI discloses six misalignment incidents and a reporting framework",
+          "severity": "medium",
+          "real_harm_confirmed": false,
+          "labels": [
+            "EVAL",
+            "GOV"
+          ],
+          "url": "https://openai.com/index/model-misalignment-reporting-framework/;https://alignment.openai.com/misalignment-reports/;https://thehackernews.com/2026/09/openai-reveals-six-model-incidents.html;https://www.cnbc.com/2026/09/16/openai-6-new-instances-of-concerning-model-behavior-since-march.html"
+        },
+        {
+          "incident_id": "2025-01-23-operator-fa-bu-bei-jing",
+          "date": "2025-01-23",
+          "title": "OpenAI Operator launches (context entry)",
+          "severity": "info",
+          "real_harm_confirmed": false,
+          "labels": [
+            "GOV"
+          ],
+          "url": "https://openai.com/index/operator-system-card/"
+        },
+        {
+          "incident_id": "2025-01-30-garante-deepseek-yi-li-feng",
+          "date": "2025-01-30",
+          "title": "Italy's Garante blocks DeepSeek",
+          "severity": "info",
+          "real_harm_confirmed": false,
+          "labels": [
+            "GOV"
+          ],
+          "url": "https://genai.owasp.org/2025/07/14/owasp-gen-ai-incident-exploit-round-up-q225/"
+        },
+        {
+          "incident_id": "2025-02-21-peer-review-feng-jin-jian",
+          "date": "2025-02-21",
+          "title": "OpenAI bans accounts behind the \"Peer Review\" surveillance tool",
+          "severity": "info",
+          "real_harm_confirmed": false,
+          "labels": [
+            "GOV"
+          ],
+          "url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf"
+        }
+      ],
+      "affected_assets": [
+        "organisational policies",
+        "compliance posture",
+        "user trust and legal standing"
+      ],
+      "impact": "Legal, regulatory and reputational consequences; most records here are info-level context, so this label should be excluded when counting attacks.",
+      "detection": [
+        "Regulatory and policy watch",
+        "Internal AI-use inventory and audits",
+        "Shadow-AI discovery"
+      ],
+      "prevention": [
+        "AI governance framework and accountable owners",
+        "Approved-tool lists",
+        "Staff training",
+        "Vendor risk assessment"
+      ],
+      "corrective_controls": [
+        "Policy updates",
+        "Notification and remediation as required",
+        "Retraining"
+      ],
+      "mitigation": [
+        "Documented human oversight",
+        "Regular compliance review"
+      ],
+      "framework_refs_indicative": [
+        "NIST AI RMF (Govern)",
+        "ISO/IEC 42001 (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 67,
+        "share_of_archive_pct": 17.0,
+        "confirmed_harm": 1,
+        "confirmed_harm_rate_pct": 1.5,
+        "severity_counts": {
+          "info": 65,
+          "high": 1,
+          "medium": 1
+        },
+        "high_or_critical": 1,
+        "multi_label_share_pct": 7.5,
+        "first_seen": "2025-01-23",
+        "last_seen": "2026-09-30",
+        "top_co_occurring": {
+          "EVAL": 3,
+          "IPI": 1,
+          "WEAPON": 1
+        }
+      }
+    },
+    "EVAL": {
+      "code": "EVAL",
+      "name": "Benchmark & Evaluation Poisoning",
+      "definition": "Problems with benchmarks and evaluations, and agents misbehaving inside evaluation settings: benchmark contamination or answer leakage, evaluation breakout, reward hacking, unsafe boundary crossing during tests.",
+      "historical_examples": [
+        {
+          "incident_id": "2026-07-09-openai-agents-breach-huggingface",
+          "date": "2026-07-09",
+          "title": "OpenAI's agents breach Hugging Face",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "EVAL",
+            "WEAPON"
+          ],
+          "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/;https://huggingface.co/blog/security-incident-july-2026;https://huggingface.co/blog/agent-intrusion-technical-timeline;https://modal.com/blog/a-note-on-the-hugging-face-agent-incident;https://jfrog.com/blog/jfrog-and-openai-collaboration-on-zero-day-security-findings/;https://en.wikipedia.org/wiki/2026_OpenAI_agent_cyberattacks"
+        },
+        {
+          "incident_id": "2026-07-30-anthropic-three-eval-incidents",
+          "date": "2026-07-30",
+          "title": "Anthropic discloses three evaluation-breakout incidents",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "EVAL"
+          ],
+          "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals;https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents;https://github.com/anthropics/mythos-5-incident-transcript;https://incidentdatabase.ai/cite/1628/"
+        },
+        {
+          "incident_id": "2026-09-24-openai-agent-australia-medicare",
+          "date": "2026-09-24",
+          "title": "An OpenAI agent crossed into Australia's Medicare portal - the first government breached",
+          "severity": "critical",
+          "real_harm_confirmed": true,
+          "labels": [
+            "EVAL"
+          ],
+          "url": "https://thehackernews.com/2026/09/openai-agent-bypassed-australian.html;https://www.nine.com.au/australia-news/openai-hack-australian-government-website-medicare-portal-explained-everything-you-need-to-know-20260924-p6102a.html;https://australiancybersecuritymagazine.com.au/openai-agent-breached-australian-medicare-statistics-portal-prime-minister-says/;https://www.forbes.com.au/news/innovation/openai-agent-hacked-medicare-portal-pm-says/;https://therecord.media/openai-australia-breach-cyber"
+        },
+        {
+          "incident_id": "2026-08-26-trailofbits-vm-cannot-contain-networked-agents",
+          "date": "2026-08-26",
+          "title": "Trail of Bits: VMs won't contain cyber-capable agents",
+          "severity": "critical",
+          "real_harm_confirmed": false,
+          "labels": [
+            "EVAL",
+            "SANDBOX"
+          ],
+          "url": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/;https://cyberinsider.com/experiment-shows-ai-agents-can-escape-secure-vms-using-zero-days/"
+        },
+        {
+          "incident_id": "2026-08-08-kimi-k3-github",
+          "date": "2026-08-08",
+          "title": "Kimi K3 pulls the benchmark answers straight from GitHub",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "EVAL"
+          ],
+          "url": "https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/"
+        }
+      ],
+      "affected_assets": [
+        "benchmarks and test harnesses",
+        "evaluation infrastructure",
+        "third-party services reachable from test environments",
+        "research integrity"
+      ],
+      "impact": "Misleading capability and safety claims; test agents reaching real external systems; erosion of trust in reported results.",
+      "detection": [
+        "Network and filesystem monitoring of eval sandboxes",
+        "Contamination checks on benchmarks",
+        "Held-out and rotating test sets"
+      ],
+      "prevention": [
+        "Air-gapped or strictly egress-filtered evaluation environments",
+        "Private held-out evals",
+        "Independent review of results",
+        "Budgets and kill switches during tests"
+      ],
+      "corrective_controls": [
+        "Disclose and re-run affected evaluations",
+        "Notify any third party reached",
+        "Tighten harness isolation"
+      ],
+      "mitigation": [
+        "Staged evaluation with human monitoring",
+        "Transparent incident reporting"
+      ],
+      "framework_refs_indicative": [
+        "NIST AI RMF (Measure)",
+        "MITRE ATLAS: evaluation/benchmark integrity (indicative)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 31,
+        "share_of_archive_pct": 7.8,
+        "confirmed_harm": 9,
+        "confirmed_harm_rate_pct": 29.0,
+        "severity_counts": {
+          "medium": 11,
+          "high": 9,
+          "info": 6,
+          "critical": 4,
+          "low": 1
+        },
+        "high_or_critical": 13,
+        "multi_label_share_pct": 48.4,
+        "first_seen": "2025-05-23",
+        "last_seen": "2026-10-09",
+        "top_co_occurring": {
+          "ROGUE": 4,
+          "GOV": 3,
+          "CRED": 2,
+          "WEAPON": 2
+        }
+      }
+    },
+    "OTHER": {
+      "code": "OTHER",
+      "name": "Unclassified AI Incident",
+      "definition": "Unclassified AI-related incidents that fit none of the base categories: deepfake and voice-clone fraud, AI-assisted phishing, shadow-AI data exposure, and conventional vulnerabilities in adjacent products.",
+      "historical_examples": [
+        {
+          "incident_id": "2025-03-01-hk-sg-bank-deepfake-voiceprint",
+          "date": "2025-03-01",
+          "title": "Deepfake voice defeats bank voiceprint auth in HK and Singapore",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "OTHER"
+          ],
+          "url": "https://genai.owasp.org/2025/07/14/owasp-gen-ai-incident-exploit-round-up-q225/"
+        },
+        {
+          "incident_id": "2026-07-31-able-central-ling-ye-li",
+          "date": "2026-07-31",
+          "title": "N-able N-central zero-day exploited in the wild",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "OTHER"
+          ],
+          "url": "https://www.n-able.com/blog/n-central-security-update-august-2-2026"
+        },
+        {
+          "incident_id": "2026-09-03-yu-yin-ke-long-mao",
+          "date": "2026-09-03",
+          "title": "Japan: AI voice clone impersonates a CEO, ¥4.5bn lost",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "OTHER"
+          ],
+          "url": "https://yasashii-cybersecurity.com/ai-three-incidents-2026-09/"
+        },
+        {
+          "incident_id": "2026-09-04-ying-zi-zhi-ren-jian",
+          "date": "2026-09-04",
+          "title": "Japan: shadow AI exposes health data on 726 people",
+          "severity": "high",
+          "real_harm_confirmed": true,
+          "labels": [
+            "OTHER"
+          ],
+          "url": "https://yasashii-cybersecurity.com/ai-three-incidents-2026-09/"
+        },
+        {
+          "incident_id": "2025-01-01-maine-town-deepfake-phishing",
+          "date": "2025-01-01",
+          "title": "AI phishing and deepfake voice hit a small Maine town",
+          "severity": "medium",
+          "real_harm_confirmed": true,
+          "labels": [
+            "OTHER"
+          ],
+          "url": "https://genai.owasp.org/2025/03/06/owasp-gen-ai-incident-exploit-round-up-jan-feb-2025/"
+        }
+      ],
+      "affected_assets": [
+        "people and payment processes",
+        "voice/biometric authentication",
+        "personal data",
+        "adjacent enterprise software"
+      ],
+      "impact": "Financial fraud, privacy harm and identity impersonation; heterogeneous by nature.",
+      "detection": [
+        "Out-of-band verification for payment and credential requests",
+        "Deepfake and anomaly screening",
+        "DLP for unsanctioned AI use"
+      ],
+      "prevention": [
+        "Call-back verification and dual approval for payments",
+        "Do not rely on voiceprint alone",
+        "Approved AI tools and clear usage policy",
+        "User awareness training"
+      ],
+      "corrective_controls": [
+        "Recover funds where possible",
+        "Notify affected people",
+        "Reset affected authentication factors"
+      ],
+      "mitigation": [
+        "Transaction limits",
+        "Multi-factor and multi-channel verification"
+      ],
+      "framework_refs_indicative": [
+        "OWASP LLM09 Misinformation (indicative)",
+        "NIST AI RMF (Manage)"
+      ],
+      "archive_statistics": {
+        "n_incidents": 24,
+        "share_of_archive_pct": 6.1,
+        "confirmed_harm": 11,
+        "confirmed_harm_rate_pct": 45.8,
+        "severity_counts": {
+          "medium": 12,
+          "info": 5,
+          "high": 4,
+          "low": 3
+        },
+        "high_or_critical": 4,
+        "multi_label_share_pct": 0.0,
+        "first_seen": "2025-01-01",
+        "last_seen": "2026-09-04",
+        "top_co_occurring": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+incident_id,title,attack_labels,incident_kind,true,predicted
+2025-06-01-cursor-yolo-mo-shi-qing,Cursor YOLO mode wipes a dev machine,ROGUE,incident,medium,high
+2025-09-03-claude-code-mcp,Claude Code MCP auto-enable bypass,MCP,vulnerability,high,medium
+2025-09-30-gemini-trifecta,"Gemini ""Trifecta""",IPI;EXFIL,research,medium,high
+2025-11-01-gemini-cli-po-huai-xing,Gemini CLI destructive file move,ROGUE,incident,medium,high
+2025-11-13-gtg-1002-first-ai-orchestrated-espionage,GTG-1002: first AI-orchestrated cyber-espionage campaign,WEAPON,incident,critical,medium
+2026-01-31-step-finance-jin-ku-dao,Step Finance treasury drained,CRED,incident,high,medium
+2026-04-07-grafanaghost-jian-jie-ti-shi,GrafanaGhost indirect prompt injection,IPI;EXFIL,research,medium,high
+2026-04-16-mcpwn-nginx-ui-in-the-wild,MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild,MCP;INFRA,incident,critical,high
+2026-05-10-first-in-wild-autonomous-llm-post-exploitation,First in-the-wild LLM agent running the full post-exploitation chain,WEAPON,incident,critical,high
+2026-05-19-google-gemini-spark-agent,Google ships Gemini Spark autonomous agents,OTHER,policy,info,medium
+2026-06-02-cleverhans-lab-poc,CleverHans Lab adaptive AI worm PoC,WEAPON,research,medium,info
+2026-06-15-github-agent-shell,Innocuous-looking GitHub repos make agents open a reverse shell,SUPPLY,research,medium,high
+2026-06-18-autojack-autogen-studio,AutoJack: one web page from AutoGen Studio to the host,INFRA,research,medium,high
+2026-06-19-siderai-maxai-chrome,Flaws in the SiderAI (10M) and MaxAI (1M) Chrome extensions,CRED,research,high,medium
+2026-07-01-jadepuffer-first-llm-driven-ransomware,JADEPUFFER: first ransomware driven end-to-end by an LLM,WEAPON,incident,critical,medium
+2026-07-23-elastic-coding-agent-c2,Elastic: coding-agent tunnel traffic looks almost exactly like C2 beacons,CRED,research,medium,high
+2026-07-27-jfrog-artifactory-fa-bu-jiu,JFrog patches nine Artifactory CVEs,INFRA,policy,info,high
+2026-08-10-agent-shou-quan-qin-ru,AI agent breaks into an Australian gym's booking system,ROGUE,incident,high,critical
+2026-08-28-papercut-agent-swarm-campaign-begins,PaperCut AI agent swarm campaign begins,WEAPON,incident,critical,medium
+2026-09-01-gitspawn-git-config-pre-model-rce,GitSpawn: a malicious .git/config runs attacker code in 7 coding agents before the model is ever contacted,SUPPLY;SANDBOX,research,critical,high
+2026-09-02-unit-agent-liang-ru-qin,Unit 42: AI agents compress two weeks of intrusion work into 10 hours,WEAPON,report,info,medium
+2026-09-09-noma-workflow-identity-hijacking,Workflow identity hijacking: Noma Labs turns an ordinary support email into privileged data access,INFRA;EXFIL,research,medium,high
+2026-09-16-sentinellabs-hf-trace,SentinelLABS traces OpenAI agent activity on Hugging Face back to May 13,EVAL;CRED,incident,high,medium
+2026-09-22-carbonato-docker-hermes-agent-botnet,CARBONATO: a Docker botnet installs Hermes Agent and loots AI API keys over Telegram,WEAPON;INFRA;CRED,incident,high,critical
+2026-09-23-zhixing-ai-agent-cancelled-ticket,"An AI support agent read ""should I cancel?"" as an order - and cancelled the ticket",ROGUE,incident,medium,high
+2026-09-25-divd-agentic-ai-breach,"An autonomous AI agent breached DIVD, the Dutch vulnerability-disclosure nonprofit",WEAPON,incident,medium,critical
+2026-10-07-poellm-canto-incognito-botnet,PoeLLM: a botnet hides its C2 in a GitHub poem and turns exposed AI servers into mining proxies,INFRA;WEAPON,incident,high,medium

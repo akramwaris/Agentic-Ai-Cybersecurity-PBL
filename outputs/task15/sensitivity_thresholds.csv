@@ -1,0 +1,6 @@
+shift,CRITICAL,HIGH,MEDIUM,LOW
+-10 on every threshold,96,150,86,63
+-5 on every threshold,56,169,98,72
++0 on every threshold,35,127,157,76
++5 on every threshold,19,106,188,82
++10 on every threshold,9,87,194,105

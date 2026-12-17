@@ -1,0 +1,7 @@
+check,value
+"Spearman(R, archive severity)  [partly circular: S is inside R]",0.9117097013566058
+"Spearman(R without S, archive severity)  [not circular]",0.6425131079371699
+ROC-AUC of H for observed confirmed harm (out-of-fold),0.8742670464064333
+mean R of incidents with confirmed harm,72.5441310255069
+mean R of incidents without confirmed harm,44.19925837117372
+share of incidents flagged for human review,0.3518987341772152

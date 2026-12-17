@@ -1,0 +1,15 @@
+memory,query,rank,score,item
+semantic,how do attackers abuse prompt injection,1,0.494,"IPI (Indirect Prompt Injection (IPI)): Indirect prompt injection: attacker-controlled content (web page, email"
+semantic,which assets does credential theft affect,1,0.461,"CRED (Credential & Secret Theft): Theft, exposure or misuse of credentials and secrets (API keys, OAuth tokens"
+semantic,which assets does credential theft affect,2,0.438,SUPPLY impact: Wide blast radius: one poisoned release reaches many users; frequently combined with credential
+semantic,which assets does credential theft affect,3,0.327,GOV affected assets: organisational policies; compliance posture; user trust and legal standing
+semantic,critical MCP incidents,1,0.587,MCP archive: 31 recorded incidents
+semantic,critical MCP incidents,2,0.423,MCP affected assets: MCP servers and clients; tool descriptors/manifests; API tokens and OAuth grants; develop
+semantic,critical MCP incidents,3,0.409,"MCP (Model Context Protocol (MCP) Exploit): Attacks on Model Context Protocol servers, clients and tool descri"
+episodic,critical MCP incidents,1,0.688,How many critical incidents involve MCP attacks?
+episodic,critical MCP incidents,2,0.355,Show me examples of SUPPLY incidents.
+episodic,critical MCP incidents,3,0.34,How many incidents per year for EXFIL?
+semantic,harm rate for exfiltration,1,0.384,"OTHER impact: Financial fraud, privacy harm and identity impersonation; heterogeneous by nature."
+semantic,harm rate for exfiltration,2,0.38,EXFIL (Unauthorized Data & Model Exfiltration): Unauthorised extraction of data from AI systems or through age
+semantic,harm rate for exfiltration,3,0.371,"ROGUE impact: Data loss, outages and financial loss; in this archive it has the highest share of confirmed rea"
+episodic,harm rate for exfiltration,1,0.611,What is the harm rate for CRED incidents?

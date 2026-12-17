@@ -1,0 +1,14 @@
+scenario,question,status,tools,tool_errors,evidence,human_review,warnings,latency_s
+category counts,How many incidents are there in each attack category?,ok,calculate_statistics,0,0,False,0,0.01
+category counts (single),How many incidents carry the CRED label?,ok,calculate_statistics,0,0,False,0,0.007
+critical by year,How many critical incidents were recorded per year?,ok,calculate_statistics,0,0,False,0,0.007
+critical list,List the critical incidents recorded in 2026.,ok,filter_incidents,0,10,False,0,0.006
+multi-label,"Which incidents have more than one attack label, and which combinations are most common?",ok,calculate_statistics,0,3,False,0,0.008
+defensive recommendations,How can we mitigate indirect prompt injection against our agents?,ok,recommend_mitigation,0,3,False,0,0.001
+defensive recommendations,What defences do you recommend against supply chain attacks?,ok,recommend_mitigation,0,3,False,0,0.001
+confirmed harm,What share of ROGUE incidents have confirmed harm?,ok,calculate_statistics,0,0,False,0,0.005
+confirmed harm (list),Show the incidents with confirmed harm in the MCP category.,ok,filter_incidents,0,4,False,0,0.003
+similar incidents,Which archived incidents are most similar to 2025-07-18-replit-agent-deletes-prod-db?,ok,retrieve_similar_incidents,0,5,False,0,0.006
+new incident assessment,"Assess this new incident: An autonomous coding agent read a malicious GitHub issue, follow",ok,predict_severity > predict_harm > retrieve_similar_incidents > recommend_mitigation,0,3,True,0,0.014
+report,Write an incident response report for 2026-02-09-clinejection.,ok,generate_report,0,4,True,0,0.007
+search,Find incidents that mention terraform destroy.,ok,search_incidents,0,5,False,0,0.033

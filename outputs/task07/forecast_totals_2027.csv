@@ -1,0 +1,5 @@
+scenario,model,forecast_total_2027
+A: as recorded,Moving average (3),540.0
+A: as recorded,Naive (last value),960.0
+B: 2026-09 set to previous month,Moving average (3),328.0
+B: 2026-09 set to previous month,Naive (last value),324.0

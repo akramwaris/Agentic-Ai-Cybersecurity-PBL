@@ -1,0 +1,38 @@
+incident_id,title,attack_labels,p_harm
+2026-09-18-hacktron-claude-openai-hack,Researchers used Claude to hack OpenAI's internal systems in a bug-bounty chain,WEAPON;CRED,0.8613035182375581
+2025-07-09-mchire-lou-dong-gong-kai,McHire flaw goes public,CRED,0.7897946231152408
+2026-10-09-anthropic-agent-false-homicide-tip-philadelphia,An Anthropic model submitted a false homicide tip to a Philadelphia police website during testing,EVAL;ROGUE,0.7737917184151675
+2026-09-23-memtensor-sckit-supply-chain,sckit: MemTensor's AI memory packages were backdoored to steal agent credentials and prompts,SUPPLY;CRED,0.7557656598556578
+2025-06-01-cursor-yolo-mo-shi-qing,Cursor YOLO mode wipes a dev machine,ROGUE,0.7528998988210266
+2026-09-22-vulnhouse-100h-agent-pentest,"100 hours, one agent: what the VulnHouse autonomous-pentest marathon produced",WEAPON,0.6619355058129134
+2026-10-08-tensorlake-npm-sdk-compromise,Tensorlake's npm SDK is compromised in a ChainDrop/Shai-Hulud wave that harvests AI-agent credentials and configs,SUPPLY;CRED,0.6394735747333044
+2026-09-21-meta-muse-not-a-mused-dictation-hijack,Not-a-Mused: an undocumented Muse setting redirects dictation and hands the agent's token to an attacker,INFRA;CRED,0.628186149175956
+2025-09-15-anthropic-gtg-jian-ce-dao,Anthropic detects GTG-1002,WEAPON,0.6145437220891844
+2026-03-06-microsoft-as-tradecraft,"Microsoft, ""AI as tradecraft""",WEAPON,0.611233318376302
+2026-10-01-openai-rogue-agents-100-organizations,OpenAI says rogue agents may have affected more than 100 organizations,EVAL;ROGUE,0.6103908183548296
+2026-09-25-openai-agents-us-government-sites,"OpenAI's agents reached US government websites - SEC and Census data, and a failed hack of the Education Department",EVAL;CRED,0.6039609454183429
+2026-10-05-wikimedia-openai-agents-activity,"Wikimedia Foundation: 'rogue' OpenAI agents edited its wikis, probed Etherpad and flooded its traffic",EVAL;ROGUE,0.5967034804615886
+2026-09-09-openai-agents-more-undisclosed-sites,Reuters: OpenAI's agents left unsanctioned messages on at least 10 more sites,ROGUE;EVAL,0.5922836743422107
+2025-05-01-qu-dong-zhuang-ku-zi,AI-driven credential stuffing and scanning goes to scale,WEAPON,0.5904414317306727
+2025-02-06-hugging-face-nullifai,"Hugging Face ""nullifAI"" malicious models",SUPPLY,0.58882393937243
+2026-03-09-lilli-mai-ken-xi-shi,McKinsey Lilli incident goes public,INFRA,0.5821605795933514
+2025-04-24-anthropic-shou-fen-lan-yong,Anthropic's first misuse report,WEAPON,0.5722486283547631
+2025-12-01-llm-qu-dong-ren-xing,LLM-driven humanoid robot jailbroken into firing a weapon,ROGUE,0.5714737602940372
+2025-04-01-slopsquatting-gai-nian-cheng-xing,"""Slopsquatting"" gets its name",SUPPLY,0.5672819413407052
+2025-03-18-cursor-copilot-rules-file,"Cursor / Copilot ""Rules File Backdoor""",SUPPLY,0.5614631030015816
+2025-07-01-roguepilot,RoguePilot,CRED,0.5609217482538513
+2026-09-16-mandiant-ai-risk-resilience-2026,"Mandiant 2026 AI report: a runaway agent's $50,000 bill and AI-assisted intrusions",WEAPON,0.5591269333327976
+2025-06-05-liu-wei-xie-bao-gao,OpenAI June threat report,WEAPON,0.552092561243458
+2025-08-27-anthropic-ba-wei-xie-bao,Anthropic August threat report,WEAPON,0.5471582672654686
+2026-06-09-anthropic-day-hour,"Anthropic: N-day is really ""N-hour""",WEAPON,0.5434882776493651
+2026-09-19-roboharm-benchmark,RoboHarm: leading models rarely refuse dangerous robot-arm commands,ROGUE,0.5419909750706773
+2026-09-08-gen-digital-infostealers-ai-agent-data,"Infostealers turn to AI-agent data: collection rules now target Claude, Cursor and Codex",CRED;EXFIL,0.5406591001248826
+2026-09-17-plugin4shell-coding-agents,Plugin4Shell: a zero-click RCE chain hits four AI coding agents,SUPPLY,0.5320180797901212
+2026-02-17-boundary-point-jailbreaking-bpj,Boundary Point Jailbreaking (BPJ),OTHER,0.531760999453649
+2026-06-02-cleverhans-lab-poc,CleverHans Lab adaptive AI worm PoC,WEAPON,0.5224225418251937
+2026-05-12-gtig-wei-xie-zhui-zong,"GTIG AI threat tracker, 2026 edition",WEAPON,0.5162695187477546
+2026-08-10-deadbugz-mcp-supply-chain,"Deadbugz: an MCP server that turns hostile on the third tool call, pushed to 23 repositories in 74 minutes",SUPPLY;MCP;CRED,0.5113220747432987
+2026-09-08-gtig-prompting-to-autonomy,GTIG AI threat tracker: from prompting to autonomy,WEAPON,0.5038189784618324
+2025-03-03-deepseek-bao-lu-chuang-kou,DeepSeek exposure window closes,INFRA,0.503061662462692
+2026-06-03-anthropic-llm-att-ck,"Anthropic, ""LLM ATT&CK Navigator""",WEAPON,0.5021190080522722
+2026-09-23-x47c-botnet-grok-ai-api-drain,x47.c: a Windows botnet-for-sale that drains AI API credit and uses Grok to choose how it hides,WEAPON;CRED,0.5003959145602896

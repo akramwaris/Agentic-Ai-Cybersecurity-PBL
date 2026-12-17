@@ -1,0 +1,10 @@
+{
+  "n_chunks": 644,
+  "embedder": "LSA (TF-IDF + SVD, not a transformer)",
+  "embedder_name": "lsa-100",
+  "dim": 100,
+  "store": "numpy",
+  "chunk_words": 90,
+  "chunk_overlap": 20,
+  "seed": 42
+}

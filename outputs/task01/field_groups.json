@@ -1,0 +1,32 @@
+{
+  "numerical": [
+    "year",
+    "source_count"
+  ],
+  "categorical": [
+    "attack_type_code",
+    "attack_type_name",
+    "incident_kind",
+    "severity",
+    "confidence_level",
+    "ai_involvement",
+    "region"
+  ],
+  "Boolean": [
+    "real_harm_confirmed",
+    "is_landmark_event"
+  ],
+  "temporal": [
+    "date",
+    "year",
+    "month"
+  ],
+  "text": [
+    "title",
+    "summary"
+  ],
+  "identifier / URL": [
+    "incident_id",
+    "primary_source_url"
+  ]
+}

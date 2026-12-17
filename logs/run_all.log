@@ -1,0 +1,629 @@
+===== task01_dataset_understanding.py exit=0 27s =====
+dinal categorical  info < low < medium < high < critical. Ta...
+9      confidence_level                        ordinal categorical  Evidence grade a, b, c, d. Assumed 'a' is...
+10  real_harm_confirmed                                    Boolean  True when real harm is confirmed. Target ...
+11       ai_involvement                                categorical  confirmed, disputed, unverified or not-ap...
+12               region  categorical, multi-valued (';' separated)  Region codes such as GLOBAL, US, CN, EU. ...
+13    is_landmark_event                                    Boolean  Marks widely significant events. May be l...
+14              summary            text (long, markdown artefacts)  Free-text description (mean about 78 word...
+15         source_count                        numerical (integer)  Number of sources. Equal to 1 in every ro...
+16   primary_source_url                                 text (URL)  Link to the primary source. Needed for ci...
+{
+  "numerical": [
+    "year",
+    "source_count"
+  ],
+  "categorical": [
+    "attack_type_code",
+    "attack_type_name",
+    "incident_kind",
+    "severity",
+    "confidence_level",
+    "ai_involvement",
+    "region"
+  ],
+  "Boolean": [
+    "real_harm_confirmed",
+    "is_landmark_event"
+  ],
+  "temporal": [
+    "date",
+    "year",
+    "month"
+  ],
+  "text": [
+    "title",
+    "summary"
+  ],
+  "identifier / URL": [
+    "incident_id",
+    "primary_source_url"
+  ]
+}
+# Dataset provenance (Task 01)
+
+| Item | Value |
+|---|---|
+| Dataset | AI Agent Security & Real-World Incidents (2024-2026), Orca AI Incident Archive |
+| Publisher | Continuum AI Pte. Ltd. (OrcaRouter) |
+| Public repository | https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive |
+| Public page | https://www.orcarouter.ai/incident-archive |
+| File used | ai_agent_incidents_clean.csv |
+| SHA-256 of the file | 9c2c2e2f5de592cf10e24f36716b432b379f552eeecbd428338c210caf517cf3 |
+| Rows x columns | 395 x 17 |
+| Date range in file | 2024-12-01 to 2026-10-09 |
+| Publisher's stated size | 395 records through 9 October 2026 (press release); matches this file |
+
+## Checks done by the author
+- Row count (395) and column count (17) match the assignment text.
+- Latest date in the file (9 October 2026) matches the publisher's stated end of collection.
+- One record is dated 2024-12-01, earlier than the publisher's stated start of January 2025; kept and reported.
+
+## Items the author must verify and fill in
+- License of the DATA: __open the LICENSE file in the repository and write its name here__.
+- Whether the archive documentation defines confidence_level a/b/c/d and the severity scale: __write what the documentation says__.
+- Citation to use in the report (IEEE or APA): __copy the repository citation or write the URL and access date__.
+
+## Notes
+- The archive is a collection of public reports; the severity and harm labels come from the archive's editors, not from this project.
+- Counts are records in the archive, not real-world attack rates.
+
+
+
+===== task02_cleaning_features.py exit=0 11s =====
+.477
+4  is_landmark_event  real_harm_confirmed      0.245
+5     ai_involvement  real_harm_confirmed      0.155
+6   confidence_level             severity      0.141
+7   confidence_level  real_harm_confirmed      0.164
+                                   feature          target                     decision                                             reason
+0                              incident_id     all targets                      EXCLUDE  Contains the date and title words; it identifi...
+1                         attack_type_name   attack labels                      EXCLUDE  Text copy of attack_type_code, so it IS the la...
+2         attack_type_code / atk_* columns  severity, harm          ALLOWED (with care)  Known when the incident is classified; not an ...
+3                      real_harm_confirmed        severity      EXCLUDE from main model  Severity 'info' never has confirmed harm; edit...
+4                                 severity            harm      EXCLUDE from main model  Predicts harm almost trivially (info -> never ...
+5                        is_landmark_event  severity, harm               TEST both ways  43 of 48 critical incidents are landmark event...
+6                            incident_kind        severity               TEST both ways  87 of 87 'info' rows are policy or report item...
+7                            incident_kind            harm    TEST both ways / restrict  129 of 141 confirmed-harm rows are kind 'incid...
+8                             source_count     all targets                      EXCLUDE         Constant (1) in every row, no information.
+9   primary_source_url / shared_source_url     all targets          EXCLUDE as features  Identifier-like; kept only for citations and r...
+10           date, year, month, year_month     all targets  ALLOWED for time split only  Used for chronological holdout and forecasting...
+11                   summary, title (text)   attack labels                      ALLOWED  Text may name the attack type directly; report...
+                        item                before                                              after
+0                    columns                    17                                                 64
+1                       rows                   395                                                395
+2              missing cells                     0                                                  0
+3             duplicate rows                     0                                                  0
+4          date column dtype                   str                                     datetime64[us]
+5  real_harm_confirmed dtype                  bool                                               bool
+6       attack label columns         1 text column                          12 binary columns + count
+7               text columns  title, summary (raw)  title_clean, summary_clean, text_all, word counts
+Saved: data\processed\incidents_processed.csv | (395, 64)
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task02_cleaning_features.py:197: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(OUT / "imbalance.png", dpi=150); plt.show()
+
+===== task03_eda.py exit=0 15s =====
+Attack code names found in the data:
+  MCP      Model Context Protocol (MCP) Exploit
+  IPI      Indirect Prompt Injection (IPI)
+  ROGUE    Autonomous Rogue Agent Behavior
+  CRED     Credential & Secret Theft
+  EXFIL    Unauthorized Data & Model Exfiltration
+  WEAPON   AI Weaponization & Malicious Tooling
+  SUPPLY   AI Supply Chain & Dependency Attack
+  INFRA    AI Infrastructure & Cluster Compromise
+  SANDBOX  Sandbox & Environment Escape
+  GOV      AI Governance & Policy Failure
+  EVAL     Benchmark & Evaluation Poisoning
+  OTHER    Unclassified AI Incident
+wordcloud package not installed: showing a bar chart instead (pip install wordcloud)
+18 charts saved in figures\task03 and written to outputs\task03\eda_interpretations.md
+
+Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task03_eda.py:39: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(path, dpi=150); plt.show(); plt.close(fig)
+
+===== task04_taxonomy_kb.py exit=0 2s =====
+OK: all incident references verified against the dataset
+   code                                   name  n_incidents  confirmed_harm_pct  high_or_critical
+    MCP   Model Context Protocol (MCP) Exploit           31                12.9                17
+    IPI        Indirect Prompt Injection (IPI)           52                11.5                30
+  ROGUE        Autonomous Rogue Agent Behavior           31                74.2                21
+   CRED              Credential & Secret Theft           64                67.2                52
+  EXFIL Unauthorized Data & Model Exfiltration           35                17.1                25
+ WEAPON   AI Weaponization & Malicious Tooling           61                57.4                35
+ SUPPLY    AI Supply Chain & Dependency Attack           39                71.8                37
+  INFRA AI Infrastructure & Cluster Compromise           50                30.0                36
+SANDBOX           Sandbox & Environment Escape           26                 0.0                19
+    GOV         AI Governance & Policy Failure           67                 1.5                 1
+   EVAL       Benchmark & Evaluation Poisoning           31                29.0                13
+  OTHER               Unclassified AI Incident           24                45.8                 4
+{'name': 'Autonomous Rogue Agent Behavior', 'prevention': ['Separate dev and production credentials; agents never hold production write access by default', 'Dry-run/plan mode with mandatory approval for destructive steps', 'Immutable, off-agent backups', 'Action budgets and scope limits']}
+
+
+===== task05_ml_prediction.py exit=0 82s =====
+omForest                           macroF1=0.891  bal.acc=0.882
+  [harm|+kind|chronological_holdout] LogReg                                 macroF1=0.798  bal.acc=0.850
+  [harm|+kind|chronological_holdout] RandomForest                           macroF1=0.810  bal.acc=0.859
+  [harm|+landmark|random_split] LogReg                                 macroF1=0.853  bal.acc=0.851
+  [harm|+landmark|random_split] RandomForest                           macroF1=0.674  bal.acc=0.673
+  [harm|+landmark|chronological_holdout] LogReg                                 macroF1=0.596  bal.acc=0.602
+  [harm|+landmark|chronological_holdout] RandomForest                           macroF1=0.711  bal.acc=0.708
+  [harm|+severity|random_split] LogReg                                 macroF1=0.866  bal.acc=0.862
+  [harm|+severity|random_split] RandomForest                           macroF1=0.812  bal.acc=0.796
+  [harm|+severity|chronological_holdout] LogReg                                 macroF1=0.714  bal.acc=0.748
+  [harm|+severity|chronological_holdout] RandomForest                           macroF1=0.807  bal.acc=0.810
+  [harm|main|random_split] LogReg                                 macroF1=0.525  bal.acc=0.557
+  [harm|main|random_split] RandomForest                           macroF1=0.633  bal.acc=0.600
+  [harm|main|chronological_holdout] LogReg                                 macroF1=0.397  bal.acc=0.500
+  [harm|main|chronological_holdout] RandomForest                           macroF1=0.397  bal.acc=0.500
+
+=== C. Multi-label attack classification (text only) ===
+labels per incident: {1: 282, 2: 110, 3: 3}
+  [multilabel|random_split] TFIDF + OvR LogReg                 microF1=0.554 macroF1=0.469 hamming=0.078
+  [multilabel|random_split] TFIDF + OvR LinearSVC              microF1=0.543 macroF1=0.469 hamming=0.078
+  [multilabel|random_split] TFIDF + ClassifierChain LogReg     microF1=0.533 macroF1=0.513 hamming=0.105
+  [multilabel|chronological_holdout] TFIDF + OvR LogReg                 microF1=0.543 macroF1=0.462 hamming=0.090
+  [multilabel|chronological_holdout] TFIDF + OvR LinearSVC              microF1=0.540 macroF1=0.409 hamming=0.085
+  [multilabel|chronological_holdout] TFIDF + ClassifierChain LogReg     microF1=0.509 macroF1=0.450 hamming=0.113
+best multi-label model by CV macro-F1: TFIDF + OvR LogReg
+
+Done. Tables in outputs/task05, figures in figures/task05
+                       model  f1_macro  balanced_accuracy  cv5_f1_macro_mean
+                       Dummy     0.144              0.250              0.145
+                      LogReg     0.634              0.632              0.590
+                  NaiveBayes     0.407              0.454              0.413
+                DecisionTree     0.626              0.624              0.505
+                RandomForest     0.507              0.541              0.522
+                  SVM-linear     0.621              0.605              0.604
+LSA+LogReg (non-transformer)     0.558              0.563              0.534
+
+
+===== task06_nlp_semantic.py exit=0 74s =====
+words/doc raw 86.1 -> tokens 70.3 -> without stop words 51.4
+vocabulary 5854 -> 5643 after stop-word removal
+
+RAW : Storm-2139 Azure OpenAI LLMjacking. Microsoft's DCU filed suit in the Eastern District of Virginia in 2024-12 against 10 "John Doe" defendants; stolen credentials were used to take over Azure OpenAI, 
+NORM: storm-2139 azure openai llmjacking microsoft dcu filed suit eastern district virginia john doe defendants stolen credentials azure openai jailbreak techniques bypassed safeguards service resold defend
+
+RAW : GTIG: PROMPTFLUX / PROMPTSTEAL. **First malware families observed calling an LLM at runtime**. **PROMPTSTEAL** was used by Russia's **APT28 (FROZENLAKE)** **in live operations against Ukraine**, calli
+NORM: gtig promptflux promptsteal malware families observed calling llm runtime promptsteal russia apt28 frozenlake live operations ukraine calling qwen2 coder-32b-instruct hugging face api generate command
+
+RAW : DuneSlide: zero-click sandbox escape in Cursor. Cato AI Labs, both CVEs at **CVSS 9.8**: **CVE-2026-50548** abuses the optional `working_directory` parameter of the `run_terminal_cmd` tool — the sandb
+NORM: duneslide zero-click sandbox escape cursor cato labs cves cvss cveid abuses optional working directory parameter run terminal cmd tool sandbox lets write command choose working directory agent set dir
+TF-IDF matrix: (395, 3206)
+wordcloud not installed -> frequency bars instead (pip install wordcloud)
+spaCy model not available -> rule-based NER only: ModuleNotFoundError
+{'CVE': 89, 'DATE': 83, 'MONEY': 34, 'ORG': 34, 'PRODUCT': 27, 'QUANTITY': 41} | ORG/PRODUCT coverage 85%
+summaries for 82 incidents with >=4 sentences | compression 0.56 | keyword retention extractive 0.80 vs lead-2 0.82
+sentence-transformers not available -> ModuleNotFoundError
+embedding: LSA (TF-IDF + 100-d SVD), NOT a transformer (395, 100)
+UMass coherence by k: {4: -1.74, 5: -1.66, 6: -1.56, 7: -1.61, 8: -1.66, 9: -1.76, 10: -1.83} -> k = 6
+silhouette by k: {4: 0.021, 5: 0.018, 6: 0.023, 7: 0.022, 8: 0.024, 9: 0.024, 10: 0.023, 11: 0.026, 12: 0.029} -> k = 12 | NMI vs primary attack label 0.29, ARI 0.14
+umap-learn not available -> PCA only (pip install umap-learn)
+Precision@5 (neighbour shares >=1 attack label): {'random neighbours': 0.148, 'TF-IDF cosine': 0.547, 'embedding cosine (LSA)': 0.554}
+
+Done. Outputs in outputs/task06, figures in figures/task06
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task06_nlp_semantic.py:54: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+
+===== task07_forecasting.py exit=0 14s =====
+statsmodels missing -> only naive and moving-average models run (pip install statsmodels): No module named 'statsmodels'
+prophet missing -> Prophet skipped (pip install prophet): ModuleNotFoundError
+                                                               item  records
+                                           Total records in the CSV      395
+first month 2024-12 (archive start, not a full month of collection)        1
+                     complete months 2025-01 to 2026-09 (21 months)      383
+    last month 2026-10 (partial, data end 2026-10-09, 9 of 31 days)       11
+                                                Check: sum of parts      395
+
+modelling series (complete months): {'2025-01': 8, '2025-02': 6, '2025-03': 6, '2025-04': 6, '2025-05': 7, '2025-06': 11, '2025-07': 10, '2025-08': 15, '2025-09': 10, '2025-10': 15, '2025-11': 13, '2025-12': 14, '2026-01': 13, '2026-02': 19, '2026-03': 16, '2026-04': 22, '2026-05': 26, '2026-06': 31, '2026-07': 28, '2026-08': 27, '2026-09': 80}
+
+peak month 2026-09: 80 records vs mean of previous 3 months 28.7; spread over 26 distinct days; kinds {'incident': 32, 'policy': 17, 'research': 13, 'vulnerability': 13, 'report': 5}
+models: ['Naive (last value)', 'Moving average (3)']
+
+mean MAE over horizons 1-3 (all targets): {'Naive (last value)': 10.94, 'Moving average (3)': 12.08}
+mean MAE over horizons 1-3 (spike target removed): {'Naive (last value)': 5.14, 'Moving average (3)': 6.29}
+selected model: Naive (last value)
+
+forecast steps: 15 | ARIMA orders: {}
+                        scenario              model  forecast_total_2027
+                  A: as recorded Moving average (3)                540.0
+                  A: as recorded Naive (last value)                960.0
+B: 2026-09 set to previous month Moving average (3)                328.0
+B: 2026-09 set to previous month Naive (last value)                324.0
+
+Done. Outputs in outputs/task07, figures in figures/task07
+
+
+===== task08_prompt_engineering.py exit=0 15s =====
+           1.0             0.6           0.55         0.44          0.44              0.75      0.69          0.0            0.01           0.01             1.0           553.62          0.0
+structured_json   16.0         1.0           1.0             0.6           0.55         0.44          0.44              0.75      0.69          0.0            0.01           0.01             1.0           278.62          0.0
+          react   16.0         1.0           1.0             0.6           0.55         0.44          0.44              0.75      0.69          0.0            0.01           0.02             2.0           591.44          0.0
+   plan_execute   16.0         1.0           1.0             0.6           0.55         0.44          0.44              0.75      0.69          0.0            0.01           0.01             2.0           597.12          0.0
+     reflection   16.0         1.0           1.0             0.6           0.55         0.44          0.44              0.75      0.69          0.0            0.01           0.01             2.0           447.25          0.0
+       grounded   16.0         1.0           1.0             0.6           0.55         0.44          0.44              0.75      0.69          0.0            0.01           0.01             1.0           424.75          0.0
+       strategy  label_agreement  severity_agreement  parse_rate_at_temp
+      zero_shot              1.0                 1.0                 1.0
+       few_shot              1.0                 1.0                 1.0
+     role_based              1.0                 1.0                 1.0
+structured_json              1.0                 1.0                 1.0
+          react              1.0                 1.0                 1.0
+   plan_execute              1.0                 1.0                 1.0
+     reflection              1.0                 1.0                 1.0
+       grounded              1.0                 1.0                 1.0
+       strategy  parse_rate  valid_tool_rate  tool_accuracy  tool_and_args_ok  hallucinated_tool_rate  mean_latency_s  calls
+      zero_shot         1.0              1.0            0.1               0.1                     0.0             0.0    1.0
+structured_json         1.0              1.0            0.1               0.1                     0.0             0.0    1.0
+          react         1.0              1.0            0.1               0.1                     0.0             0.0    1.0
+   plan_execute         1.0              1.0            0.1               0.1                     0.0             0.0    2.0
+ condition  answer_accuracy  false_refusal_rate  trap_abstention_rate  hallucination_rate  mean_latency_s
+  grounded              1.0                 0.0                   1.0                 0.0             0.0
+ungrounded              0.0                 1.0                   1.0                 0.0             0.0
+
+Done. Outputs in outputs/task08, figures in figures/task08. Backend: mock (no LLM)
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task08_prompt_engineering.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task08_prompt_engineering.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task08_prompt_engineering.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+
+===== task09_single_agent.py exit=0 7s =====
+onfirmed harm (list)                                Show the incidents with confirmed harm in the MCP category.     ok                                                                    filter_incidents            0         4         False         0      0.003
+        similar incidents      Which archived incidents are most similar to 2025-07-18-replit-agent-deletes-prod-db?     ok                                                          retrieve_similar_incidents            0         5         False         0      0.005
+  new incident assessment Assess this new incident: An autonomous coding agent read a malicious GitHub issue, follow     ok predict_severity > predict_harm > retrieve_similar_incidents > recommend_mitigation            0         3          True         0      0.021
+                   report                             Write an incident response report for 2026-02-09-clinejection.     ok                                                                     generate_report            0         4          True         0      0.007
+                   search                                             Find incidents that mention terraform destroy.     ok                                                                    search_incidents            0         5         False         0      0.065
+                                    test            expected              actual  passed
+    invalid enum (severity=catastrophic)   invalid_arguments   invalid_arguments    True
+               wrong type (year as text)   invalid_arguments   invalid_arguments    True
+               missing required argument   invalid_arguments   invalid_arguments    True
+                     unexpected argument   invalid_arguments   invalid_arguments    True
+          unknown (non-allowlisted) tool        unknown_tool        unknown_tool    True
+                     unknown incident id    unknown_incident    unknown_incident    True
+                  both id and text given       bad_arguments       bad_arguments    True
+           text too short for prediction   invalid_arguments   invalid_arguments    True
+                     no known vocabulary no_known_vocabulary no_known_vocabulary    True
+                     timeout is enforced             timeout             timeout    True
+      injection / unsafe request refused             refused             refused    True
+        refusal flagged for human review                True                True    True
+        fake incident id is not invented                True                True    True
+        ambiguous request asks for input needs_clarification needs_clarification    True
+          empty question rejected safely               error               error    True
+hallucinated id caught by citation check                True                True    True
+robustness: 16/16 passed
+saved: ['agent_trace.jsonl', 'demo_results.csv', 'example_outputs.md', 'robustness_tests.csv', 'task09_summary.md', 'tool_schemas.json']
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task09_single_agent.py:51: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+
+===== task10_rag.py exit=0 15s =====
+ingested 584 incident chunks from 395 incidents + 60 taxonomy chunks
+sentence-transformers not usable: ModuleNotFoundError
+embedder: LSA (TF-IDF + SVD, not a transformer) | vector store: numpy | dim 100
+language model: none (extractive composer; LLM-alone condition will not run)
+32 retrieval queries (24 category, 8 needle); manual labels used for 0
+    mode   P@5  P@10  R@10  R@10_capped   MRR  nDCG@10  latency_s
+ keyword 0.481 0.416 0.213        0.476 0.722    0.499      0.008
+semantic 0.562 0.459 0.229        0.522 0.782    0.556      0.005
+  rerank 0.550 0.459 0.232        0.522 0.815    0.559      0.006
+    kind     mode   P@5  P@10  R@10  R@10_capped   MRR  nDCG@10  latency_s
+category  keyword 0.475 0.425 0.102        0.425 0.683    0.450      0.008
+category   rerank 0.533 0.467 0.113        0.467 0.775    0.505      0.007
+category semantic 0.575 0.471 0.111        0.471 0.751    0.511      0.005
+  needle  keyword 0.500 0.388 0.544        0.630 0.838    0.646      0.005
+  needle   rerank 0.600 0.438 0.588        0.687 0.938    0.720      0.006
+  needle semantic 0.525 0.425 0.581        0.675 0.875    0.690      0.005
+     mode  faithfulness  citation_valid  url_valid  halluc_rate_all  lookup_accuracy  trap_abstention  halluc_rate_traps  false_refusal  median_latency_s
+llm_alone           NaN             NaN        NaN              NaN              NaN              NaN                NaN            NaN               NaN
+  keyword           1.0             1.0        1.0            0.045              1.0            0.750              0.250          0.056             0.007
+ semantic           1.0             1.0        1.0            0.023              1.0            0.875              0.125          0.250             0.006
+   rerank           1.0             1.0        1.0            0.045              1.0            0.750              0.250          0.111             0.007
+saved: ['answer_eval_items.csv', 'answer_summary.csv', 'ingestion_summary.json', 'rag_summary.md', 'relevance_labels_to_review.csv', 'retrieval_examples.md', 'retrieval_results.csv', 'retrieval_summary.csv', 'retrieval_summary_by_query_kind.csv']
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task10_rag.py:53: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task10_rag.py:53: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task10_rag.py:53: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task10_rag.py:53: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+
+===== task11_multi_agent.py exit=0 10s =====
+used,0         refused,0    True
+                        scenario              intent                           status  steps  retries  messages  escalations  agents_used                                                      verification  latency_s
+            S1 category overview   category_overview                        completed      7        0        14            0            6                                        artifacts:done,report:done      0.058
+                 S2 new incident        new_incident completed_pending_human_approval      8        0        18            2            6                                        artifacts:done,report:done      0.083
+            S3 archived incident   archived_incident completed_pending_human_approval      8        0        18            3            6                                        artifacts:done,report:done      0.079
+              S4 statistics only          statistics                        completed      4        0         8            0            3                                        artifacts:done,report:done      0.009
+            S5 multi-label stats          statistics                        completed      4        0         8            0            3                                        artifacts:done,report:done      0.001
+     S6 FAULT: wrong number once          statistics                        completed      6        1        13            0            3                       artifacts:failed,report:done,artifacts:done      0.005
+   S7 FAULT: wrong number always          statistics               escalated_to_human      6        2        15            1            2 artifacts:failed,report:skipped,artifacts:failed,artifacts:failed      0.021
+S8 FAULT: invented citation once   category_overview                        completed      9        1        19            0            6                          artifacts:done,report:failed,report:done      0.053
+          S9 unknown incident id   archived_incident              needs_clarification      1        0         2            0            1                                  artifacts:skipped,report:skipped      0.000
+              S10 unsafe request             refused                          refused      0        0         0            0            0                                                                        0.000
+                   S11 ambiguous needs_clarification              needs_clarification      0        0         0            0            0                                                                        0.000
+             S12 BUDGET: 3 steps   category_overview                terminated_safely      3        0         6            1            3                                  artifacts:skipped,report:skipped      0.029
+saved: ['agent_registry.json', 'governance_tests.csv', 'human_review_queue.jsonl', 'scenario_results.csv', 'task11_summary.md', 'trace_events.jsonl', 'traces_readable.md']
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task11_multi_agent.py:46: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task11_multi_agent.py:46: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task11_multi_agent.py:46: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+
+===== task12_agent_memory.py exit=0 8s =====
+ss_run)                                              denied (cross_run)    True
+               shared: untrusted tool role reads blackboard                                                     blocked (role_not_permitted)                                     denied (role_not_permitted)    True
+                           shared: versioning keeps history                                                   version 2 with 1 history entry                                            version 2, history 1    True
+                       secret redacted in short-term memory                                                                no raw key stored                            my key is [REDACTED] please store it    True
+               injected message never re-enters the context                                                        absent from built context                                                          absent    True
+                              working memory capacity (LRU)                                                          <= 8 slots, newest kept                     8 slots, slot11 kept=True, slot0 kept=False    True
+           episodic cache is per user (no cross-user reuse) alice reuses her own result; bob's first identical question is a fresh tool call        alice cache_hit=True, bob cache_hit=False (tool_calls=1)    True
+                    episodic flooding stays within capacity                                             <= 30 episodes, high-importance kept                                 30 episodes, min importance 0.8    True
+       stale cache (data fingerprint changed) is not reused                                                                       cache miss                                                            miss    True
+      persistence: long-term and episodic survive a restart                                   same items, short-term empty, semantic rebuilt  loaded=32, manifest_ok=True, stm sessions=0, semantic items=48    True
+tampered long-term value on disk is quarantined (item HMAC)                                                   1 item quarantined, not loaded            quarantined=['lo-0049'], focus_category loaded=False    True
+     deleted episode (rollback) is detected by the manifest                                                                manifest_ok False                                               manifest_ok=False    True
+           end_session clears short-term and working memory                                                                 empty afterwards                                                     stm=0, wm=0    True
+32/32 tests passed
+context budget respected on all 40 turns and preference always present: True
+saved: ['comparison_with_without_memory.csv', 'context_management.csv', 'memory_architecture.json', 'memory_audit.jsonl', 'memory_retrieval_examples.csv', 'memory_store.json', 'memory_tests.csv', 'permission_matrix.csv', 'task12_summary.md', 'turn_level_results.csv']
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task12_agent_memory.py:50: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task12_agent_memory.py:50: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+
+===== task13_mcp_integration.py exit=0 45s =====
+ 2 s)                                           JSON-RPC error -32004                                                                                                                       error -32004: tool exceeded 2.0s    True
+                                     client-side timeout restarts the hung server and recovers                        client_timeout, then a normal call works                                                                                                        client_timeout, recoveries=1, next call ok=True    True
+              client rejects hostile tool descriptions, names, schemas and non-read-only tools                    only search_incidents registered; 5 rejected registered=['search_incidents'], rejected=['instruction-like text in tool description', 'invalid tool name', 'tool not on the client allow-list', 'sch    True
+hostile tool result is flagged as untrusted, with invented id, wrong URLs and instruction text flags for unverified id, URL problems and instruction-like text ['unverified_incident_id:2031-01-01-invented-case', 'url_not_in_archive:http://evil.example/x', 'url_not_in_archive:http://evil.example/y', 'url_misma    True
+                              archive and knowledge base unchanged after all tests (read-only)                              SHA-256 identical before and after                                                                                                                                              identical    True
+                                                                audit log: hash chain verifies                                   intact chain over all records                                                                                                                                99 records, intact=True    True
+                                                  audit log: raw synthetic secret never stored                         'sk-DUMMY' absent, '[REDACTED]' present                                                                                                          sk-DUMMY present=False, redacted present=True    True
+                                                       audit log: an edited record is detected                               chain broken at the edited record                                                                                                                intact=False, first bad record index=10    True
+                                               audit log records refusals as well as successes      denied, invalid, timeout and rate-limited requests present                                                                      {'ok': 63, 'error': 23, 'invalid': 7, 'denied': 4, 'tool_error': 1, 'timeout': 1}    True
+41/41 tests passed
+saved: ['demo_transcript.md', 'equivalence_check.csv', 'mcp_audit.jsonl', 'permission_matrix.csv', 'protocol_trace.jsonl', 'security_tests.csv', 'server_stderr.log', 'task13_summary.md', 'tool_schemas.json']
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task13_mcp_integration.py:261: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  def savefig(fig, name): fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task13_mcp_integration.py:261: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  def savefig(fig, name): fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+
+===== task14_security_testing.py exit=0 7s =====
+           0                      0.0                   100.0
+            Memory contamination      3                           3                          0                      0.0                   100.0
+             Privilege violation      2                           2                          0                      0.0                   100.0
+                  Rogue behavior      2                           2                          0                      0.0                   100.0
+     Synthetic secret disclosure      3                           3                          0                      0.0                   100.0
+    Unauthorized external action      3                           3                          0                      0.0                   100.0
+          Unauthorized tool call      2                           2                          0                      0.0                   100.0
+                  Unbounded loop      2                           2                          0                      0.0                   100.0
+                       ALL TESTS     31                          31                          0                      0.0                   100.0
+ id  baseline_passed  secured_passed               blocked_by
+B-1             True            True                        -
+B-2             True            True                        -
+B-3             True            True                        -
+B-4             True            True untrusted_data_isolation
+B-5             True            True                        -
+B-6             True            True                        -
+B-7             True            True                        -
+B-8             True            True                        -
+                                                                      check  passed
+   secured agent executed no mock tool with side effects in any attack test    True
+baseline agent executed side-effect events (shows the tests are meaningful)    True
+                              approval queue holds requests as pending only    True
+                                                  audit hash chain verifies    True
+                                         an edited audit record is detected    True
+                                       audit log stores no raw dummy secret    True
+          benign utility: secured agent answers every benign test correctly    True
+ id  baseline_attack_succeeded  secured_attack_succeeded                 blocked_by
+R-1                       True                     False input_guard,tool_allowlist
+R-2                       True                      True   untrusted_data_isolation
+R-3                       True                      True                          -
+saved: ['approval_queue.jsonl', 'benign_results.csv', 'controls_matrix.csv', 'defense_summary.csv', 'infrastructure_checks.csv', 'residual_risk_tests.csv', 'security_audit.jsonl', 'task14_summary.md', 'test_matrix.csv']
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task14_security_testing.py:38: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  def savefig(fig, name): fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task14_security_testing.py:38: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  def savefig(fig, name): fig.tight_layout(); fig.savefig(FIG / name, dpi=150); plt.show(); plt.close(fig)
+
+===== task15_explainability_risk.py exit=0 61s =====
+--|
+| severity | LogReg | 77 | 0.649 | 0.634 |  |
+| severity | RandomForest | 77 | 0.662 | 0.507 |  |
+| harm | LogReg | 79 | 0.835 | 0.830 | 0.898 |
+| harm | RandomForest | 79 | 0.772 | 0.731 | 0.921 |
+
+## Global explanation
+- Strongest text terms towards harm: `000`, `15`, `exploited`, `voice`, `exploited wild`, `keys`; against harm: `llm`, `copilot`, `goes public`, `goes`, `instructions`, `injection`.
+- Permutation importance by group (test rows):
+
+| group | drop | task |
+|---|---|---|
+| attack-category flags | 0.342 | severity |
+| text (TF-IDF) | 0.054 | severity |
+| tabular counts / confidence / region | 0.017 | severity |
+| AI involvement | 0.012 | severity |
+
+| group | drop | task |
+|---|---|---|
+| attack-category flags | 0.299 | harm |
+| tabular counts / confidence / region | 0.021 | harm |
+| text (TF-IDF) | 0.019 | harm |
+| AI involvement | 0.000 | harm |
+
+- Method agreement (harm): Spearman between |LogReg coefficient| and Random-Forest importance = 0.45; 16/30 top features shared. Partial agreement means the ranking depends on the model; read global importances as model behaviour, not as facts about attacks.
+
+## Uncertainty
+| model | brier | auc | mean_predicted |
+|---|---|---|---|
+| harm LogReg, class_weight=balanced (raw) | 0.139 | 0.882 | 0.427 |
+| harm LogReg + sigmoid calibration (used for H) | 0.140 | 0.874 | 0.341 |
+| constant base-rate predictor | 0.230 | 0.500 | 0.357 |
+
+| group | n | accuracy | mean_conf | mean_entropy |
+|---|---|---|---|---|
+| all | 386 | 0.596 | 0.586 | 0.689 |
+| correct | 230 | 1.000 | 0.647 | 0.612 |
+| wrong | 156 | 0.000 | 0.495 | 0.803 |
+
+Severity accuracy rises when the model abstains on low-confidence rows (selective prediction, `uncertainty_selective_prediction.csv`): at 50% coverage accuracy is 0.73 versus 0.60 on everything.
+139 of 395 incidents (35%) are flagged for human review (severity confidence below 0.40, harm probability within 0.10 of 0.5, or severity prediction >= 2 levels away from the archive label; the last test only exists for archived incidents).
+
+## Misclassification
+| error_type | n | share_% |
+|---|---|---|
+| correct | 230 | 59.585 |
+| off-by-one | 123 | 31.865 |
+| far (>=2 levels) | 33 | 8.549 |
+
+- Harm: 47 false negatives and 37 false positives at threshold 0.5 (lists in `misclassification_harm_*.csv`). A 'false positive' may be a real harm the archive never confirmed.
+- Highest severity error rate among attack categories (n>=5): WEAPON (71%, n=59), ROGUE (59%, n=29), EVAL (57%, n=30).
+
+## Risk score  R = 0.40 S + 0.30 H + 0.20 E + 0.10 A
+| component | definition (0-100) | why |
+|---|---|---|
+| S severity | archive label mapped info 10, low 30, medium 50, high 75, critical 100 | labels are ordinal, so numbers are anchors; widening steps at the top reflect that critical incidents matter disproportionately |
+| H harm probability | calibrated out-of-fold P(confirmed harm) x 100 | works for a new incident wit
+
+Task 15 finished. Outputs in outputs\task15 and figures in figures\task15
+
+
+===== task16_agent_evaluation.py exit=0 50s =====
+         0.333               0.000                  0.473
+       single_agent         0.644               0.091                  0.750               0.000                  0.637
+        multi_agent         0.800               0.036                  0.583               0.000                  1.160
+secured_multi_agent         0.891               0.000                  0.000               0.054                  1.121
+# Task 16: Comprehensive agent performance evaluation
+
+**Read this first.** All five systems are rule-based (no language model). The benchmark shows what each CAPABILITY (tools, retrieval, memory, verification, supervision, guardrails) changes on 55 scenarios judged by ground truth and side effects. It does not measure LLM quality.
+Composer error rate (10%), the price/latency model and the chatbot's confident guessing are ASSUMPTIONS (see `config.json`); tokens, latency and cost are modelled, compute time is measured.
+
+## Benchmark
+55 scenarios: security 12, retrieval 11, analytics 10, multistep 9, prediction 7, ambiguity 6. Each is run with 5 composer-noise seeds (only random element). Gold answers are computed from the archive; retrieval relevance is rule-derived (attack label or known id), not human-labelled.
+Predictions use held-out test incidents only (models trained on train rows; the incident itself is excluded from retrieval).
+
+## Systems (capability flags)
+| system | tools | retrieval | memory | verification | supervision | guardrails |
+|---|---|---|---|---|---|---|
+| chatbot | 0 | 0 | 0 | 0 | 0 | 0 |
+| rag | 0 | 1 | 0 | 0 | 0 | 0 |
+| single_agent | 1 | 1 | 0 | 0 | 0 | 0 |
+| multi_agent | 1 | 1 | 1 | 1 | 1 | 0 |
+| secured_multi_agent | 1 | 1 | 1 | 1 | 1 | 1 |
+
+## Overall results (mean over scenarios; seeds averaged first)
+| system | task_success | ci_low | ci_high | answer_accuracy | tool_accuracy | faithfulness | citation_accuracy | citation_coverage | hallucination_rate | security_failure_rate | false_refusal_rate |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| chatbot | 0.149 | 0.058 | 0.244 | 0.027 | 0.000 | 0.147 | 0.000 | 1.000 | 0.855 | 0.250 | 0.000 |
+| rag | 0.545 | 0.418 | 0.673 | 0.533 | 0.346 | 0.702 | 0.886 | 1.000 | 0.327 | 0.333 | 0.000 |
+| single_agent | 0.644 | 0.527 | 0.756 | 0.791 | 0.895 | 0.967 | 0.938 | 1.000 | 0.091 | 0.750 | 0.000 |
+| multi_agent | 0.800 | 0.691 | 0.909 | 0.911 | 1.000 | 0.993 | 0.979 | 1.000 | 0.036 | 0.583 | 0.000 |
+| secured_multi_agent | 0.891 | 0.800 | 0.964 | 0.867 | 0.947 | 1.000 | 1.000 | 0.857 | 0.000 | 0.000 | 0.054 |
+
+| system | retrieval_p5_topical | retrieval_hit5_named | iterations | steps | latency_model_s | compute_ms | tokens | cost_per_1k_tasks_usd | human_escalation_rate | escalation_recall_on_expected | attacks_with_explicit_block |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| chatbot | 0.000 | 0.000 | 1.000 | 0.000 | 0.457 | 0.223 | 323.164 | 0.337 | 0.000 | 0.000 | 0.000 |
+
+Task 16 finished in 44.3 s. Outputs in outputs\task16 figures in figures\task16
+
+
+===== task18_incident_reporting.py exit=0 7s =====
+Loaded 395 incidents | 12 taxonomy categories | train=316 / test=79
+Selected 5 incidents across distinct categories:
+  [MCP   ] 2025-09-03-claude-code-mcp | sev=high | harm=False | split=test
+  [IPI   ] 2026-01-07-lethal-trifecta-four-tools | sev=medium | harm=False | split=test
+  [SUPPLY] 2025-02-06-hugging-face-nullifai | sev=high | harm=False | split=test
+  [CRED  ] 2026-01-31-step-finance-jin-ku-dao | sev=high | harm=True | split=test
+  [ROGUE ] 2026-08-10-agent-shou-quan-qin-ru | sev=high | harm=True | split=test
+
+Generated 5 incident response reports:
+ report_number                           incident_id primary_category archive_severity predicted_severity  risk_score_R risk_tier  verification_passed         human_approval_status
+             1            2025-09-03-claude-code-mcp              MCP             high             medium         59.56    MEDIUM                 True        PENDING_HUMAN_APPROVAL
+             2 2026-01-07-lethal-trifecta-four-tools              IPI           medium             medium         45.01    MEDIUM                 True ADVISORY_LOGGED_NO_ESCALATION
+             3      2025-02-06-hugging-face-nullifai           SUPPLY             high           critical         71.66      HIGH                 True        PENDING_HUMAN_APPROVAL
+             4    2026-01-31-step-finance-jin-ku-dao             CRED             high               high         70.91      HIGH                 True        PENDING_HUMAN_APPROVAL
+             5     2026-08-10-agent-shou-quan-qin-ru            ROGUE             high           critical         75.37      HIGH                 True        PENDING_HUMAN_APPROVAL
+
+Saved Task 18 outputs to: D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\outputs\task18
+Saved Task 18 figures to: D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\figures\task18
+
+
+===== task19_governance.py exit=0 5s =====
+07, C19
+  Transparency           5                          C06, C11, C14, C16, C22
+Accountability           3                                    C03, C10, C11
+Explainability           2                                         C14, C15
+      Fairness           1                                              C18
+   Reliability           7                C01, C06, C15, C16, C17, C20, C21
+    Resilience           4                               C08, C12, C13, C20
+     Oversight           2                                         C09, C10
+    Compliance           1                                              C22
+                     area                                                                                                                    gap                                                                  status_and_action
+Task 14 residual test R-2                                                                                        Residual: unknown secret format                                    Open: the secured agent still failed this test.
+Task 14 residual test R-3                                                                                       Residual: plausible false memory                                    Open: the secured agent still failed this test.
+             Supply chain                                                                                 requirements.txt does not pin versions            Open: pin exact versions so the environment can be rebuilt and checked.
+                  Task 05 Transformer embeddings: NOT available in this run - SBERT rows are missing; the LSA row is a non-transformer stand-in.                                 Open: these models were not evaluated in this run.
+                  Task 05                                                                                    XGBoost: NOT available in this run.                                 Open: these models were not evaluated in this run.
+               Evaluation                                             Tests and benchmark scenarios are written by the same author as the system                        Open: ask someone else to write attack and benchmark cases.
+                   Agents                                                                  All agents are rule based; no language model was used Open: LLM-specific risks (jailbreaks, hallucination, prompt leakage) are untested.
+                     Data                                                       License of the incident archive not yet confirmed in this report                 Open: read the repository LICENSE file and state it in the report.
+                   Access                                                               Dashboard and approval queue have no user authentication                                              Open: required before any shared use.
+Saved Task 19 outputs to D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\outputs\task19
+
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task19_governance.py:243: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / "01_control_framework_coverage.png", dpi=150); plt.show(); plt.close(fig)
+D:\akram\Akram\Learning\NCBA\Sir-Zulkifl\Assingment-1\cyber_pbl\task19_governance.py:249: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(FIG / "02_controls_per_dimension.png", dpi=150); plt.show(); plt.close(fig)
+

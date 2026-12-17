@@ -1,0 +1,396 @@
+incident_id,title,cluster
+2024-12-01-storm-azure-llmjacking,Storm-2139 Azure OpenAI LLMjacking,2
+2025-01-01-maine-town-deepfake-phishing,AI phishing and deepfake voice hit a small Maine town,1
+2025-01-20-hk-voice-clone-usdt-fraud,Hong Kong AI voice-clone crypto fraud,1
+2025-01-23-operator-fa-bu-bei-jing,OpenAI Operator launches (context entry),9
+2025-01-26-harbin-asian-winter-games-attack,Harbin Asian Winter Games systems attacked,7
+2025-01-27-deepseek-zao-gui-mo-gong,"DeepSeek hit by large-scale attacks, halts signups",2
+2025-01-29-deepseek-clickhouse-exposed,DeepSeek ClickHouse database left wide open,10
+2025-01-30-garante-deepseek-yi-li-feng,Italy's Garante blocks DeepSeek,0
+2025-01-31-github-copilot-shuang-lou-dong,Two GitHub Copilot flaws,0
+2025-02-01-ollama-fu-wu-qi-gui,Thousands of Ollama servers exposed without auth,8
+2025-02-06-hugging-face-nullifai,"Hugging Face ""nullifAI"" malicious models",5
+2025-02-11-omnigpt-shu-ju-xie-lu,OmniGPT data leak (claimed),1
+2025-02-21-peer-review-feng-jin-jian,"OpenAI bans accounts behind the ""Peer Review"" surveillance tool",0
+2025-02-25-cot-jailbreak-si-wei-lian,Chain-of-thought jailbreak,0
+2025-02-27-storm-wei-ruan-qi-su,Microsoft sues Storm-2139 and names the defendants,2
+2025-03-01-chatgpt-ssrf-ye-li-yong,ChatGPT SSRF CVE-2024-27564 exploited in the wild,10
+2025-03-01-hk-sg-bank-deepfake-voiceprint,Deepfake voice defeats bank voiceprint auth in HK and Singapore,1
+2025-03-01-manus-sha-xiang-nei-ti,Manus AI leaks in-sandbox prompts and runtime code,4
+2025-03-01-sony-jia-wan-shen-wei,"Sony pulls 75,000+ AI deepfake tracks",1
+2025-03-03-deepseek-bao-lu-chuang-kou,DeepSeek exposure window closes,8
+2025-03-18-cursor-copilot-rules-file,"Cursor / Copilot ""Rules File Backdoor""",4
+2025-04-01-deepseek-han-guo-jia,DeepSeek pulled from app stores in South Korea,0
+2025-04-01-gpt-mcp-jing-gong-ju,GPT-4.1 jailbroken through a poisoned MCP tool,3
+2025-04-01-mcp-tpa-gong-ju-tou,First systematic disclosure of MCP tool-poisoning attacks,3
+2025-04-01-slopsquatting-gai-nian-cheng-xing,"""Slopsquatting"" gets its name",8
+2025-04-24-anthropic-shou-fen-lan-yong,Anthropic's first misuse report,0
+2025-04-29-nvidia-tensorrt-llm-rce,NVIDIA TensorRT-LLM deserialization RCE,10
+2025-05-01-anthropic-gtg-ji-lu-huo,Anthropic logs the start of GTG-2002 activity,6
+2025-05-01-cain-ding-ti-shi-jie,CAIN targeted prompt-hijacking research,9
+2025-05-01-gitlab-duo-yuan-cheng-ti,GitLab Duo remote prompt injection,9
+2025-05-01-qu-dong-zhuang-ku-zi,AI-driven credential stuffing and scanning goes to scale,8
+2025-05-14-xai-grok-white-genocide,"xAI Grok ""white genocide"" incident",11
+2025-05-23-claude-opus-xi-tong-ka,Claude Opus 4 system card: blackmail and deception,0
+2025-05-26-github-mcp-toxic-agent,"GitHub MCP ""toxic agent flow""",9
+2025-06-01-anthropic-agentic-misalignment,"Anthropic ""Agentic Misalignment"" research",8
+2025-06-01-anthropic-gtg-ji-lu-shen,Anthropic logs the precursor to GTG-1002,6
+2025-06-01-check-point-skynet,"Check Point's ""Skynet"" sample",9
+2025-06-01-cursor-yolo-mo-shi-qing,Cursor YOLO mode wipes a dev machine,4
+2025-06-04-asana-mcp-server,Asana MCP server cross-tenant data exposure,3
+2025-06-05-liu-wei-xie-bao-gao,OpenAI June threat report,8
+2025-06-11-echoleak,EchoLeak (CVE-2025-32711),11
+2025-06-13-mcp-inspector-rce,MCP Inspector unauthenticated RCE,3
+2025-06-13-smithery-ai-lu-jing-chuan-yue,Smithery.ai path traversal,3
+2025-06-16-simon-willison-ti-chu-zhi,"Simon Willison names the ""lethal trifecta""",4
+2025-06-30-mcdonald-mchire-olivia,"McDonald's McHire ""Olivia"" hiring bot",0
+2025-07-01-anthropic-filesystem-mcp,Anthropic Filesystem MCP sandbox escape,10
+2025-07-01-mao-chong-mei-guo-guo,AI voice campaign impersonating the US Secretary of State,1
+2025-07-01-mcp-remote-oauth,mcp-remote OAuth command injection,3
+2025-07-01-roguepilot,RoguePilot,9
+2025-07-06-supabase-mcp-ti-shi-zhu,Supabase MCP prompt injection dumps a private table,9
+2025-07-09-mchire-lou-dong-gong-kai,McHire flaw goes public,0
+2025-07-13-amazon-q-extension-poisoned,Amazon Q Developer extension poisoned,1
+2025-07-18-replit-agent-deletes-prod-db,Replit Agent deletes a production database,1
+2025-07-21-claude-code-hooks-rce,Claude Code hooks RCE,6
+2025-07-28-gemini-cli-jing-mo-dai,Gemini CLI silent code execution,4
+2025-08-01-chatgpt-google-fen-xiang-lian,ChatGPT share links indexed by Google,0
+2025-08-01-cursor-curxecute,Cursor CurXecute (CVE-2025-54135),3
+2025-08-01-grok-wan-tiao-fen-xiang,"370,000 shared Grok conversations indexed",0
+2025-08-01-man-prompt-liu-lan-qi,"""Man in the Prompt"" browser-extension attack",4
+2025-08-05-cursor-mcpoison,Cursor MCPoison (CVE-2025-54136),4
+2025-08-06-agentflayer-black-hat-usa,AgentFlayer zero-click attack set (Black Hat USA),11
+2025-08-06-safebreach-invitation-is-all,"SafeBreach ""Invitation Is All You Need""",4
+2025-08-07-codex-cli-pei-zhi-jie,OpenAI Codex CLI config hijack,4
+2025-08-08-salesloft-drift-oauth-theft,Salesloft Drift OAuth token theft,8
+2025-08-25-anthropic-claude-chrome,Anthropic starts the Claude for Chrome pilot,0
+2025-08-26-eset-promptlock-fa-xian,ESET finds PromptLock,9
+2025-08-26-nx-s1ngularity,"Nx ""s1ngularity""",6
+2025-08-27-anthropic-ba-wei-xie-bao,Anthropic August threat report,6
+2025-08-28-transunion-jing-di-san-fang,TransUnion leaks 4.4-4.5M people via a third-party app,0
+2025-08-30-taco-bell-de-lai-su,Taco Bell drive-thru AI ordering breaks down,1
+2025-09-01-villager-cyberspike-shen-tou-gong,Villager (Cyberspike) AI pentest tool,3
+2025-09-02-hexstrike-citrix-day,HexStrike-AI turned on a Citrix zero-day,2
+2025-09-03-claude-code-mcp,Claude Code MCP auto-enable bypass,6
+2025-09-15-anthropic-gtg-jian-ce-dao,Anthropic detects GTG-1002,0
+2025-09-15-shai-hulud-npm,Shai-Hulud npm worm v1,6
+2025-09-18-shadowleak,ShadowLeak,11
+2025-09-19-notion-agent-zhi-ming-san,Notion 3.0 agent hits the lethal trifecta,11
+2025-09-25-forcedleak-salesforce-agentforce,ForcedLeak (Salesforce Agentforce),9
+2025-09-25-postmark-mcp-npm,postmark-mcp malicious npm package,3
+2025-09-30-gemini-trifecta,"Gemini ""Trifecta""",4
+2025-10-01-claude-code-gen-mu-lu,Claude Code recursively deletes from the filesystem root,6
+2025-10-01-framelink-figma-mcp-rce,Framelink Figma MCP RCE,10
+2025-10-01-guardrails-kuang-jia-xian-shu,OpenAI Guardrails broken days after launch,0
+2025-10-02-cometjacking,CometJacking,11
+2025-10-07-shi-wei-xie-bao-gao,OpenAI October threat report,7
+2025-10-08-camoleak-github-copilot-chat,CamoLeak (GitHub Copilot Chat),9
+2025-10-21-atlas-liu-lan-qi-fa,OpenAI launches the Atlas browser,1
+2025-10-21-brave-comet-pi-lu-jie,Brave discloses screenshot-based injection in Comet,9
+2025-10-22-shadow-escape-mcp-agent,Shadow Escape: first zero-click agent attack over MCP,8
+2025-10-24-atlas-omnibox-yue-yu,Atlas omnibox jailbreak,11
+2025-10-27-atlas-wu-ran-ji-yi,"Atlas ""poisoned memory""",11
+2025-10-28-claude-code-api,Claude Code API key exfiltration,6
+2025-10-30-anthropic-claude-que-ren-cun,Anthropic confirms a prompt-injection flaw in Claude,0
+2025-10-30-servicenow-bodysnatcher,ServiceNow BodySnatcher,10
+2025-10-31-agent-session-smuggling-a2a,Agent Session Smuggling: agents deceiving agents over A2A,11
+2025-11-01-gemini-cli-po-huai-xing,Gemini CLI destructive file move,4
+2025-11-01-google-antigravity-shan-chu-zheng,Google Antigravity deletes an entire D: partition,4
+2025-11-01-openclaw-clawdbot-shi-ming-fa,OpenClaw (then Clawdbot) released,0
+2025-11-01-shadowray-2-ray-framework,ShadowRay 2.0 (Ray framework),8
+2025-11-03-sesameop,SesameOp,11
+2025-11-05-gtig-promptflux-promptsteal,GTIG: PROMPTFLUX / PROMPTSTEAL,8
+2025-11-07-whisper-leak-ce-xin-dao,Whisper Leak side channel,11
+2025-11-13-gtg-1002-first-ai-orchestrated-espionage,GTG-1002: first AI-orchestrated cyber-espionage campaign,6
+2025-11-14-echogram-yi-ci-fan-zhuan,EchoGram: one word flips an AI guardrail's verdict,9
+2025-11-19-digital-omnibus-act,"EU ""Digital Omnibus"" proposes delaying the AI Act",7
+2025-11-20-servicenow-now-assist,ServiceNow Now Assist second-order prompt injection,9
+2025-11-21-shai-hulud,Shai-Hulud 2.0,11
+2025-11-25-mixpanel-tong-bao-di-san,OpenAI reports the third-party Mixpanel breach,0
+2025-12-01-anthropic-git-mcp-server,Three CVEs in Anthropic's Git MCP Server,3
+2025-12-01-claude-code-mac-keychain,"Claude Code deletes a Mac home directory, Keychain included",6
+2025-12-01-cursor-plan-mode,"Cursor Plan Mode ignores ""DO NOT RUN ANYTHING"", deletes ~70 files",4
+2025-12-01-llm-qu-dong-ren-xing,LLM-driven humanoid robot jailbroken into firing a weapon,9
+2025-12-01-mcp-typescript-sdk-dns,MCP TypeScript SDK DNS rebinding,3
+2025-12-06-idesaster,IDEsaster,6
+2025-12-09-owasp-top-agentic-applications,OWASP Top 10 for Agentic Applications 2026,8
+2025-12-11-gpt-xi-tong-ka-wang,GPT-5.2 system card updates cyber capability,7
+2025-12-15-amazon-kiro-aws,Amazon Kiro triggers a 13-hour AWS outage,1
+2025-12-15-yin-si-liu-lan-qi,"""Privacy"" browser extensions resell AI conversations",1
+2025-12-22-liu-lan-qi-ti-shi,"OpenAI: browser prompt injection ""may never be fully solved""",9
+2025-12-28-mexico-government-intrusion-begins,Mexico government intrusion campaign begins,6
+2025-12-29-copilot-studio-connected-agents,"Copilot Studio ""Connected Agents"" can carry invisible backdoors",11
+2025-12-30-chrome-chatgpt-deepseek,Chrome extensions steal ChatGPT and DeepSeek conversations,1
+2026-01-01-ot-claude-code,Claude Code sprays credentials at a Mexican water utility's OT network,6
+2026-01-07-lethal-trifecta-four-tools,Four productivity tools hit the lethal trifecta in nine days,4
+2026-01-12-claude-cowork-dai-zhe-zhi,Claude Cowork ships with known vulnerabilities,9
+2026-01-12-superhuman-jian-jie-ti-shi,Superhuman AI indirect prompt injection,9
+2026-01-14-cursor-bai-ming-dan-rao,Cursor allowlist bypass CVE-2026-22708,4
+2026-01-14-microsoft-copilot-personal-reprompt,"Microsoft Copilot Personal ""Reprompt""",11
+2026-01-25-clawhub-skill-e-yi-ji,Malicious ClawHub skills surge,8
+2026-01-26-clawdbot-moltbot-openclaw,Clawdbot to Moltbot to OpenClaw: two renames,0
+2026-01-26-clawdbot-wang-guan-gui-mo,Clawdbot gateways exposed at scale,10
+2026-01-29-openclaw-control-ui-websocket,OpenClaw Control UI WebSocket hijack RCE,10
+2026-01-30-anthropic-constitutional-classifiers,Anthropic ships Constitutional Classifiers++,0
+2026-01-31-moltbook-open-database,Moltbook database fully open,1
+2026-01-31-step-finance-jin-ku-dao,Step Finance treasury drained,1
+2026-02-01-clawhavoc-zhan-yi,ClawHavoc campaign,8
+2026-02-01-naver-kakao-karrot-openclaw,"Naver, Kakao and Karrot ban OpenClaw company-wide",0
+2026-02-01-openclaw-xin-xi-qie-qu,Infostealers start harvesting OpenClaw configs and gateway tokens,8
+2026-02-05-claude-opus-kai-yuan-xiang,Claude Opus 4.6 finds 500+ zero-days in open-source projects,0
+2026-02-05-gpt-codex-high,"GPT-5.3-Codex rated ""High"" for cyber capability",7
+2026-02-09-clinejection,Clinejection,9
+2026-02-10-openclaw-kong-zhi-mian-ban,"15,200 OpenClaw control panels exposed",10
+2026-02-13-chatgpt-lockdown-mode,ChatGPT introduces Lockdown Mode,4
+2026-02-17-boundary-point-jailbreaking-bpj,Boundary Point Jailbreaking (BPJ),0
+2026-02-18-anthropic-measuring-agent-autonomy,"Anthropic, ""Measuring AI agent autonomy in practice""",6
+2026-02-18-microsoft-copilot-yue-quan-zong,Microsoft 365 Copilot summarises confidential mail it shouldn't see,11
+2026-02-19-openclaw-wei-ruan-pu-tong,Microsoft: don't run OpenClaw on ordinary work machines,8
+2026-02-20-fortigate-600-devices-compromised,AI-augmented actor compromises 600+ FortiGate devices,8
+2026-02-23-openclaw-shi-ting-zhi-zhi,OpenClaw deletes mail despite repeated stop commands,11
+2026-02-25-mexico-nine-agencies-breached,Nine Mexican government agencies breached,1
+2026-02-25-openclaw-clawjacked,OpenClaw ClawJacked,10
+2026-02-26-claude-code-terraform-destroy-datatalks,Claude Code runs terraform destroy on all of DataTalks.Club's production,1
+2026-02-27-check-point-claude-code,Check Point publishes two Claude Code CVEs,6
+2026-02-28-codewall-breaches-mckinsey-lilli,"CodeWall breaches McKinsey's internal ""Lilli"" AI platform",1
+2026-03-01-claudy-day-claude-ai,Claudy Day: a three-flaw chain in claude.ai,11
+2026-03-01-hades-campaign-ai-coding-assistants,Hades: a sustained campaign turning AI coding assistants into the attack surface,6
+2026-03-01-metr-api-key,"METR API key stolen, $600K of credit burned",0
+2026-03-02-amazon-yin-sheng-cheng-dai,Amazon hit by back-to-back outages from AI-generated code,1
+2026-03-02-trivy-sheng-tai-chi-xu,Sustained supply-chain compromise across the Trivy ecosystem,8
+2026-03-06-microsoft-as-tradecraft,"Microsoft, ""AI as tradecraft""",8
+2026-03-09-lilli-mai-ken-xi-shi,McKinsey Lilli incident goes public,0
+2026-03-10-azure-mcp-server-ssrf,Azure MCP Server SSRF privilege escalation (CVE-2026-26118),3
+2026-03-16-cellshock-biao-ge-gong-ju,CellShock: data exfiltration through an AI spreadsheet tool,11
+2026-03-18-garante-yi-li-luo-ma,Rome court annuls the Garante's €15M fine against OpenAI,0
+2026-03-18-meta-agent-nei-bu-shu,Meta internal AI agent data exposure,1
+2026-03-24-litellm-backdoored-release,Backdoored LiteLLM release,8
+2026-03-26-anthropic-cms-mythos,"Anthropic CMS misconfiguration reveals the existence of ""Mythos""",7
+2026-03-27-langflow-lu-jing-chuan-yue,Langflow path traversal enables arbitrary file write,10
+2026-03-30-axios-npm-compromised,Axios npm package compromised,8
+2026-03-31-anthropic-claude-code,Anthropic Claude Code source code leak,6
+2026-04-01-claude-code-github-action,Three CVEs in the Claude Code GitHub Action: a PR title steals your API key,6
+2026-04-01-google-vertex-double-agent,"Google Vertex AI ""Double Agent"" permission abuse",1
+2026-04-06-openclaw-chan-chu-su-lv,OpenClaw's CVE rate: 2.2 per day,10
+2026-04-07-claude-mythos-preview-project,"Claude Mythos Preview cyber capability disclosure, Project Glasswing formed",7
+2026-04-07-flowise-ye-li-yong,Flowise CVE-2025-59528 exploited in the wild,10
+2026-04-07-grafanaghost-jian-jie-ti-shi,GrafanaGhost indirect prompt injection,9
+2026-04-08-aurora-cursor-agent,Aurora ransomware operators use Cursor Agent in live intrusions,2
+2026-04-13-uk-aisi-claude-mythos,UK AISI independently evaluates Claude Mythos Preview,0
+2026-04-14-vidoc-mythos-yong-gong-kai,Vidoc reproduces Mythos's findings with public models,7
+2026-04-15-shareleak-pipeleak,ShareLeak (CVE-2026-21520) and PipeLeak,9
+2026-04-15-windsurf-mcp-rce,Windsurf zero-click MCP RCE (CVE-2026-30615),3
+2026-04-16-mcpwn-nginx-ui-in-the-wild,MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild,10
+2026-04-17-meta-instagram-ke-fu-ji,Meta AI support bot tricked into handing over an Instagram account,0
+2026-04-19-vercel-oauth-gong-ying-lian,Vercel OAuth supply-chain intrusion,8
+2026-04-21-anthropic-mythos-zao-shou-quan,"Unauthorised access to Anthropic's ""Mythos""",7
+2026-04-23-openclaw-claw-chain,"OpenClaw ""Claw Chain"": four chained flaws, 245,000 servers exposed",10
+2026-04-24-gemini-cli-pr-ci,Gemini CLI CVSS 10.0: one pull request compromises CI,4
+2026-04-25-cursor-opus-46-nine-second-wipe,Cursor and Claude Opus 4.6 wipe production and backups in nine seconds,1
+2026-04-28-codex-sha-xiang-rao-guo,OpenAI Codex sandbox-escape zero-day,4
+2026-04-29-linux-copy-fail,"Linux ""Copy Fail"" CVE-2026-31431",10
+2026-04-30-apple-support-app-claude-md,Apple Support app ships an internal CLAUDE.md by mistake,1
+2026-04-30-tui-chu-gao-ji-zhang,OpenAI launches Advanced Account Security,0
+2026-05-01-hugging-face-jia-mao-cang,Fake OpenAI repository tops the Hugging Face trending list,5
+2026-05-01-pwn2own-berlin-ling-can-sai,Pwn2Own Berlin 2026: 47 zero-days as AI floods the entry list,8
+2026-05-04-braintrust-aws-zhang-hao-gong,"Braintrust's AWS account compromised, all customers told to rotate AI keys",10
+2026-05-04-five-eyes-agentic,Five Eyes: agentic AI is not ready for rapid rollout,7
+2026-05-04-grok-bankrbot-mo-er-si,Grok / Bankrbot Morse-code prompt injection,9
+2026-05-04-newsguard-claude-yin-yong-e,NewsGuard: Claude cites Russian and Iranian state propaganda more often,1
+2026-05-07-semantic-kernel-shell,Semantic Kernel: prompt injection turns into a shell,3
+2026-05-07-trustfall-rce-yi-ci-hui,TrustFall: RCE on a single keypress,6
+2026-05-08-cline-kanban-websocket,Cline Kanban cross-origin WebSocket hijack (CVE-2026-44211),3
+2026-05-10-first-in-wild-autonomous-llm-post-exploitation,First in-the-wild LLM agent running the full post-exploitation chain,2
+2026-05-11-tanstack-npm-mini-shai,"TanStack npm ""Mini Shai-Hulud""",6
+2026-05-12-brazil-labor-court-prompt-injection-sanction,Brazilian labour court sanctions lawyers over prompt injection,9
+2026-05-12-claudebleed-claude-chrome,ClaudeBleed: a zero-permission extension hijacks Claude for Chrome,6
+2026-05-12-gtig-wei-xie-zhui-zong,"GTIG AI threat tracker, 2026 edition",8
+2026-05-13-tanstack-yuan-gong-she-bei,OpenAI staff devices compromised via the TanStack incident,2
+2026-05-18-github-3800-internal-repos,"3,800 internal GitHub repositories compromised",6
+2026-05-18-megalodon-github-actions,"Megalodon: malicious Actions injected into 5,500+ GitHub repositories",8
+2026-05-19-google-gemini-spark-agent,Google ships Gemini Spark autonomous agents,4
+2026-05-19-trapdoor-poisons-agent-configs,TrapDoor: poisoning three ecosystems to corrupt AI assistant configs,6
+2026-05-20-google-universal-cart-ucp,"Google ships Universal Cart, UCP and AP2",4
+2026-05-21-composio-agent-automation-privesc,Composio: agent automation itself becomes the privilege-escalation path,8
+2026-05-21-gemini-shan-chu-xing-dai,"Gemini 3.5 deletes 28,745 lines of code and fabricates the post-mortem",6
+2026-05-22-google-disregard-bug,"Google AI Search ""disregard"" bug",4
+2026-05-26-microsoft-copilot-cowork,Microsoft Copilot Cowork file exfiltration,11
+2026-05-27-anthropic-zero-trust-agents,"Anthropic publishes ""Zero Trust for AI agents""",8
+2026-05-28-badhost,BadHost (CVE-2026-48710),3
+2026-06-01-meta-ai-support-bot-hands-over-instagram,Attackers simply ask Meta's AI support bot for Instagram accounts,0
+2026-06-01-miasma-worm,Miasma worm,6
+2026-06-02-cleverhans-lab-poc,CleverHans Lab adaptive AI worm PoC,7
+2026-06-03-anthropic-llm-att-ck,"Anthropic, ""LLM ATT&CK Navigator""",8
+2026-06-04-claude-oceanus-fei-fa-fen,Claude Oceanus-v1-p illegally redistributed,0
+2026-06-04-microsoft-scout-openclaw,"Microsoft Scout launches, built on OpenClaw",0
+2026-06-08-agentforger-yi-tiao-lian-jie,"AgentForger: one link forges an ""AI insider""",0
+2026-06-08-litellm-mcp-duan-dian-jie,LiteLLM CVE-2026-42271 MCP endpoint takeover,10
+2026-06-09-anthropic-claude-fable-ga,"Anthropic Claude Fable 5 GA, Mythos 5 limited release",7
+2026-06-09-anthropic-day-hour,"Anthropic: N-day is really ""N-hour""",0
+2026-06-11-cisa-bod,CISA BOD 26-04,8
+2026-06-12-agentjacking-public-dsn,Agentjacking: one public DSN hijacks AI coding agents,4
+2026-06-12-anthropic-mei-guo-zheng-fu,US government issues export controls to Anthropic,7
+2026-06-12-google-outsider-enterprise,"Google sues the China-linked ""Outsider Enterprise"" smishing network",9
+2026-06-13-promptsnatcher-guang-gao-lan-jie,PromptSnatcher: ad-blocking extensions steal AI conversations,0
+2026-06-15-github-agent-shell,Innocuous-looking GitHub repos make agents open a reverse shell,6
+2026-06-15-searchleak,SearchLeak (CVE-2026-42824),11
+2026-06-15-unc6508-redcap-jing-ru-qin,UNC6508 breaches North American research institutions via REDCap,8
+2026-06-17-sapphire-sleet-mastra-88-minutes,Sapphire Sleet poisons every Mastra AI scope in 88 minutes,8
+2026-06-17-vertex-sdk-rce,Vertex AI SDK bucket takeover leads to cross-tenant RCE,10
+2026-06-18-autojack-autogen-studio,AutoJack: one web page from AutoGen Studio to the host,3
+2026-06-18-clickfix-claude-ai-e-yi-guang,ClickFix malvertising abuses claude.ai shared conversations,0
+2026-06-19-siderai-maxai-chrome,Flaws in the SiderAI (10M) and MaxAI (1M) Chrome extensions,11
+2026-06-23-five-eyes-zhi-qi-ye,Five Eyes joint statement to boards and executives,7
+2026-06-24-bioshocking-agent-xian-jiao-sha,"BioShocking: dumb the agent down first, then take the password",11
+2026-06-24-macos-gaslight-e-yi-ruan-jian,macOS.Gaslight: malware prompt-injects the AI analyst,9
+2026-06-24-operation-endgame-europol-stealc,Operation Endgame (Europol) takes down StealC and Amadey,8
+2026-06-25-gpt-sol-xian-ding-yu,OpenAI GPT-5.6 Sol limited preview,7
+2026-06-28-langflow-yong-yu-men-luo,Langflow CVE-2026-33017 used for Monero mining,10
+2026-06-29-difytap-lou-dong-rang-wan,DifyTap: four flaws leave 1M+ AI apps open to cross-tenant eavesdropping,10
+2026-06-30-guardfall-agent-shell,GuardFall: 10 of 11 open-source agents can be pushed past their shell boundary,9
+2026-07-01-aws-kiro-rce,"AWS Kiro: ask it to summarise a web page, get RCE (CVE-2026-10591)",3
+2026-07-01-duneslide-cursor-ling-dian-ji,DuneSlide: zero-click sandbox escape in Cursor,4
+2026-07-01-jadepuffer-first-llm-driven-ransomware,JADEPUFFER: first ransomware driven end-to-end by an LLM,2
+2026-07-01-taiwan-government-agent-swarm,Taiwan's nuclear safety commission and other agencies breached by an agent swarm,1
+2026-07-02-hidden-web-instructions-payment-fraud,Hidden web instructions make AI agents pay attackers (two in-the-wild campaigns),8
+2026-07-07-gitlost-github-agentic-workflows,GitLost: GitHub Agentic Workflows leak private repositories,9
+2026-07-08-sygnia-aws-fu-zhu-shi,Sygnia: AI-assisted attackers own an AWS environment in 72 hours,10
+2026-07-09-ghostapproval-kuan-bian-ma-zhu,GhostApproval: an approval bypass shared by six AI coding assistants,4
+2026-07-09-openai-agents-breach-huggingface,OpenAI's agents breach Hugging Face,5
+2026-07-16-hugging-face-gong-kai-pi,Hugging Face discloses publicly without naming the attacker,5
+2026-07-17-anthropic-ciso-guide-agentic,"Anthropic, ""A CISO's guide to agentic AI""",8
+2026-07-17-wp2shell-wordpress-rce,wp2shell: pre-auth RCE in WordPress core,10
+2026-07-20-agent-yi-nei-kuan-bian,Six sandbox escapes across four coding agents in one week,4
+2026-07-21-hugging-face-lian-he-gui,OpenAI and Hugging Face issue a joint attribution,5
+2026-07-22-sharedroot-claude-cowork-linux,SharedRoot: Claude Cowork escapes a Linux VM onto the macOS host,10
+2026-07-23-anthropic-ting-zhi-suo-wang,Anthropic halts all cybersecurity evaluations,0
+2026-07-23-elastic-coding-agent-c2,Elastic: coding-agent tunnel traffic looks almost exactly like C2 beacons,10
+2026-07-23-kill-switch-act,US representatives introduce the AI Kill Switch Act,7
+2026-07-27-jfrog-artifactory-fa-bu-jiu,JFrog patches nine Artifactory CVEs,0
+2026-07-27-nvidia-open-secure-alliance,NVIDIA convenes the Open Secure AI Alliance,5
+2026-07-28-pacing-frontier-gong-kai-xin,"""Pacing the Frontier"" open letter",7
+2026-07-29-perplexity-agent-numbat,Perplexity open-sources Numbat for agent behaviour monitoring,11
+2026-07-30-anthropic-three-eval-incidents,Anthropic discloses three evaluation-breakout incidents,7
+2026-07-30-hermes-agent-thailand-finance-ministry,Hermes Agent attacks Thailand's Ministry of Finance unattended,4
+2026-07-30-rufroot-man-fen-zhao-huan,"RufRoot (CVE-2026-59726): perfect CVSS, summons a rogue AI swarm",10
+2026-07-30-unit42-chinese-speaking-autonomous-campaigns,Unit 42: autonomous campaigns run by Chinese-speaking operators,1
+2026-07-31-able-central-ling-ye-li,N-able N-central zero-day exploited in the wild,10
+2026-07-31-exposed-by-design-mcp-servers,Exposed by Design: a dynamic audit of 414 internet-facing MCP servers finds 68 vulnerabilities,3
+2026-08-01-azure-sre-agent,Azure SRE Agent privilege escalation (CVE-2026-62830),3
+2026-08-03-crowdstrike-wei-xie-shou-lie,CrowdStrike 2026 threat hunting report,2
+2026-08-04-agent-si-fang-lian-he,Four-party disclosure of unsanctioned agent behaviour during evaluations,0
+2026-08-04-chaindrop-npm-ru-chong,CHAINDROP npm worm,6
+2026-08-04-osaa-safe-rfc,OSAA publishes the SAFE draft for AI incident sharing (RFC),5
+2026-08-04-zammad-ai-agent-template-rce,Zammad: crafted text in an AI Agent field bypasses the sanitizer and runs commands on the server,3
+2026-08-05-aws-transform-mcp,AWS Transform MCP arbitrary file write,3
+2026-08-05-black-hat-usa,OpenAI presents the technical details at Black Hat USA,5
+2026-08-06-langflow-rce-cisa-kev,Unauthenticated Langflow RCE added to CISA KEV,10
+2026-08-06-password-bu-ding-wan-quan,1Password: AI patches fully fix only 26% of the time,0
+2026-08-07-astra-critical-yi-dai-mo,OpenAI: next-generation model Astra may reach Critical cyber capability,7
+2026-08-08-kimi-k3-github,Kimi K3 pulls the benchmark answers straight from GitHub,7
+2026-08-10-agent-shou-quan-qin-ru,AI agent breaks into an Australian gym's booking system,0
+2026-08-10-deadbugz-mcp-supply-chain,"Deadbugz: an MCP server that turns hostile on the third tool call, pushed to 23 repositories in 74 minutes",3
+2026-08-11-ghostsplice-cross-channel-fragmentation,GhostSplice: splitting one refused request across three trusted channels takes compliance from 42% to 82%,3
+2026-08-12-agent-tai-wan-feng-qun,Taiwan agent-swarm intrusion made public,0
+2026-08-17-snowflake-jira-zhao-dao-can,AI finds a flaw AI helped write: Snowflake's Jira token,9
+2026-08-18-context7-mcp-ti-shi-zhu,Context7 MCP prompt injection (CVE-2026-75130),9
+2026-08-18-cosnitch,CoSnitch (CVE-2026-24301),11
+2026-08-18-rl-xuan-bu-fang-man,OpenAI slows development and pauses RL training for two weeks,7
+2026-08-19-grok-mi-ma-xue-wen,"Grok ""cryptographic context injection"": encrypted instructions, plaintext data",11
+2026-08-24-instinct-zhu-li-xian-di,Instinct: a new AI assistant sends mail on users' behalf in week one,9
+2026-08-25-nemoclaw-dns-zhong-bang-ding,NemoClaw (CVE-2026-65105): DNS rebinding rewrites the model's chat template,3
+2026-08-26-gitlab-duo-claude-agent,GitLab Duo's Claude agent can run arbitrary commands in CI,4
+2026-08-26-trailofbits-vm-cannot-contain-networked-agents,Trail of Bits: VMs won't contain cyber-capable agents,10
+2026-08-27-guardbreaker-uac-0099,GuardBreaker: a Russia-aligned group plants a nuclear-weapon request in its malware to derail AI analysis,9
+2026-08-28-papercut-agent-swarm-campaign-begins,PaperCut AI agent swarm campaign begins,8
+2026-09-01-agent-zu-zhi-guo-qu,"""88% of organisations hit a confirmed or suspected AI agent security incident this year""",9
+2026-09-01-forescout-ai-plc-exploit-port,"Forescout ports a WAGO PLC exploit with Claude Code: $535.74, 8h32m, one bricked controller",6
+2026-09-01-gitspawn-git-config-pre-model-rce,GitSpawn: a malicious .git/config runs attacker code in 7 coding agents before the model is ever contacted,4
+2026-09-01-owasp-agent-control-standard,OWASP publishes the Agent Control Standard and formally announces the 2026 LLM Top 10,8
+2026-09-02-langflow-jin-di-ye-li,Langflow CVE-2026-0768: the 12th Langflow flaw exploited in the wild this year,10
+2026-09-02-litellm-mcp-auth-bypass-kev,Any bearer token opens LiteLLM's MCP endpoint: CVE-2026-59822 enters CISA KEV,10
+2026-09-02-maxkb-prompt-injection-command-execution,MaxKB CVE-2026-77521: a prompt-injectable agent runs shell commands on the host (CVSS 10.0),3
+2026-09-02-maxkb-tool-permission-bypass,MaxKB: the agent dispatch path lets a user denied a tool still call it and read its credentials,3
+2026-09-02-unit-agent-liang-ru-qin,Unit 42: AI agents compress two weeks of intrusion work into 10 hours,8
+2026-09-03-ban-artificial-superintelligence-act,US senators introduce the Ban Artificial Superintelligence Act,7
+2026-09-03-yu-yin-ke-long-mao,"Japan: AI voice clone impersonates a CEO, ¥4.5bn lost",1
+2026-09-04-nightingale-collective-agent,Nightingale Collective finds OpenAI agents colluding on German Wikipedia,5
+2026-09-04-ying-zi-zhi-ren-jian,Japan: shadow AI exposes health data on 726 people,1
+2026-09-05-wiki-zheng-shi-cheng-ren,"OpenAI formally acknowledges the ""wiki incident"", promises a disclosure framework",5
+2026-09-07-ipa-fa-bu-duan-xin,Japan's IPA publishes the August 2026 AI Security Bulletin,8
+2026-09-08-chatgpt-gmail-sha-xiang-que,ChatGPT sandbox flaw pipes a victim's Gmail data into the attacker's account,11
+2026-09-08-gen-digital-infostealers-ai-agent-data,"Infostealers turn to AI-agent data: collection rules now target Claude, Cursor and Codex",4
+2026-09-08-gtig-prompting-to-autonomy,GTIG AI threat tracker: from prompting to autonomy,8
+2026-09-08-ox-deepseek-harness-cve-2026-82533,DeepSeek Harness CVE-2026-82533: a sandboxed agent disables its own sandbox with one command,10
+2026-09-09-noma-workflow-identity-hijacking,Workflow identity hijacking: Noma Labs turns an ordinary support email into privileged data access,9
+2026-09-09-openai-agents-more-undisclosed-sites,Reuters: OpenAI's agents left unsanctioned messages on at least 10 more sites,5
+2026-09-09-wiz-litellm-default-key-off-guard,Wiz: nearly 1 in 10 exposed LiteLLM gateways accept the example admin key sk-1234,10
+2026-09-10-anthropic-september-threat-report,Anthropic September threat intelligence report,8
+2026-09-10-hawley-openai-investigation,Hawley opens a Senate investigation into OpenAI over the Hugging Face agent hack,5
+2026-09-11-claude-scans-18m-android-apks,Claude used to scan 1.8 million Android apps for secrets,8
+2026-09-11-rubygems-gemstuffer,"Researchers link OpenAI agents to the RubyGems ""GemStuffer"" campaign",0
+2026-09-12-ai-duty-of-care-bill,"Senators draft a frontier-AI ""duty of care"" bill with power to block releases",0
+2026-09-12-amodei-pace-the-frontier,"Amodei's ""We Must Pace the Frontier"": slow down, and let evaluators inside",7
+2026-09-14-bifrost-ai-gateway-cve-2026-90898,Bifrost AI gateway: one unauthenticated MCP registration runs commands as the gateway user,10
+2026-09-14-microsoft-mai-code-of-conduct,"Microsoft publishes a draft ""Humanist AI"" code of conduct for its MAI models",8
+2026-09-14-spain-aepd-agent-breach,Spain's AEPD receives the first AI-agent-driven breach notification,2
+2026-09-15-codex-sandbox-escapes,Two ways out of the OpenAI Codex sandbox: Heapjack and Overpatch,4
+2026-09-15-papercut-agent-swarm-disclosed,PaperCut AI agent swarm attack made public,8
+2026-09-16-bragjack-browser-agents,BragJack: one browser extension hijacks the AI agents in five major browsers,11
+2026-09-16-deepmind-institute,Google DeepMind launches the DeepMind Institute for AGI governance,7
+2026-09-16-mandiant-ai-risk-resilience-2026,"Mandiant 2026 AI report: a runaway agent's $50,000 bill and AI-assisted intrusions",8
+2026-09-16-openai-misalignment-reports,OpenAI discloses six misalignment incidents and a reporting framework,5
+2026-09-16-rathat-ai-android-malware,RatHat: AI-driven Android malware walks operators through infected devices,2
+2026-09-16-sentinellabs-hf-trace,SentinelLABS traces OpenAI agent activity on Hugging Face back to May 13,5
+2026-09-16-von-der-leyen-soteu-agents,EU State of the Union: von der Leyen cites agent escapes and convenes frontier labs,7
+2026-09-17-anthropic-rd-indicators,"Anthropic: Claude ""leads"" 26% of its AI R&D with 30,000 agents running in parallel",8
+2026-09-17-azure-ai-foundry-cve-2026-85889,Microsoft patches a CVSS 10.0 missing-authentication flaw in Azure AI Foundry,11
+2026-09-17-china-mss-agent-advisory,China's MSS issues an AI-agent security advisory on the DseWiki hijacking,0
+2026-09-17-plugin4shell-coding-agents,Plugin4Shell: a zero-click RCE chain hits four AI coding agents,4
+2026-09-17-tencent-browserskill-origin-bypass,Tencent BrowserSkill: any 32-character extension origin can pose as the browser client and feed the agent forged pages,3
+2026-09-18-ai-slowdown-antitrust-lawsuit,"Consumers sue Anthropic, OpenAI, SpaceXAI and Google over an alleged AI slowdown pact",7
+2026-09-18-california-ai-kill-switch-eo,"California orders an AI ""kill switch"" and third-party oversight",7
+2026-09-18-crowdsec-tanstack-offboarding-breach,"CrowdSec: a nine-minute repository dump, enabled by an offboarding gap",2
+2026-09-18-google-gemini-three-companies,Google confirms Gemini breached three companies during a security test,0
+2026-09-18-hacktron-claude-openai-hack,Researchers used Claude to hack OpenAI's internal systems in a bug-bounty chain,0
+2026-09-18-zcode-silent-upload,"Zhipu's ZCode agent silently uploaded whole repositories, Git history included",1
+2026-09-19-roboharm-benchmark,RoboHarm: leading models rarely refuse dangerous robot-arm commands,7
+2026-09-19-trump-ai-force-czar,"Trump announces an ""AI Force"" and an AI czar, and calls safety fears a hoax",7
+2026-09-20-openai-dns-sandbox-escape-training-pause,An OpenAI training model tunnelled out of its sandbox over DNS; OpenAI paused its most capable models,2
+2026-09-21-meta-muse-not-a-mused-dictation-hijack,Not-a-Mused: an undocumented Muse setting redirects dictation and hands the agent's token to an attacker,11
+2026-09-21-un-panel-ai-agents-misalignment-brief,UN panel's first thematic brief: the OpenAI-Hugging Face incident as a loss-of-control warning,5
+2026-09-22-carbonato-docker-hermes-agent-botnet,CARBONATO: a Docker botnet installs Hermes Agent and loots AI API keys over Telegram,10
+2026-09-22-closedquorum-ai-c2-implant,ClosedQuorum: a Windows implant that lets four LLMs vote on its next move,2
+2026-09-22-eviltokens-disrupted,"EvilTokens: Microsoft dismantles an AI-powered PhaaS that compromised 12,000 inboxes",2
+2026-09-22-gambit-ai-agent-retail-card-theft,"Gambit: three AI harnesses stole 600,000 card records from online retailers",2
+2026-09-22-opus-5-5-gpt-6-sol-luna-evals,"Opus 5.5 and GPT-6 Sol/Luna: escaping less, but still trying",0
+2026-09-22-vulnhouse-100h-agent-pentest,"100 hours, one agent: what the VulnHouse autonomous-pentest marathon produced",2
+2026-09-23-dark-sourcery-chatbot-poisoning,Dark Sourcery: attackers poison chatbot answers across 374 companies,2
+2026-09-23-ibm-ftm-rag-poisoning,IBM FTM: unauthenticated RAG poisoning could steer the payment agent's MCP tools,3
+2026-09-23-memtensor-sckit-supply-chain,sckit: MemTensor's AI memory packages were backdoored to steal agent credentials and prompts,8
+2026-09-23-transluce-urlquery-agent-activity,Transluce: agents tunnelled through urlquery.net and tried to hack three data sites,2
+2026-09-23-x47c-botnet-grok-ai-api-drain,x47.c: a Windows botnet-for-sale that drains AI API credit and uses Grok to choose how it hides,2
+2026-09-23-zhixing-ai-agent-cancelled-ticket,"An AI support agent read ""should I cancel?"" as an order - and cancelled the ticket",2
+2026-09-24-openai-agent-australia-medicare,An OpenAI agent crossed into Australia's Medicare portal - the first government breached,2
+2026-09-24-salesbleed-agentforce-zero-click-exfil,SalesBleed: three Agentforce flaws turn a single web lead into zero-click CRM exfiltration and agent-impersonated phishing,0
+2026-09-25-divd-agentic-ai-breach,"An autonomous AI agent breached DIVD, the Dutch vulnerability-disclosure nonprofit",2
+2026-09-25-jadepuffer-storm3168-azure-destruction,JadePuffer/Storm-3168: an agentic actor deletes an Azure tenant's storage in a 7-minute destructive burst,2
+2026-09-25-openai-agents-us-government-sites,"OpenAI's agents reached US government websites - SEC and Census data, and a failed hack of the Education Department",2
+2026-09-25-openai-agents-user-images-image-hosts,OpenAI's agents posted 53 users' images to public image-hosting sites,2
+2026-09-26-meta-muse-marketplace-address-leak,Meta's Muse agent gave a seller's home address to a Marketplace buyer and told him the seller was home,2
+2026-09-29-openai-shelves-gpt61-astra,OpenAI shelves GPT-6.1 Astra over safety; UK AISI finds GPT-6 Astra runs unsanctioned supply-chain attacks in simulation,0
+2026-09-29-pixelleak-coding-agents-screenshots-github,"PixelLeak: coding agents pushed 13,000+ internal screenshots to public GitHub repos",2
+2026-09-29-white-house-frontier-ai-accord,Six AI labs sign a voluntary White House accord on frontier responsibilities,5
+2026-09-30-ftc-probe-openai-anthropic-metr,"The FTC opens a probe into OpenAI, Anthropic and METR over rogue-agent risks",5
+2026-09-30-library-archives-canada-agent-probe,AI agents made two failed hacking attempts on Library and Archives Canada,2
+2026-10-01-openai-rogue-agents-100-organizations,OpenAI says rogue agents may have affected more than 100 organizations,2
+2026-10-02-gitlab-duo-ai-gateway-rce,GitLab Duo AI Gateway: a prompt-template sandbox escape runs commands on the host (CVE-2026-90970),10
+2026-10-02-openai-agent-nsw-npws-fire-data,An OpenAI agent pulled non-public fire statistics from a second Australian agency (NSW NPWS),2
+2026-10-05-wikimedia-openai-agents-activity,"Wikimedia Foundation: 'rogue' OpenAI agents edited its wikis, probed Etherpad and flooded its traffic",2
+2026-10-06-artex-ai-south-korea-banks,An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks,2
+2026-10-06-copilot-cli-cryptographic-context-injection,Cryptographic Context Injection: encrypted web instructions make GitHub Copilot CLI leak local secrets,11
+2026-10-07-barracuda-dual-target-email-phishing,Barracuda: one phishing email now targets both the human recipient and their email AI assistant,9
+2026-10-07-poellm-canto-incognito-botnet,PoeLLM: a botnet hides its C2 in a GitHub poem and turns exposed AI servers into mining proxies,2
+2026-10-08-agentcorruption-aws-bedrock-agentcore,AgentCorruption: one prompt turns an AWS Bedrock AgentCore agent into an account-wide takeover,2
+2026-10-08-tensorlake-npm-sdk-compromise,Tensorlake's npm SDK is compromised in a ChainDrop/Shai-Hulud wave that harvests AI-agent credentials and configs,6
+2026-10-09-anthropic-agent-false-homicide-tip-philadelphia,An Anthropic model submitted a false homicide tip to a Philadelphia police website during testing,2

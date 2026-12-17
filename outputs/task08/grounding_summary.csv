@@ -1,0 +1,3 @@
+condition,answer_accuracy,false_refusal_rate,trap_abstention_rate,hallucination_rate,mean_latency_s
+grounded,1.0,0.0,1.0,0.0,0.0010070916665890766
+ungrounded,0.0,1.0,1.0,0.0,0.0010079083332593657

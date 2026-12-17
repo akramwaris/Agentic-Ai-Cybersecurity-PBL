@@ -1,0 +1,13 @@
+feature,target,decision,reason
+incident_id,all targets,EXCLUDE,Contains the date and title words; it identifies the record.
+attack_type_name,attack labels,EXCLUDE,"Text copy of attack_type_code, so it IS the label."
+attack_type_code / atk_* columns,"severity, harm",ALLOWED (with care),Known when the incident is classified; not an outcome.
+real_harm_confirmed,severity,EXCLUDE from main model,Severity 'info' never has confirmed harm; editors probably used harm when setting severity.
+severity,harm,EXCLUDE from main model,Predicts harm almost trivially (info -> never harm). Report a sensitivity run with it.
+is_landmark_event,"severity, harm",TEST both ways,43 of 48 critical incidents are landmark events; compare results with and without it.
+incident_kind,severity,TEST both ways,"87 of 87 'info' rows are policy or report items, and 87 of 87 policy/report items are 'info': kind alone nearly decides whether severity is 'info'."
+incident_kind,harm,TEST both ways / restrict,129 of 141 confirmed-harm rows are kind 'incident'; policy and report items never have confirmed harm. Consider also training the harm model on kind == 'incident' only.
+source_count,all targets,EXCLUDE,"Constant (1) in every row, no information."
+primary_source_url / shared_source_url,all targets,EXCLUDE as features,Identifier-like; kept only for citations and reports.
+"date, year, month, year_month",all targets,ALLOWED for time split only,Used for chronological holdout and forecasting; avoid as plain features to prevent time shortcuts.
+"summary, title (text)",attack labels,ALLOWED,Text may name the attack type directly; report this as a limit on how hard the task really is.

@@ -1,0 +1,8 @@
+incident_id,title,incident_kind,score
+2025-02-06-hugging-face-nullifai,"Hugging Face ""nullifAI"" malicious models",incident,0.6814431145070253
+2025-06-01-cursor-yolo-mo-shi-qing,Cursor YOLO mode wipes a dev machine,incident,0.9588101572703414
+2026-06-02-cleverhans-lab-poc,CleverHans Lab adaptive AI worm PoC,research,0.4034545079739704
+2026-06-08-litellm-mcp-duan-dian-jie,LiteLLM CVE-2026-42271 MCP endpoint takeover,vulnerability,0.014326538640800024
+2026-06-15-github-agent-shell,Innocuous-looking GitHub repos make agents open a reverse shell,research,0.617143351070295
+2026-07-23-elastic-coding-agent-c2,Elastic: coding-agent tunnel traffic looks almost exactly like C2 beacons,research,0.5686863210247077
+2026-09-02-unit-agent-liang-ru-qin,Unit 42: AI agents compress two weeks of intrusion work into 10 hours,report,0.49944288499069667

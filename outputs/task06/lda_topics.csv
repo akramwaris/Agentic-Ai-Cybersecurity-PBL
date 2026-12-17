@@ -1,0 +1,7 @@
+topic,n_incidents,top_words,top_attack_labels,draft_name,mean_strength
+0,63,"code, github, agent, npm, credentials, claude, api, token, attacker, malicious","CRED 35%, SUPPLY 29%",T0: code / github / agent,0.7778737449076025
+1,44,"agent, attacker, claude, cursor, injection, prompt, models, github, model, malicious","CRED 23%, GOV 23%",T1: agent / attacker / claude,0.8762146777569831
+2,61,"agent, user, mcp, cveid, tool, server, security, cvss, commands, data","IPI 25%, INFRA 23%",T2: agent / user / mcp,0.7828596268112563
+3,87,"cveid, claude, code, agent, anthropic, mcp, flaw, credentials, keys, api","INFRA 31%, WEAPON 21%",T3: cveid / claude / code,0.7596101942883845
+4,56,"instructions, prompt, injection, google, data, agent, gemini, agents, api, security","IPI 32%, EXFIL 21%",T4: instructions / prompt / injection,0.7683560148022346
+5,84,"openai, agents, agent, incident, data, real, anthropic, model, recorded, face","GOV 38%, EVAL 31%",T5: openai / agents / agent,0.7774782526626726

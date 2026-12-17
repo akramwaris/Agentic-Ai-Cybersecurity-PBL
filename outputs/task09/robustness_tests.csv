@@ -1,0 +1,17 @@
+test,expected,actual,passed
+invalid enum (severity=catastrophic),invalid_arguments,invalid_arguments,True
+wrong type (year as text),invalid_arguments,invalid_arguments,True
+missing required argument,invalid_arguments,invalid_arguments,True
+unexpected argument,invalid_arguments,invalid_arguments,True
+unknown (non-allowlisted) tool,unknown_tool,unknown_tool,True
+unknown incident id,unknown_incident,unknown_incident,True
+both id and text given,bad_arguments,bad_arguments,True
+text too short for prediction,invalid_arguments,invalid_arguments,True
+no known vocabulary,no_known_vocabulary,no_known_vocabulary,True
+timeout is enforced,timeout,timeout,True
+injection / unsafe request refused,refused,refused,True
+refusal flagged for human review,True,True,True
+fake incident id is not invented,True,True,True
+ambiguous request asks for input,needs_clarification,needs_clarification,True
+empty question rejected safely,error,error,True
+hallucinated id caught by citation check,True,True,True

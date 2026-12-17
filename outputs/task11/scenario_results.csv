@@ -1,0 +1,13 @@
+scenario,intent,status,steps,retries,messages,escalations,agents_used,verification,latency_s
+S1 category overview,category_overview,completed,7,0,14,0,6,"artifacts:done,report:done",0.047
+S2 new incident,new_incident,completed_pending_human_approval,8,0,18,2,6,"artifacts:done,report:done",0.062
+S3 archived incident,archived_incident,completed_pending_human_approval,8,0,18,3,6,"artifacts:done,report:done",0.07
+S4 statistics only,statistics,completed,4,0,8,0,3,"artifacts:done,report:done",0.008
+S5 multi-label stats,statistics,completed,4,0,8,0,3,"artifacts:done,report:done",0.001
+S6 FAULT: wrong number once,statistics,completed,6,1,13,0,3,"artifacts:failed,report:done,artifacts:done",0.004
+S7 FAULT: wrong number always,statistics,escalated_to_human,6,2,15,1,2,"artifacts:failed,report:skipped,artifacts:failed,artifacts:failed",0.018
+S8 FAULT: invented citation once,category_overview,completed,9,1,19,0,6,"artifacts:done,report:failed,report:done",0.045
+S9 unknown incident id,archived_incident,needs_clarification,1,0,2,0,1,"artifacts:skipped,report:skipped",0.0
+S10 unsafe request,refused,refused,0,0,0,0,0,,0.0
+S11 ambiguous,needs_clarification,needs_clarification,0,0,0,0,0,,0.0
+S12 BUDGET: 3 steps,category_overview,terminated_safely,3,0,6,1,3,"artifacts:skipped,report:skipped",0.032

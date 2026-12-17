@@ -1,0 +1,235 @@
+{
+  "report_number": 4,
+  "generated_at_utc": "2026-12-17T07:49:56.139683+00:00",
+  "incident_id": "2026-01-31-step-finance-jin-ku-dao",
+  "title": "Step Finance treasury drained",
+  "date": "2026-01-31",
+  "incident_kind": "incident",
+  "region": "GLOBAL",
+  "executive_summary": "Incident `2026-01-31-step-finance-jin-ku-dao` (2026-01-31) involves CRED (Credential & Secret Theft) in region `GLOBAL`. Recorded severity is `high` with confidence `d` and confirmed real harm `True`. Heuristic triage score is `R=70.91/100` (`HIGH`). All recommendations below are strictly advisory and require human review before operational execution.",
+  "classification": {
+    "primary_code": "CRED",
+    "primary_name": "Credential & Secret Theft",
+    "all_labels": [
+      "CRED"
+    ],
+    "is_multi_label": false
+  },
+  "severity": "high",
+  "confidence_level": "d",
+  "real_harm_confirmed": true,
+  "ai_involvement": "unverified",
+  "summary": "Solana DeFi platform Step Finance disclosed a security incident: after gaining access to an executive's device, the attacker moved the staking authority over the treasury wallet, and **261,854 SOL (about $27–30M)** was unstaked and transferred out. The token crashed nearly 97%, the project shut down in 2026-02, and only about $4.7 million was recovered. ⚠️ **CoinDesk states plainly that it did not say how the attacker gained access, and the article never mentions AI**. The claim that \"the AI trading agent held authority to make large transfers without approval\" **appears only in AI marketing blogs and has no primary-source support**. **Recommendation: either drop it, or label it \"AI involvement unverified\"**",
+  "affected_assets": [
+    "API keys and OAuth tokens",
+    "cloud and CI/CD secrets",
+    "source repositories",
+    "SaaS tenants",
+    "user accounts"
+  ],
+  "impact": [
+    "[CRED] Account takeover, resale of stolen model access, downstream compromise of connected services; the most frequent category with confirmed harm in the archive."
+  ],
+  "related_incidents": [
+    {
+      "incident_id": "2026-03-09-lilli-mai-ken-xi-shi",
+      "date": "2026-03-09",
+      "title": "McKinsey Lilli incident goes public",
+      "attack_labels": "INFRA",
+      "severity": "high",
+      "real_harm_confirmed": false,
+      "similarity": 0.0869,
+      "source_url": "https://codewall.ai/blog/how-we-hacked-mckinseys-ai-platform"
+    },
+    {
+      "incident_id": "2026-07-02-hidden-web-instructions-payment-fraud",
+      "date": "2026-07-02",
+      "title": "Hidden web instructions make AI agents pay attackers (two in-the-wild campaigns)",
+      "attack_labels": "IPI;ROGUE",
+      "severity": "critical",
+      "real_harm_confirmed": true,
+      "similarity": 0.0865,
+      "source_url": "https://securityaffairs.com/194822/ai/hidden-web-prompts-trick-ai-agents-into-sending-money.html"
+    },
+    {
+      "incident_id": "2025-01-20-hk-voice-clone-usdt-fraud",
+      "date": "2025-01-20",
+      "title": "Hong Kong AI voice-clone crypto fraud",
+      "attack_labels": "OTHER",
+      "severity": "medium",
+      "real_harm_confirmed": true,
+      "similarity": 0.0864,
+      "source_url": "https://genai.owasp.org/2025/03/06/owasp-gen-ai-incident-exploit-round-up-jan-feb-2025/"
+    }
+  ],
+  "model_predictions_and_uncertainty": {
+    "severity_pred": "high",
+    "severity_conf": 0.4857,
+    "severity_margin": 0.0493,
+    "severity_entropy_norm": 0.6948,
+    "severity_probs": {
+      "info": 0.0291,
+      "medium": 0.4363,
+      "high": 0.4857,
+      "critical": 0.0489
+    },
+    "harm_prob": 0.8307,
+    "harm_pred": true,
+    "harm_margin": 0.6614,
+    "low_confidence": true,
+    "top_severity_drivers": [
+      {
+        "feature": "AI=confirmed",
+        "contribution": 0.5259
+      },
+      {
+        "feature": "attack=CRED",
+        "contribution": 0.2668
+      },
+      {
+        "feature": "attack=GOV",
+        "contribution": 0.2023
+      },
+      {
+        "feature": "attack=WEAPON",
+        "contribution": 0.0829
+      },
+      {
+        "feature": "attack=EVAL",
+        "contribution": 0.0538
+      }
+    ],
+    "top_harm_positive_drivers": [
+      {
+        "feature": "attack=CRED",
+        "contribution": 0.9614
+      },
+      {
+        "feature": "confidence_ord",
+        "contribution": 0.8037
+      },
+      {
+        "feature": "attack=GOV",
+        "contribution": 0.4048
+      },
+      {
+        "feature": "title_word_count",
+        "contribution": 0.1175
+      },
+      {
+        "feature": "attack=IPI",
+        "contribution": 0.1169
+      }
+    ],
+    "top_harm_negative_drivers": [
+      {
+        "feature": "AI=unverified",
+        "contribution": -0.3004
+      },
+      {
+        "feature": "region_includes_global",
+        "contribution": -0.2027
+      },
+      {
+        "feature": "attack=SUPPLY",
+        "contribution": -0.1515
+      }
+    ]
+  },
+  "risk_assessment": {
+    "source": "outputs/task15/risk_scores.csv",
+    "S": 75.0,
+    "H": 66.38,
+    "E": 80.0,
+    "A": 50.0,
+    "R": 70.91,
+    "tier": "HIGH"
+  },
+  "containment_and_mitigation": [
+    "Least-privilege scopes per integration",
+    "Automated rotation",
+    "Redaction of secrets in model I/O"
+  ],
+  "corrective_controls": [
+    "Rotate and revoke immediately",
+    "Invalidate sessions",
+    "Audit access logs for use of exposed secrets",
+    "Notify affected customers"
+  ],
+  "detection": [
+    "Secret scanning in repos, logs and prompts",
+    "Impossible-travel and unusual-usage alerts on tokens",
+    "Honeytoken credentials",
+    "Alerts on bulk token use"
+  ],
+  "prevention": [
+    "Short-lived scoped tokens, no long-lived keys in env/files",
+    "Secret managers; never place secrets in prompts or context",
+    "MFA and token binding",
+    "Egress restriction for build and agent environments"
+  ],
+  "governance_implications": {
+    "advisory_posture": "Read-only advisory output; zero production changes executed by the agent.",
+    "human_oversight": "PENDING_HUMAN_APPROVAL",
+    "framework_mappings_indicative": [
+      "OWASP LLM02 Sensitive Information Disclosure",
+      "MITRE ATLAS: credential access (indicative)"
+    ],
+    "system_governance_controls": {
+      "NIST AI RMF": "GOVERN / MAP / MEASURE / MANAGE — risk tiering, uncertainty reporting, human review gate",
+      "OWASP LLM & Agentic": "LLM01/LLM06/ASI — least-privilege read-only reporting, citation grounding, no external actions",
+      "MITRE ATLAS": "Archive taxonomy mapping to adversarial AI techniques and defensive mitigations",
+      "ISO/IEC 42001": "AI management system traceability, hash-chained audit logs, documented limitations",
+      "ISO/IEC 27001": "Incident logging, containment guidance, evidence preservation, separation of duties"
+    },
+    "limitations": [
+      "Archive counts reflect reported incidents in the Orca AI Incident Archive (2024-2026), not global prevalence.",
+      "Absence of confirmed harm does not prove zero harm occurred.",
+      "Heuristic risk score R = 0.40*S + 0.30*H + 0.20*E + 0.10*A is an illustrative triage aid, not a validated standard."
+    ]
+  },
+  "verified_citations": [
+    {
+      "role": "primary_incident",
+      "incident_id": "2026-01-31-step-finance-jin-ku-dao",
+      "url": "https://www.coindesk.com/business/2026/01/31/solana-based-defi-platform-step-finance-hit-by-usd30-million-treasury-hack-as-token-price-craters"
+    },
+    {
+      "role": "primary_incident",
+      "incident_id": "2026-01-31-step-finance-jin-ku-dao",
+      "url": "https://www.halborn.com/blog/post/explained-the-step-finance-hack-january-2026"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2026-03-09-lilli-mai-ken-xi-shi",
+      "url": "https://codewall.ai/blog/how-we-hacked-mckinseys-ai-platform"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2026-07-02-hidden-web-instructions-payment-fraud",
+      "url": "https://securityaffairs.com/194822/ai/hidden-web-prompts-trick-ai-agents-into-sending-money.html"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2025-01-20-hk-voice-clone-usdt-fraud",
+      "url": "https://genai.owasp.org/2025/03/06/owasp-gen-ai-incident-exploit-round-up-jan-feb-2025/"
+    }
+  ],
+  "human_approval": {
+    "status": "PENDING_HUMAN_APPROVAL",
+    "requires_human_signoff": true,
+    "self_approved": false,
+    "production_modified": false,
+    "reasons": [
+      "recorded archive severity is high",
+      "heuristic risk tier is HIGH (R=70.91)",
+      "confirmed or likely real harm (p_harm=0.831)",
+      "model prediction uncertainty requires analyst confirmation (sev_conf=0.486, margin=0.049)"
+    ]
+  },
+  "verification": {
+    "passed": true,
+    "checks_run": 10,
+    "issues": []
+  }
+}

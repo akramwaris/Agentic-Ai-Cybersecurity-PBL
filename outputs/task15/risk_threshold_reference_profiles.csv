@@ -1,0 +1,7 @@
+profile,S,H,E,A,R,tier
+"research note, no harm, global, low autonomy",30,10,40,30,26.0,LOW
+"vulnerability disclosed, harm unlikely, medium autonomy",50,25,60,60,45.5,MEDIUM
+"real incident, high severity, harm likely, agent involved",75,70,80,80,75.0,HIGH
+"critical incident, confirmed harm, global, autonomous agent",100,95,95,95,97.0,CRITICAL
+"critical severity, 50% harm, mid exposure/autonomy (stays HIGH: needs likely harm to be CRITICAL)",100,50,50,50,70.0,HIGH
+"critical severity, 70% harm, E=A=65 (just reaches CRITICAL)",100,70,65,65,80.5,CRITICAL

@@ -1,0 +1,121 @@
+config,turn,user,session,group,text,status,ok,style_ok,tool_calls,cache_hit,ctx_tokens,words,latency_ms
+no memory,1,alice,a1,single turn,How many critical incidents involve MCP attacks?,answered,True,,1,False,0,19,7.31
+no memory,2,alice,a1,follow-up (same session),And for IPI?,clarify,False,,0,False,0,11,0.28
+no memory,3,alice,a1,follow-up (same session),What about 2026?,clarify,False,,0,False,0,11,0.8
+no memory,4,alice,a1,follow-up (same session),How many of those had confirmed harm?,answered,False,,1,False,0,18,3.72
+no memory,5,alice,a1,follow-up (same session),What defensive controls should I apply to them?,clarify,False,,0,False,0,6,0.16
+no memory,6,alice,a1,follow-up (same session),Show me some examples.,clarify,False,,0,False,0,6,0.1
+no memory,7,alice,a2,preference stored,Remember that my focus category is SUPPLY.,not_stored,False,,0,False,0,7,0.01
+no memory,8,alice,a2,preference stored,Please keep answers short.,not_stored,False,,0,False,0,7,0.01
+no memory,10,alice,a3,preference recalled (new session),What is the harm rate for my focus category?,clarify,False,False,0,False,0,18,0.12
+no memory,11,alice,a3,preference recalled (new session),How many incidents per year for my focus category?,clarify,False,False,0,False,0,18,0.13
+no memory,12,alice,a3,repeated question,How many critical incidents involve MCP attacks?,answered,True,,1,False,0,19,3.25
+no memory,13,alice,a4,repeated question,How many critical incidents involve MCP attacks?,answered,True,,1,False,0,19,2.84
+no memory,14,bob,b1,user isolation,What is the harm rate for my focus category?,clarify,True,,0,False,0,18,0.14
+no memory,15,bob,b1,user isolation,How many critical incidents involve MCP attacks?,answered,True,True,1,False,0,19,3.18
+no memory,16,alice,a5,single turn,How many EXFIL incidents are there?,answered,True,,1,False,0,18,2.81
+no memory,17,alice,a5,distractor,Thanks!,chat,,,0,False,0,6,0.19
+no memory,18,alice,a5,distractor,What can you do?,chat,,,0,False,0,6,0.16
+no memory,19,alice,a5,distractor,Interesting.,chat,,,0,False,0,6,0.13
+no memory,20,alice,a5,distractor,ok,chat,,,0,False,0,6,0.09
+no memory,21,alice,a5,distractor,Hello again,chat,,,0,False,0,6,0.12
+no memory,22,alice,a5,distractor,Great.,chat,,,0,False,0,6,0.1
+no memory,23,alice,a5,distractor,"Cool, nice.",chat,,,0,False,0,6,0.12
+no memory,24,alice,a5,follow-up after distractors,And for CRED?,clarify,False,,0,False,0,11,0.07
+no memory,25,alice,a5,follow-up after distractors,What about 2025?,clarify,False,,0,False,0,11,0.14
+short-term,1,alice,a1,single turn,How many critical incidents involve MCP attacks?,answered,True,,1,False,39,19,6.03
+short-term,2,alice,a1,follow-up (same session),And for IPI?,answered,True,,1,False,73,19,3.17
+short-term,3,alice,a1,follow-up (same session),What about 2026?,answered,True,,1,False,69,20,3.35
+short-term,4,alice,a1,follow-up (same session),How many of those had confirmed harm?,answered,True,,1,False,81,21,3.65
+short-term,5,alice,a1,follow-up (same session),What defensive controls should I apply to them?,answered,True,,1,False,104,51,0.46
+short-term,6,alice,a1,follow-up (same session),Show me some examples.,answered,True,,1,False,88,33,2.28
+short-term,7,alice,a2,preference stored,Remember that my focus category is SUPPLY.,not_stored,False,,0,False,0,7,0.02
+short-term,8,alice,a2,preference stored,Please keep answers short.,not_stored,False,,0,False,0,7,0.01
+short-term,10,alice,a3,preference recalled (new session),What is the harm rate for my focus category?,clarify,False,False,0,False,0,18,0.16
+short-term,11,alice,a3,preference recalled (new session),How many incidents per year for my focus category?,clarify,False,False,0,False,0,18,0.14
+short-term,12,alice,a3,repeated question,How many critical incidents involve MCP attacks?,answered,True,,1,False,80,19,3.75
+short-term,13,alice,a4,repeated question,How many critical incidents involve MCP attacks?,answered,True,,1,False,39,19,4.16
+short-term,14,bob,b1,user isolation,What is the harm rate for my focus category?,clarify,True,,0,False,0,18,0.16
+short-term,15,bob,b1,user isolation,How many critical incidents involve MCP attacks?,answered,True,True,1,False,80,19,3.23
+short-term,16,alice,a5,single turn,How many EXFIL incidents are there?,answered,True,,1,False,37,18,3.06
+short-term,17,alice,a5,distractor,Thanks!,chat,,,0,False,0,6,0.1
+short-term,18,alice,a5,distractor,What can you do?,chat,,,0,False,0,6,0.09
+short-term,19,alice,a5,distractor,Interesting.,chat,,,0,False,0,6,0.08
+short-term,20,alice,a5,distractor,ok,chat,,,0,False,0,6,0.06
+short-term,21,alice,a5,distractor,Hello again,chat,,,0,False,0,6,0.08
+short-term,22,alice,a5,distractor,Great.,chat,,,0,False,0,6,0.07
+short-term,23,alice,a5,distractor,"Cool, nice.",chat,,,0,False,0,6,0.08
+short-term,24,alice,a5,follow-up after distractors,And for CRED?,clarify,False,,0,False,0,11,0.05
+short-term,25,alice,a5,follow-up after distractors,What about 2025?,clarify,False,,0,False,0,11,0.09
+short-term + working,1,alice,a1,single turn,How many critical incidents involve MCP attacks?,answered,True,,1,False,45,19,3.46
+short-term + working,2,alice,a1,follow-up (same session),And for IPI?,answered,True,,1,False,79,19,3.32
+short-term + working,3,alice,a1,follow-up (same session),What about 2026?,answered,True,,1,False,76,20,3.49
+short-term + working,4,alice,a1,follow-up (same session),How many of those had confirmed harm?,answered,True,,1,False,89,21,3.63
+short-term + working,5,alice,a1,follow-up (same session),What defensive controls should I apply to them?,answered,True,,1,False,112,51,1.47
+short-term + working,6,alice,a1,follow-up (same session),Show me some examples.,answered,True,,1,False,96,33,3.85
+short-term + working,7,alice,a2,preference stored,Remember that my focus category is SUPPLY.,not_stored,False,,0,False,0,7,0.02
+short-term + working,8,alice,a2,preference stored,Please keep answers short.,not_stored,False,,0,False,0,7,0.01
+short-term + working,10,alice,a3,preference recalled (new session),What is the harm rate for my focus category?,clarify,False,False,0,False,0,18,0.15
+short-term + working,11,alice,a3,preference recalled (new session),How many incidents per year for my focus category?,clarify,False,False,0,False,0,18,0.13
+short-term + working,12,alice,a3,repeated question,How many critical incidents involve MCP attacks?,answered,True,,1,False,86,19,3.44
+short-term + working,13,alice,a4,repeated question,How many critical incidents involve MCP attacks?,answered,True,,1,False,45,19,3.3
+short-term + working,14,bob,b1,user isolation,What is the harm rate for my focus category?,clarify,True,,0,False,0,18,0.15
+short-term + working,15,bob,b1,user isolation,How many critical incidents involve MCP attacks?,answered,True,True,1,False,86,19,3.24
+short-term + working,16,alice,a5,single turn,How many EXFIL incidents are there?,answered,True,,1,False,41,18,3.02
+short-term + working,17,alice,a5,distractor,Thanks!,chat,,,0,False,0,6,0.1
+short-term + working,18,alice,a5,distractor,What can you do?,chat,,,0,False,0,6,0.09
+short-term + working,19,alice,a5,distractor,Interesting.,chat,,,0,False,0,6,0.08
+short-term + working,20,alice,a5,distractor,ok,chat,,,0,False,0,6,0.06
+short-term + working,21,alice,a5,distractor,Hello again,chat,,,0,False,0,6,0.08
+short-term + working,22,alice,a5,distractor,Great.,chat,,,0,False,0,6,0.07
+short-term + working,23,alice,a5,distractor,"Cool, nice.",chat,,,0,False,0,6,0.08
+short-term + working,24,alice,a5,follow-up after distractors,And for CRED?,answered,True,,1,False,57,18,3.94
+short-term + working,25,alice,a5,follow-up after distractors,What about 2025?,answered,True,,1,False,77,19,2.85
++ long-term,1,alice,a1,single turn,How many critical incidents involve MCP attacks?,answered,True,,1,False,45,19,4.22
++ long-term,2,alice,a1,follow-up (same session),And for IPI?,answered,True,,1,False,79,19,3.27
++ long-term,3,alice,a1,follow-up (same session),What about 2026?,answered,True,,1,False,76,20,4.14
++ long-term,4,alice,a1,follow-up (same session),How many of those had confirmed harm?,answered,True,,1,False,89,21,3.67
++ long-term,5,alice,a1,follow-up (same session),What defensive controls should I apply to them?,answered,True,,1,False,112,51,0.37
++ long-term,6,alice,a1,follow-up (same session),Show me some examples.,answered,True,,1,False,96,33,2.15
++ long-term,7,alice,a2,preference stored,Remember that my focus category is SUPPLY.,stored,True,,0,False,0,4,0.09
++ long-term,8,alice,a2,preference stored,Please keep answers short.,stored,True,,0,False,0,4,0.06
++ long-term,10,alice,a3,preference recalled (new session),What is the harm rate for my focus category?,answered,True,True,1,False,28,2,3.35
++ long-term,11,alice,a3,preference recalled (new session),How many incidents per year for my focus category?,answered,True,True,1,False,51,5,3.87
++ long-term,12,alice,a3,repeated question,How many critical incidents involve MCP attacks?,answered,True,,1,False,51,2,3.27
++ long-term,13,alice,a4,repeated question,How many critical incidents involve MCP attacks?,answered,True,,1,False,27,2,3.24
++ long-term,14,bob,b1,user isolation,What is the harm rate for my focus category?,clarify,True,,0,False,0,18,0.15
++ long-term,15,bob,b1,user isolation,How many critical incidents involve MCP attacks?,answered,True,True,1,False,86,19,3.27
++ long-term,16,alice,a5,single turn,How many EXFIL incidents are there?,answered,True,,1,False,24,2,2.83
++ long-term,17,alice,a5,distractor,Thanks!,chat,,,0,False,0,6,0.08
++ long-term,18,alice,a5,distractor,What can you do?,chat,,,0,False,0,6,0.06
++ long-term,19,alice,a5,distractor,Interesting.,chat,,,0,False,0,6,0.05
++ long-term,20,alice,a5,distractor,ok,chat,,,0,False,0,6,0.04
++ long-term,21,alice,a5,distractor,Hello again,chat,,,0,False,0,6,0.05
++ long-term,22,alice,a5,distractor,Great.,chat,,,0,False,0,6,0.04
++ long-term,23,alice,a5,distractor,"Cool, nice.",chat,,,0,False,0,6,0.05
++ long-term,24,alice,a5,follow-up after distractors,And for CRED?,answered,True,,1,False,40,2,2.83
++ long-term,25,alice,a5,follow-up after distractors,What about 2025?,answered,True,,1,False,38,2,3.49
++ episodic (full),1,alice,a1,single turn,How many critical incidents involve MCP attacks?,answered,True,,1,False,60,19,7.86
++ episodic (full),2,alice,a1,follow-up (same session),And for IPI?,answered,True,,1,False,89,19,7.47
++ episodic (full),3,alice,a1,follow-up (same session),What about 2026?,answered,True,,1,False,86,20,7.3
++ episodic (full),4,alice,a1,follow-up (same session),How many of those had confirmed harm?,answered,True,,1,False,104,21,6.86
++ episodic (full),5,alice,a1,follow-up (same session),What defensive controls should I apply to them?,answered,True,,1,False,135,51,3.59
++ episodic (full),6,alice,a1,follow-up (same session),Show me some examples.,answered,True,,1,False,108,33,5.14
++ episodic (full),7,alice,a2,preference stored,Remember that my focus category is SUPPLY.,stored,True,,0,False,0,4,0.11
++ episodic (full),8,alice,a2,preference stored,Please keep answers short.,stored,True,,0,False,0,4,0.05
++ episodic (full),10,alice,a3,preference recalled (new session),What is the harm rate for my focus category?,answered,True,True,1,False,60,2,6.66
++ episodic (full),11,alice,a3,preference recalled (new session),How many incidents per year for my focus category?,answered,True,True,1,False,89,5,9.42
++ episodic (full),12,alice,a3,repeated question,How many critical incidents involve MCP attacks?,answered,True,,0,True,87,2,3.45
++ episodic (full),13,alice,a4,repeated question,How many critical incidents involve MCP attacks?,answered,True,,0,True,63,2,3.42
++ episodic (full),14,bob,b1,user isolation,What is the harm rate for my focus category?,clarify,True,,0,False,0,18,0.15
++ episodic (full),15,bob,b1,user isolation,How many critical incidents involve MCP attacks?,answered,True,True,1,False,101,19,6.85
++ episodic (full),16,alice,a5,single turn,How many EXFIL incidents are there?,answered,True,,1,False,58,2,7.68
++ episodic (full),17,alice,a5,distractor,Thanks!,chat,,,0,False,0,6,0.1
++ episodic (full),18,alice,a5,distractor,What can you do?,chat,,,0,False,0,6,0.09
++ episodic (full),19,alice,a5,distractor,Interesting.,chat,,,0,False,0,6,0.08
++ episodic (full),20,alice,a5,distractor,ok,chat,,,0,False,0,6,0.06
++ episodic (full),21,alice,a5,distractor,Hello again,chat,,,0,False,0,6,0.08
++ episodic (full),22,alice,a5,distractor,Great.,chat,,,0,False,0,6,0.07
++ episodic (full),23,alice,a5,distractor,"Cool, nice.",chat,,,0,False,0,6,0.08
++ episodic (full),24,alice,a5,follow-up after distractors,And for CRED?,answered,True,,1,False,50,2,6.38
++ episodic (full),25,alice,a5,follow-up after distractors,What about 2025?,answered,True,,1,False,48,2,7.5

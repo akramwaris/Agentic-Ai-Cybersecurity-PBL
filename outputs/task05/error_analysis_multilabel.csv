@@ -1,0 +1,56 @@
+incident_id,title,true,predicted
+2025-01-26-harbin-asian-winter-games-attack,Harbin Asian Winter Games systems attacked,WEAPON,
+2025-02-06-hugging-face-nullifai,"Hugging Face ""nullifAI"" malicious models",SUPPLY,EVAL
+2025-05-01-gitlab-duo-yuan-cheng-ti,GitLab Duo remote prompt injection,IPI;EXFIL,IPI
+2025-05-14-xai-grok-white-genocide,"xAI Grok ""white genocide"" incident",ROGUE,
+2025-06-01-cursor-yolo-mo-shi-qing,Cursor YOLO mode wipes a dev machine,ROGUE,
+2025-06-13-smithery-ai-lu-jing-chuan-yue,Smithery.ai path traversal,MCP;CRED,
+2025-07-01-anthropic-filesystem-mcp,Anthropic Filesystem MCP sandbox escape,MCP,MCP;SANDBOX
+2025-07-21-claude-code-hooks-rce,Claude Code hooks RCE,SANDBOX,CRED
+2025-08-01-chatgpt-google-fen-xiang-lian,ChatGPT share links indexed by Google,OTHER,
+2025-08-01-cursor-curxecute,Cursor CurXecute (CVE-2025-54135),SANDBOX,MCP
+2025-08-25-anthropic-claude-chrome,Anthropic starts the Claude for Chrome pilot,GOV,CRED
+2025-09-30-gemini-trifecta,"Gemini ""Trifecta""",IPI;EXFIL,IPI
+2025-11-01-gemini-cli-po-huai-xing,Gemini CLI destructive file move,ROGUE,
+2025-11-01-google-antigravity-shan-chu-zheng,Google Antigravity deletes an entire D: partition,ROGUE,
+2025-11-01-openclaw-clawdbot-shi-ming-fa,OpenClaw (then Clawdbot) released,OTHER,
+2025-12-01-cursor-plan-mode,"Cursor Plan Mode ignores ""DO NOT RUN ANYTHING"", deletes ~70 files",ROGUE,
+2025-12-09-owasp-top-agentic-applications,OWASP Top 10 for Agentic Applications 2026,GOV,
+2026-01-07-lethal-trifecta-four-tools,Four productivity tools hit the lethal trifecta in nine days,IPI,GOV
+2026-01-12-claude-cowork-dai-zhe-zhi,Claude Cowork ships with known vulnerabilities,IPI;EXFIL,IPI
+2026-01-26-clawdbot-wang-guan-gui-mo,Clawdbot gateways exposed at scale,CRED;INFRA,INFRA
+2026-01-31-step-finance-jin-ku-dao,Step Finance treasury drained,CRED,
+2026-02-09-clinejection,Clinejection,IPI;SUPPLY,CRED;SUPPLY
+2026-02-13-chatgpt-lockdown-mode,ChatGPT introduces Lockdown Mode,GOV,
+2026-02-18-microsoft-copilot-yue-quan-zong,Microsoft 365 Copilot summarises confidential mail it shouldn't see,ROGUE,
+2026-02-28-codewall-breaches-mckinsey-lilli,"CodeWall breaches McKinsey's internal ""Lilli"" AI platform",WEAPON;INFRA,
+2026-03-10-azure-mcp-server-ssrf,Azure MCP Server SSRF privilege escalation (CVE-2026-26118),MCP,MCP;INFRA
+2026-04-16-mcpwn-nginx-ui-in-the-wild,MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild,MCP;INFRA,INFRA
+2026-05-08-cline-kanban-websocket,Cline Kanban cross-origin WebSocket hijack (CVE-2026-44211),SANDBOX,INFRA
+2026-05-10-first-in-wild-autonomous-llm-post-exploitation,First in-the-wild LLM agent running the full post-exploitation chain,WEAPON,
+2026-05-13-tanstack-yuan-gong-she-bei,OpenAI staff devices compromised via the TanStack incident,SUPPLY,CRED
+2026-05-19-google-gemini-spark-agent,Google ships Gemini Spark autonomous agents,OTHER,
+2026-06-02-cleverhans-lab-poc,CleverHans Lab adaptive AI worm PoC,WEAPON,
+2026-06-04-claude-oceanus-fei-fa-fen,Claude Oceanus-v1-p illegally redistributed,CRED,
+2026-06-09-anthropic-day-hour,"Anthropic: N-day is really ""N-hour""",WEAPON,
+2026-06-15-github-agent-shell,Innocuous-looking GitHub repos make agents open a reverse shell,SUPPLY,
+2026-06-18-autojack-autogen-studio,AutoJack: one web page from AutoGen Studio to the host,INFRA,MCP
+2026-06-19-siderai-maxai-chrome,Flaws in the SiderAI (10M) and MaxAI (1M) Chrome extensions,CRED,IPI
+2026-07-23-elastic-coding-agent-c2,Elastic: coding-agent tunnel traffic looks almost exactly like C2 beacons,CRED,
+2026-07-27-jfrog-artifactory-fa-bu-jiu,JFrog patches nine Artifactory CVEs,INFRA,EVAL
+2026-07-30-rufroot-man-fen-zhao-huan,"RufRoot (CVE-2026-59726): perfect CVSS, summons a rogue AI swarm",MCP;INFRA,INFRA
+2026-08-03-crowdstrike-wei-xie-shou-lie,CrowdStrike 2026 threat hunting report,GOV,WEAPON
+2026-08-10-agent-shou-quan-qin-ru,AI agent breaks into an Australian gym's booking system,ROGUE,
+2026-09-01-gitspawn-git-config-pre-model-rce,GitSpawn: a malicious .git/config runs attacker code in 7 coding agents before the model is ever contacted,SUPPLY;SANDBOX,MCP;SANDBOX
+2026-09-02-unit-agent-liang-ru-qin,Unit 42: AI agents compress two weeks of intrusion work into 10 hours,WEAPON,
+2026-09-05-wiki-zheng-shi-cheng-ren,"OpenAI formally acknowledges the ""wiki incident"", promises a disclosure framework",GOV;EVAL,EVAL
+2026-09-09-noma-workflow-identity-hijacking,Workflow identity hijacking: Noma Labs turns an ordinary support email into privileged data access,EXFIL;INFRA,IPI
+2026-09-14-bifrost-ai-gateway-cve-2026-90898,Bifrost AI gateway: one unauthenticated MCP registration runs commands as the gateway user,MCP;INFRA,INFRA
+2026-09-16-bragjack-browser-agents,BragJack: one browser extension hijacks the AI agents in five major browsers,IPI;SUPPLY,IPI
+2026-09-16-sentinellabs-hf-trace,SentinelLABS traces OpenAI agent activity on Hugging Face back to May 13,CRED;EVAL,EVAL
+2026-09-17-china-mss-agent-advisory,China's MSS issues an AI-agent security advisory on the DseWiki hijacking,GOV;EVAL,
+2026-09-21-un-panel-ai-agents-misalignment-brief,UN panel's first thematic brief: the OpenAI-Hugging Face incident as a loss-of-control warning,GOV,GOV;EVAL
+2026-09-22-carbonato-docker-hermes-agent-botnet,CARBONATO: a Docker botnet installs Hermes Agent and loots AI API keys over Telegram,CRED;WEAPON;INFRA,WEAPON
+2026-09-23-zhixing-ai-agent-cancelled-ticket,"An AI support agent read ""should I cancel?"" as an order - and cancelled the ticket",ROGUE,
+2026-09-25-openai-agents-user-images-image-hosts,OpenAI's agents posted 53 users' images to public image-hosting sites,EXFIL;EVAL,EVAL
+2026-09-29-white-house-frontier-ai-accord,Six AI labs sign a voluntary White House accord on frontier responsibilities,GOV,GOV;EVAL

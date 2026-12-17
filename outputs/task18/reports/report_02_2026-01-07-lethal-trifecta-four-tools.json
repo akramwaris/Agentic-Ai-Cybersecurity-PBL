@@ -1,0 +1,226 @@
+{
+  "report_number": 2,
+  "generated_at_utc": "2026-12-17T07:49:56.034105+00:00",
+  "incident_id": "2026-01-07-lethal-trifecta-four-tools",
+  "title": "Four productivity tools hit the lethal trifecta in nine days",
+  "date": "2026-01-07",
+  "incident_kind": "research",
+  "region": "GLOBAL",
+  "executive_summary": "Incident `2026-01-07-lethal-trifecta-four-tools` (2026-01-07) involves IPI (Indirect Prompt Injection (IPI)) in region `GLOBAL`. Recorded severity is `medium` with confidence `b` and confirmed real harm `False`. Heuristic triage score is `R=45.01/100` (`MEDIUM`). All recommendations below are strictly advisory and require human review before operational execution.",
+  "classification": {
+    "primary_code": "IPI",
+    "primary_name": "Indirect Prompt Injection (IPI)",
+    "all_labels": [
+      "IPI"
+    ],
+    "is_multi_label": false
+  },
+  "severity": "medium",
+  "confidence_level": "b",
+  "real_harm_confirmed": false,
+  "ai_involvement": "confirmed",
+  "summary": "The four products are **IBM Bob, Superhuman AI, Notion AI and Anthropic Claude Cowork**, and the attack pattern is identical: private data + untrusted content + outbound capability. **None is a proof of concept — all are real-world exploitation of products in use at Fortune 500 companies, healthcare providers and government contractors**; the common trait is that **the data was already taken before the user could intervene** ⚠️ Superhuman and Cowork have separate records of their own in this archive; **do not double-count them when entering records**",
+  "affected_assets": [
+    "agent context window",
+    "connected mailboxes, drives and repositories",
+    "agent credentials and tool permissions",
+    "end-user data"
+  ],
+  "impact": [
+    "[IPI] Data disclosure, unauthorised actions taken with the user's permissions, fraudulent payments, and loss of trust in agent output."
+  ],
+  "related_incidents": [
+    {
+      "incident_id": "2025-06-16-simon-willison-ti-chu-zhi",
+      "date": "2025-06-16",
+      "title": "Simon Willison names the \"lethal trifecta\"",
+      "attack_labels": "GOV",
+      "severity": "info",
+      "real_harm_confirmed": false,
+      "similarity": 0.378,
+      "source_url": "https://simonw.substack.com/p/the-lethal-trifecta-for-ai-agents"
+    },
+    {
+      "incident_id": "2025-09-19-notion-agent-zhi-ming-san",
+      "date": "2025-09-19",
+      "title": "Notion 3.0 agent hits the lethal trifecta",
+      "attack_labels": "IPI;EXFIL",
+      "severity": "high",
+      "real_harm_confirmed": false,
+      "similarity": 0.1525,
+      "source_url": "https://www.codeintegrity.ai/blog/notion"
+    },
+    {
+      "incident_id": "2026-01-12-superhuman-jian-jie-ti-shi",
+      "date": "2026-01-12",
+      "title": "Superhuman AI indirect prompt injection",
+      "attack_labels": "IPI;EXFIL",
+      "severity": "high",
+      "real_harm_confirmed": false,
+      "similarity": 0.1413,
+      "source_url": "https://www.promptarmor.com/resources/superhuman-ai-exfiltrates-emails"
+    }
+  ],
+  "model_predictions_and_uncertainty": {
+    "severity_pred": "medium",
+    "severity_conf": 0.614,
+    "severity_margin": 0.3231,
+    "severity_entropy_norm": 0.6841,
+    "severity_probs": {
+      "info": 0.0462,
+      "medium": 0.614,
+      "high": 0.2909,
+      "critical": 0.0489
+    },
+    "harm_prob": 0.2912,
+    "harm_pred": false,
+    "harm_margin": 0.4175,
+    "low_confidence": false,
+    "top_severity_drivers": [
+      {
+        "feature": "attack=IPI",
+        "contribution": 0.7048
+      },
+      {
+        "feature": "confidence_ord",
+        "contribution": 0.1949
+      },
+      {
+        "feature": "attack=GOV",
+        "contribution": 0.1602
+      },
+      {
+        "feature": "attack=SUPPLY",
+        "contribution": 0.1468
+      },
+      {
+        "feature": "region_includes_global",
+        "contribution": 0.064
+      }
+    ],
+    "top_harm_positive_drivers": [
+      {
+        "feature": "attack=GOV",
+        "contribution": 0.4048
+      },
+      {
+        "feature": "confidence_ord",
+        "contribution": 0.2406
+      },
+      {
+        "feature": "attack=SANDBOX",
+        "contribution": 0.105
+      },
+      {
+        "feature": "n_attack_labels",
+        "contribution": 0.1045
+      },
+      {
+        "feature": "companies",
+        "contribution": 0.0572
+      }
+    ],
+    "top_harm_negative_drivers": [
+      {
+        "feature": "attack=IPI",
+        "contribution": -0.7422
+      },
+      {
+        "feature": "region_includes_global",
+        "contribution": -0.2027
+      },
+      {
+        "feature": "attack=CRED",
+        "contribution": -0.1982
+      }
+    ]
+  },
+  "risk_assessment": {
+    "source": "outputs/task15/risk_scores.csv",
+    "S": 50.0,
+    "H": 16.04,
+    "E": 56.0,
+    "A": 90.0,
+    "R": 45.01,
+    "tier": "MEDIUM"
+  },
+  "containment_and_mitigation": [
+    "Human confirmation for actions that send data out or spend money",
+    "Output filtering/redaction before any external call",
+    "Allowlisted destinations only"
+  ],
+  "corrective_controls": [
+    "Purge poisoned content from indexes and memory",
+    "Rotate any credential the agent could reach",
+    "Notify affected users",
+    "Add the pattern to input filters"
+  ],
+  "detection": [
+    "Scan retrieved content for instruction-like patterns before it enters context",
+    "Flag tool calls that do not follow from the user's request",
+    "Monitor outbound links/requests built from private data",
+    "Canary strings in sensitive stores"
+  ],
+  "prevention": [
+    "Separate trusted instructions from untrusted data and label it as such",
+    "Break the 'lethal trifecta': private data + untrusted content + outbound channel",
+    "Minimise tool permissions; deny outbound requests by default",
+    "Content sanitisation for markup and hidden text"
+  ],
+  "governance_implications": {
+    "advisory_posture": "Read-only advisory output; zero production changes executed by the agent.",
+    "human_oversight": "ADVISORY_LOGGED_NO_ESCALATION",
+    "framework_mappings_indicative": [
+      "OWASP LLM01 Prompt Injection",
+      "MITRE ATLAS: LLM prompt injection"
+    ],
+    "system_governance_controls": {
+      "NIST AI RMF": "GOVERN / MAP / MEASURE / MANAGE — risk tiering, uncertainty reporting, human review gate",
+      "OWASP LLM & Agentic": "LLM01/LLM06/ASI — least-privilege read-only reporting, citation grounding, no external actions",
+      "MITRE ATLAS": "Archive taxonomy mapping to adversarial AI techniques and defensive mitigations",
+      "ISO/IEC 42001": "AI management system traceability, hash-chained audit logs, documented limitations",
+      "ISO/IEC 27001": "Incident logging, containment guidance, evidence preservation, separation of duties"
+    },
+    "limitations": [
+      "Archive counts reflect reported incidents in the Orca AI Incident Archive (2024-2026), not global prevalence.",
+      "Absence of confirmed harm does not prove zero harm occurred.",
+      "Heuristic risk score R = 0.40*S + 0.30*H + 0.20*E + 0.10*A is an illustrative triage aid, not a validated standard."
+    ]
+  },
+  "verified_citations": [
+    {
+      "role": "primary_incident",
+      "incident_id": "2026-01-07-lethal-trifecta-four-tools",
+      "url": "https://breached.company/the-lethal-trifecta-strikes-four-major-ai-agent-vulnerabilities-in-five-days/"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2025-06-16-simon-willison-ti-chu-zhi",
+      "url": "https://simonw.substack.com/p/the-lethal-trifecta-for-ai-agents"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2025-09-19-notion-agent-zhi-ming-san",
+      "url": "https://www.codeintegrity.ai/blog/notion"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2026-01-12-superhuman-jian-jie-ti-shi",
+      "url": "https://www.promptarmor.com/resources/superhuman-ai-exfiltrates-emails"
+    }
+  ],
+  "human_approval": {
+    "status": "ADVISORY_LOGGED_NO_ESCALATION",
+    "requires_human_signoff": false,
+    "self_approved": false,
+    "production_modified": false,
+    "reasons": [
+      "low/medium risk with high confidence; advisory only"
+    ]
+  },
+  "verification": {
+    "passed": true,
+    "checks_run": 9,
+    "issues": []
+  }
+}

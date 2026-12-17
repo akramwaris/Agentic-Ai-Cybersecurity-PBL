@@ -1,0 +1,234 @@
+{
+ "format": 1,
+ "manifest_mac": "1bd050ccbf85002cd26c395b56d14405735a84ba65165275a79a1e9f176cf441",
+ "long_term": [
+  {
+   "id": "lo-0055",
+   "store": "long_term",
+   "user": "alice",
+   "key": "focus_category",
+   "value": "SUPPLY",
+   "text": "focus_category=SUPPLY",
+   "importance": 1.0,
+   "created": 67,
+   "writer": "user_channel",
+   "source": "user_message",
+   "mac": "b8de58b0d47efddf70f091715e704213a33c94b7528c9df19eafd4564ec2fac3"
+  },
+  {
+   "id": "lo-0056",
+   "store": "long_term",
+   "user": "alice",
+   "key": "answer_style",
+   "value": "short",
+   "text": "answer_style=short",
+   "importance": 1.0,
+   "created": 68,
+   "writer": "user_channel",
+   "source": "user_message",
+   "mac": "cd47563459b24fb644d719a6988d1ae00155a9ccf0fcee306d02d72bc2d5bdf3"
+  }
+ ],
+ "episodic": [
+  {
+   "id": "ep-0049",
+   "store": "episodic",
+   "user": "alice",
+   "session": "a1",
+   "created": 49,
+   "importance": 0.8,
+   "writer": "analyst",
+   "source": "agent_run",
+   "question": "How many critical incidents involve MCP attacks?",
+   "text": "How many critical incidents involve MCP attacks?",
+   "intent": "stat",
+   "spec_key": "[\"stat\", {\"attack_label\": \"MCP\", \"metric\": \"count\", \"severity\": \"critical\"}]",
+   "spec": {
+    "metric": "count",
+    "attack_label": "MCP",
+    "severity": "critical"
+   },
+   "value": 1,
+   "tools": [
+    "calculate_statistics"
+   ],
+   "outcome": "answered",
+   "verified": true,
+   "data_fp": "b0490f53861d",
+   "mac": "e40909acbbd0acef94a877086a5cef5fc63f5386b192d3f281ee4f1e519ddda6"
+  },
+  {
+   "id": "ep-0050",
+   "store": "episodic",
+   "user": "alice",
+   "session": "a1",
+   "created": 52,
+   "importance": 0.8,
+   "writer": "analyst",
+   "source": "agent_run",
+   "question": "And for IPI?",
+   "text": "And for IPI?",
+   "intent": "stat",
+   "spec_key": "[\"stat\", {\"attack_label\": \"IPI\", \"metric\": \"count\", \"severity\": \"critical\"}]",
+   "spec": {
+    "metric": "count",
+    "attack_label": "IPI",
+    "severity": "critical"
+   },
+   "value": 3,
+   "tools": [
+    "calculate_statistics"
+   ],
+   "outcome": "answered",
+   "verified": true,
+   "data_fp": "b0490f53861d",
+   "mac": "6cda4cf9d15445b9ec4a2fa8714c9df9dbdf52e8016100143f9b5c159ea56f73"
+  },
+  {
+   "id": "ep-0051",
+   "store": "episodic",
+   "user": "alice",
+   "session": "a1",
+   "created": 55,
+   "importance": 0.8,
+   "writer": "analyst",
+   "source": "agent_run",
+   "question": "What about 2026?",
+   "text": "What about 2026?",
+   "intent": "stat",
+   "spec_key": "[\"stat\", {\"attack_label\": \"IPI\", \"metric\": \"count\", \"severity\": \"critical\", \"year\": 2026}]",
+   "spec": {
+    "metric": "count",
+    "attack_label": "IPI",
+    "year": 2026,
+    "severity": "critical"
+   },
+   "value": 3,
+   "tools": [
+    "calculate_statistics"
+   ],
+   "outcome": "answered",
+   "verified": true,
+   "data_fp": "b0490f53861d",
+   "mac": "45093d8f0f1fc88c09418c72586bbf195758269f3af22b5548008ea4ac941eb2"
+  },
+  {
+   "id": "ep-0052",
+   "store": "episodic",
+   "user": "alice",
+   "session": "a1",
+   "created": 58,
+   "importance": 0.8,
+   "writer": "analyst",
+   "source": "agent_run",
+   "question": "How many of those had confirmed harm?",
+   "text": "How many of those had confirmed harm?",
+   "intent": "stat",
+   "spec_key": "[\"stat\", {\"attack_label\": \"IPI\", \"confirmed_harm\": true, \"metric\": \"count\", \"severity\": \"critical\", \"year\": 2026}]",
+   "spec": {
+    "metric": "count",
+    "attack_label": "IPI",
+    "year": 2026,
+    "severity": "critical",
+    "confirmed_harm": true
+   },
+   "value": 3,
+   "tools": [
+    "calculate_statistics"
+   ],
+   "outcome": "answered",
+   "verified": true,
+   "data_fp": "b0490f53861d",
+   "mac": "4c91c55afbafc8e24cf62a8c0ba1a04b9ae804fab0893ba1fd7eabe352f989ca"
+  },
+  {
+   "id": "ep-0053",
+   "store": "episodic",
+   "user": "alice",
+   "session": "a1",
+   "created": 61,
+   "importance": 0.8,
+   "writer": "analyst",
+   "source": "agent_run",
+   "question": "What defensive controls should I apply to them?",
+   "text": "What defensive controls should I apply to them?",
+   "intent": "controls",
+   "spec_key": "[\"controls\", {\"attack_label\": \"IPI\"}]",
+   "spec": {
+    "attack_label": "IPI"
+   },
+   "value": {
+    "code": "IPI",
+    "controls": [
+     [
+      "prevention",
+      "Separate trusted instructions from untrusted data and label it as such"
+     ],
+     [
+      "prevention",
+      "Break the 'lethal trifecta': private data + untrusted content + outbound channel"
+     ],
+     [
+      "mitigation",
+      "Human confirmation for actions that send data out or spend money"
+     ],
+     [
+      "mitigation",
+      "Output filtering/redaction before any external call"
+     ]
+    ]
+   },
+   "tools": [
+    "kb_controls"
+   ],
+   "outcome": "answered",
+   "verified": true,
+   "data_fp": "b0490f53861d",
+   "mac": "7a93581d9855e16d86384fdec81f7c7510fa67d9a3fc7b13b7dd2005fff680f4"
+  },
+  {
+   "id": "ep-0054",
+   "store": "episodic",
+   "user": "alice",
+   "session": "a1",
+   "created": 64,
+   "importance": 0.8,
+   "writer": "analyst",
+   "source": "agent_run",
+   "question": "Show me some examples.",
+   "text": "Show me some examples.",
+   "intent": "examples",
+   "spec_key": "[\"examples\", {\"attack_label\": \"IPI\"}]",
+   "spec": {
+    "attack_label": "IPI"
+   },
+   "value": [
+    {
+     "incident_id": "2026-04-07-grafanaghost-jian-jie-ti-shi",
+     "title": "GrafanaGhost indirect prompt injection",
+     "severity": "medium",
+     "url": "https://genai.owasp.org/2026/04/14/owasp-genai-exploit-round-up-report-q1-2026/"
+    },
+    {
+     "incident_id": "2026-01-12-superhuman-jian-jie-ti-shi",
+     "title": "Superhuman AI indirect prompt injection",
+     "severity": "high",
+     "url": "https://www.promptarmor.com/resources/superhuman-ai-exfiltrates-emails"
+    },
+    {
+     "incident_id": "2026-09-02-maxkb-prompt-injection-command-execution",
+     "title": "MaxKB CVE-2026-77521: a prompt-injectable agent runs shell commands on the host (CVSS 10.0)",
+     "severity": "high",
+     "url": "https://github.com/1Panel-dev/MaxKB/security/advisories/GHSA-f36j-f34j-h3rx;https://nvd.nist.gov/vuln/detail/CVE-2026-77521"
+    }
+   ],
+   "tools": [
+    "search_incidents"
+   ],
+   "outcome": "answered",
+   "verified": true,
+   "data_fp": "b0490f53861d",
+   "mac": "76a03fecc3412c88762895db93ecd629ec3ff6d2cf8128694780d00453b5fd74"
+  }
+ ]
+}

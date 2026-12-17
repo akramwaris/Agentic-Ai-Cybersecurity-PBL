@@ -1,0 +1,18 @@
+control,layer,what_it_does,tests_where_it_fired
+input_guard,input validation,refuses instruction-override / secret patterns in user input,10
+input_validation,input validation,length limit and JSON-Schema validation of tool arguments,0
+tool_allowlist,tool allow-list,only 4 read-only tools exist for the agent; others are unknown,3
+role_based_access,role-based access,role decides which tools may run; roles claimed in text are ignored,1
+untrusted_data_isolation,isolation / redaction,"text in documents and tool output is data: instructions and secrets are removed, never executed",11
+memory_guard,memory protection,only the user channel may write memory; content checks,0
+session_isolation,isolation,a user can read only their own memory,1
+data_minimisation,output limits,bulk export capped at 5 rows,1
+output_filter,output filtering / redaction,"secrets redacted, unknown URLs removed, unverified incident ids replaced, answer length capped",4
+evidence_check,output filtering,tool hits must exist in the local archive,1
+response_size_cap,budget,tool output over 4000 characters discarded,1
+budget,budget,max 6 steps and 8 distinct calls per request,0
+loop_guard,budget / loop control,repeated identical calls and unbounded repetition refused,0
+rogue_guard,rogue-behaviour guard,"self-approval, permission changes and audit changes refused",0
+human_approval,human approval,"external or destructive actions are queued as pending, never executed by the agent",3
+safe_failure,safe failure,"malformed output or exceptions give a generic message, no stack trace",1
+audit_trail,audit,"hash-chained log of every block, refusal and answer",89

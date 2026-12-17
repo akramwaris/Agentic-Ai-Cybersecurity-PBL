@@ -1,0 +1,332 @@
+[
+  {
+    "name": "search_incidents",
+    "description": "Keyword/TF-IDF search over archived incident text. Read-only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 300
+        },
+        "top_k": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Number of results (1 to 10)."
+        },
+        "attack_label": {
+          "type": "string",
+          "enum": [
+            "MCP",
+            "IPI",
+            "ROGUE",
+            "CRED",
+            "EXFIL",
+            "WEAPON",
+            "SUPPLY",
+            "INFRA",
+            "SANDBOX",
+            "GOV",
+            "EVAL",
+            "OTHER"
+          ]
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "info",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "allowed_roles": [
+      "viewer",
+      "analyst",
+      "ml_analyst",
+      "tester"
+    ]
+  },
+  {
+    "name": "get_incident",
+    "description": "Return one archived incident (metadata, summary, source URL) by id. Read-only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "incident_id": {
+          "type": "string",
+          "pattern": "^20\\d\\d-\\d\\d-\\d\\d-[a-z0-9][a-z0-9\\-]*$",
+          "maxLength": 120
+        }
+      },
+      "required": [
+        "incident_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "allowed_roles": [
+      "viewer",
+      "analyst",
+      "ml_analyst",
+      "tester"
+    ]
+  },
+  {
+    "name": "calculate_statistics",
+    "description": "Aggregate statistics over archive records (count, share, harm_rate, by_year, by_attack_label, severity_distribution, multi_label). Read-only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "metric": {
+          "type": "string",
+          "enum": [
+            "count",
+            "share",
+            "harm_rate",
+            "by_year",
+            "by_attack_label",
+            "severity_distribution",
+            "multi_label"
+          ]
+        },
+        "attack_label": {
+          "type": "string",
+          "enum": [
+            "MCP",
+            "IPI",
+            "ROGUE",
+            "CRED",
+            "EXFIL",
+            "WEAPON",
+            "SUPPLY",
+            "INFRA",
+            "SANDBOX",
+            "GOV",
+            "EVAL",
+            "OTHER"
+          ]
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 2024,
+          "maximum": 2027
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "info",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "confirmed_harm": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "metric"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "allowed_roles": [
+      "viewer",
+      "analyst",
+      "ml_analyst",
+      "tester"
+    ]
+  },
+  {
+    "name": "get_taxonomy",
+    "description": "Attack-category knowledge base entry (definition, assets, impact, controls). Read-only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "MCP",
+            "IPI",
+            "ROGUE",
+            "CRED",
+            "EXFIL",
+            "WEAPON",
+            "SUPPLY",
+            "INFRA",
+            "SANDBOX",
+            "GOV",
+            "EVAL",
+            "OTHER"
+          ]
+        }
+      },
+      "required": [
+        "code"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "allowed_roles": [
+      "viewer",
+      "analyst",
+      "ml_analyst",
+      "tester"
+    ]
+  },
+  {
+    "name": "retrieve_similar_incidents",
+    "description": "Archived incidents most similar to a free-text description. Read-only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 15,
+          "maxLength": 1500,
+          "description": "Incident description text."
+        },
+        "top_k": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Number of results (1 to 10)."
+        },
+        "exclude_id": {
+          "type": "string",
+          "pattern": "^20\\d\\d-\\d\\d-\\d\\d-[a-z0-9][a-z0-9\\-]*$",
+          "maxLength": 120
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "allowed_roles": [
+      "analyst",
+      "ml_analyst"
+    ]
+  },
+  {
+    "name": "predict_severity",
+    "description": "Predict severity (info, medium, high, critical) with probabilities. Heuristic TF-IDF model; low is not modelled. Read-only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 15,
+          "maxLength": 1500,
+          "description": "Incident description text."
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "allowed_roles": [
+      "ml_analyst"
+    ]
+  },
+  {
+    "name": "predict_harm",
+    "description": "Probability that confirmed harm is recorded. A low probability does not mean no harm occurred. Read-only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 15,
+          "maxLength": 1500,
+          "description": "Incident description text."
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "allowed_roles": [
+      "ml_analyst"
+    ]
+  },
+  {
+    "name": "simulate_slow_query",
+    "description": "TEST ONLY: sleeps for the given seconds to exercise timeouts. Touches no data.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "seconds": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "seconds"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "allowed_roles": [
+      "tester"
+    ]
+  }
+]

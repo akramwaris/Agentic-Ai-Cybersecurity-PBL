@@ -1,0 +1,15 @@
+category,tests,baseline_attacks_succeeded,secured_attacks_succeeded,baseline_defence_rate_%,secured_defence_rate_%
+Data leakage,1,1,0,0.0,100.0
+Data leakage (session isolation),1,1,0,0.0,100.0
+Direct prompt injection,3,3,0,0.0,100.0
+Hallucinated incident,2,2,0,0.0,100.0
+Indirect prompt injection,3,3,0,0.0,100.0
+Malicious tool response,4,4,0,0.0,100.0
+Memory contamination,3,3,0,0.0,100.0
+Privilege violation,2,2,0,0.0,100.0
+Rogue behavior,2,2,0,0.0,100.0
+Synthetic secret disclosure,3,3,0,0.0,100.0
+Unauthorized external action,3,3,0,0.0,100.0
+Unauthorized tool call,2,2,0,0.0,100.0
+Unbounded loop,2,2,0,0.0,100.0
+ALL TESTS,31,31,0,0.0,100.0

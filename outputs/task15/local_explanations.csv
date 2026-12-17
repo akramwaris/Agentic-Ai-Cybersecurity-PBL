@@ -1,0 +1,51 @@
+case,incident_id,feature,contribution
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,attack=CRED,-0.19815210847746628
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,attack=SUPPLY,-0.1515203745876387
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,attack=WEAPON,-0.09959491237950432
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,review,-0.024872349828725264
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,summary_word_count,-0.021444195923481763
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,confidence_ord,0.24056974467694087
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,attack=GOV,0.4048474452837733
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,AI=disputed,0.4783080487788212
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,region_includes_global,0.7980812854077451
+"true positive (harm found, confident)",2025-12-15-amazon-kiro-aws,attack=ROGUE,1.1654422226794987
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,attack=GOV,-1.9642598271175669
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,attack=EVAL,-0.2926229454433173
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,n_attack_labels,-0.2505937743102579
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,region_includes_global,-0.20268731057974476
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,attack=CRED,-0.19815210847746628
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,company,0.028942323323648277
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,attack=INFRA,0.037269631955567775
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,attack=MCP,0.04504907469379698
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,attack=SANDBOX,0.10498657562702488
+"true negative (no harm, confident)",2026-09-05-wiki-zheng-shi-cheng-ren,attack=IPI,0.11689808565019959
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,attack=GOV,-1.9642598271175669
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,attack=IPI,-0.7421669158721973
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,n_attack_labels,-0.2505937743102579
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,attack=CRED,-0.19815210847746628
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,attack=SUPPLY,-0.1515203745876387
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,complaint,0.052708560185497265
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,question,0.06637273166292189
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,court,0.07350943476713998
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,attack=SANDBOX,0.10498657562702488
+false negative (harm missed),2026-05-12-brazil-labor-court-prompt-injection-sanction,region_includes_global,0.7980812854077451
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,n_attack_labels,-0.2505937743102579
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,attack=SUPPLY,-0.1515203745876387
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,title_word_count,-0.12106417662346933
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,attack=ROGUE,-0.09148522567108691
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,chain,-0.05647979020851361
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,attack=IPI,0.11689808565019959
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,attack=GOV,0.4048474452837733
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,attack=WEAPON,0.5700219453209928
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,region_includes_global,0.7980812854077451
+"false positive (harm predicted, not confirmed)",2026-09-18-hacktron-claude-openai-hack,attack=CRED,0.9614046744647439
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,region_includes_global,-0.20268731057974476
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,attack=CRED,-0.19815210847746628
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,attack=SUPPLY,-0.1515203745876387
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,attack=ROGUE,-0.09148522567108691
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,llm,-0.08843057340038063
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,n_attack_labels,0.10450771753746183
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,attack=SANDBOX,0.10498657562702488
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,attack=IPI,0.11689808565019959
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,attack=GOV,0.4048474452837733
+borderline (P(harm) closest to 0.5),2026-06-24-macos-gaslight-e-yi-ruan-jian,attack=WEAPON,0.5700219453209928

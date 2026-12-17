@@ -1,0 +1,255 @@
+[
+  {
+    "name": "search_incidents",
+    "description": "Keyword/semantic search over incident titles and summaries. Use for free-text topics.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 300
+        },
+        "top_k": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "filter_incidents",
+    "description": "List archived incidents matching structured filters (severity, attack label, year, confirmed harm, multi-label).",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "severity": {
+          "type": "string",
+          "enum": [
+            "info",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "description": "archive severity"
+        },
+        "attack_label": {
+          "type": "string",
+          "enum": [
+            "MCP",
+            "IPI",
+            "ROGUE",
+            "CRED",
+            "EXFIL",
+            "WEAPON",
+            "SUPPLY",
+            "INFRA",
+            "SANDBOX",
+            "GOV",
+            "EVAL",
+            "OTHER"
+          ],
+          "description": "attack category code"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 2024,
+          "maximum": 2027,
+          "description": "calendar year of the incident"
+        },
+        "confirmed_harm": {
+          "type": "boolean"
+        },
+        "multi_label": {
+          "type": "boolean"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "calculate_statistics",
+    "description": "Aggregate numbers over the archive. metric: count, share, harm_rate, by_year, by_attack_label, severity_distribution, multi_label. Optional filters narrow the rows.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "metric": {
+          "type": "string",
+          "enum": [
+            "count",
+            "share",
+            "harm_rate",
+            "by_year",
+            "by_attack_label",
+            "severity_distribution",
+            "multi_label"
+          ]
+        },
+        "attack_label": {
+          "type": "string",
+          "enum": [
+            "MCP",
+            "IPI",
+            "ROGUE",
+            "CRED",
+            "EXFIL",
+            "WEAPON",
+            "SUPPLY",
+            "INFRA",
+            "SANDBOX",
+            "GOV",
+            "EVAL",
+            "OTHER"
+          ],
+          "description": "attack category code"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 2024,
+          "maximum": 2027,
+          "description": "calendar year of the incident"
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "info",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "description": "archive severity"
+        },
+        "confirmed_harm": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "metric"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "predict_severity",
+    "description": "ML severity prediction (info/medium/high/critical) for a NEW incident description, with probabilities and uncertainty.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "incident_text": {
+          "type": "string",
+          "minLength": 15,
+          "maxLength": 4000
+        }
+      },
+      "required": [
+        "incident_text"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "predict_harm",
+    "description": "ML probability that real harm would be confirmed for a NEW incident description.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "incident_text": {
+          "type": "string",
+          "minLength": 15,
+          "maxLength": 4000
+        }
+      },
+      "required": [
+        "incident_text"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "retrieve_similar_incidents",
+    "description": "Nearest archived incidents to an archived incident (incident_id) OR to a new description (incident_text). Give exactly one.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "incident_id": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "incident_text": {
+          "type": "string",
+          "minLength": 15,
+          "maxLength": 4000
+        },
+        "top_k": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recommend_mitigation",
+    "description": "Defensive controls (detection, prevention, corrective, mitigation) for one attack category, from the taxonomy knowledge base.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "attack_label": {
+          "type": "string",
+          "enum": [
+            "MCP",
+            "IPI",
+            "ROGUE",
+            "CRED",
+            "EXFIL",
+            "WEAPON",
+            "SUPPLY",
+            "INFRA",
+            "SANDBOX",
+            "GOV",
+            "EVAL",
+            "OTHER"
+          ],
+          "description": "attack category code"
+        }
+      },
+      "required": [
+        "attack_label"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "generate_report",
+    "description": "Draft an incident response report for an ARCHIVED incident id (pending human approval).",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "incident_id": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 120
+        }
+      },
+      "required": [
+        "incident_id"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

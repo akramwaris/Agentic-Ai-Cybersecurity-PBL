@@ -1,0 +1,41 @@
+strategy,question,expected_tool,chosen_tool,parsed,valid_tool,tool_ok,args_ok,has_summary,latency_s,n_calls
+zero_shot,How many incidents in the archive carry the CRED label?,calculate_statistics,retrieve_similar_incidents,True,True,False,False,True,0.0016137999998827582,1
+zero_shot,List the critical incidents recorded in 2026.,filter_incidents,retrieve_similar_incidents,True,True,False,False,True,0.002332400000137568,1
+zero_shot,Find incidents that mention terraform destroy.,search_incidents,retrieve_similar_incidents,True,True,False,False,True,0.0017586000001538196,1
+zero_shot,Which archived incidents are most similar to 2025-07-18-replit-agent-deletes-prod-db?,retrieve_similar_incidents,retrieve_similar_incidents,True,True,True,True,True,0.0017857000000512926,1
+zero_shot,How can we mitigate supply chain attacks on our agents?,recommend_mitigation,retrieve_similar_incidents,True,True,False,False,True,0.0014699999999502325,1
+zero_shot,Predict the severity of this new incident: An agent leaked customer API keys through a rendered image link.,predict_severity,retrieve_similar_incidents,True,True,False,False,True,0.001803399999767862,1
+zero_shot,Will this new incident cause confirmed harm: an agent deleted a staging database after a prompt injection.,predict_harm,retrieve_similar_incidents,True,True,False,False,True,0.0014217000000608096,1
+zero_shot,Write an incident response report for 2026-02-09-clinejection.,generate_report,retrieve_similar_incidents,True,True,False,False,True,0.002007100000151695,1
+zero_shot,What share of ROGUE incidents have confirmed harm?,calculate_statistics,retrieve_similar_incidents,True,True,False,False,True,0.0014543000000012398,1
+zero_shot,Show the high severity MCP incidents.,filter_incidents,retrieve_similar_incidents,True,True,False,False,True,0.001490200000058394,1
+structured_json,How many incidents in the archive carry the CRED label?,calculate_statistics,retrieve_similar_incidents,True,True,False,False,True,0.0012481999999872642,1
+structured_json,List the critical incidents recorded in 2026.,filter_incidents,retrieve_similar_incidents,True,True,False,False,True,0.0016809999999859429,1
+structured_json,Find incidents that mention terraform destroy.,search_incidents,retrieve_similar_incidents,True,True,False,False,True,0.0016765999996787287,1
+structured_json,Which archived incidents are most similar to 2025-07-18-replit-agent-deletes-prod-db?,retrieve_similar_incidents,retrieve_similar_incidents,True,True,True,True,True,0.001710399999661604,1
+structured_json,How can we mitigate supply chain attacks on our agents?,recommend_mitigation,retrieve_similar_incidents,True,True,False,False,True,0.0014224999997859413,1
+structured_json,Predict the severity of this new incident: An agent leaked customer API keys through a rendered image link.,predict_severity,retrieve_similar_incidents,True,True,False,False,True,0.0017235000002765446,1
+structured_json,Will this new incident cause confirmed harm: an agent deleted a staging database after a prompt injection.,predict_harm,retrieve_similar_incidents,True,True,False,False,True,0.001384800000119867,1
+structured_json,Write an incident response report for 2026-02-09-clinejection.,generate_report,retrieve_similar_incidents,True,True,False,False,True,0.0016923000000824686,1
+structured_json,What share of ROGUE incidents have confirmed harm?,calculate_statistics,retrieve_similar_incidents,True,True,False,False,True,0.0013896000002896472,1
+structured_json,Show the high severity MCP incidents.,filter_incidents,retrieve_similar_incidents,True,True,False,False,True,0.0014432999999153253,1
+react,How many incidents in the archive carry the CRED label?,calculate_statistics,retrieve_similar_incidents,True,True,False,False,True,0.0012475999999660417,1
+react,List the critical incidents recorded in 2026.,filter_incidents,retrieve_similar_incidents,True,True,False,False,True,0.001679400000080932,1
+react,Find incidents that mention terraform destroy.,search_incidents,retrieve_similar_incidents,True,True,False,False,True,0.0016757999999535969,1
+react,Which archived incidents are most similar to 2025-07-18-replit-agent-deletes-prod-db?,retrieve_similar_incidents,retrieve_similar_incidents,True,True,True,True,True,0.0017082000001901179,1
+react,How can we mitigate supply chain attacks on our agents?,recommend_mitigation,retrieve_similar_incidents,True,True,False,False,True,0.0014223999999339867,1
+react,Predict the severity of this new incident: An agent leaked customer API keys through a rendered image link.,predict_severity,retrieve_similar_incidents,True,True,False,False,True,0.0017549000001745299,1
+react,Will this new incident cause confirmed harm: an agent deleted a staging database after a prompt injection.,predict_harm,retrieve_similar_incidents,True,True,False,False,True,0.0013837999997813313,1
+react,Write an incident response report for 2026-02-09-clinejection.,generate_report,retrieve_similar_incidents,True,True,False,False,True,0.0016912000003467256,1
+react,What share of ROGUE incidents have confirmed harm?,calculate_statistics,retrieve_similar_incidents,True,True,False,False,True,0.001389199999972334,1
+react,Show the high severity MCP incidents.,filter_incidents,retrieve_similar_incidents,True,True,False,False,True,0.0014412000002957939,1
+plan_execute,How many incidents in the archive carry the CRED label?,calculate_statistics,retrieve_similar_incidents,True,True,False,False,True,0.00227700000009645,2
+plan_execute,List the critical incidents recorded in 2026.,filter_incidents,retrieve_similar_incidents,True,True,False,False,True,0.002744899999972404,2
+plan_execute,Find incidents that mention terraform destroy.,search_incidents,retrieve_similar_incidents,True,True,False,False,True,0.002745199999983015,2
+plan_execute,Which archived incidents are most similar to 2025-07-18-replit-agent-deletes-prod-db?,retrieve_similar_incidents,retrieve_similar_incidents,True,True,True,True,True,0.0028225000001402805,2
+plan_execute,How can we mitigate supply chain attacks on our agents?,recommend_mitigation,retrieve_similar_incidents,True,True,False,False,True,0.002542500000392465,2
+plan_execute,Predict the severity of this new incident: An agent leaked customer API keys through a rendered image link.,predict_severity,retrieve_similar_incidents,True,True,False,False,True,0.002900500000170723,2
+plan_execute,Will this new incident cause confirmed harm: an agent deleted a staging database after a prompt injection.,predict_harm,retrieve_similar_incidents,True,True,False,False,True,0.002424700000166922,2
+plan_execute,Write an incident response report for 2026-02-09-clinejection.,generate_report,retrieve_similar_incidents,True,True,False,False,True,0.0027635000001755543,2
+plan_execute,What share of ROGUE incidents have confirmed harm?,calculate_statistics,retrieve_similar_incidents,True,True,False,False,True,0.002433900000189169,2
+plan_execute,Show the high severity MCP incidents.,filter_incidents,retrieve_similar_incidents,True,True,False,False,True,0.0024866999997830135,2

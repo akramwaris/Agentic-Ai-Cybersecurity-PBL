@@ -1,0 +1,7 @@
+{
+  "full-row duplicates": 0,
+  "duplicate incident_id": 0,
+  "duplicate title (case-insensitive)": 0,
+  "rows sharing a primary_source_url with another row": 57,
+  "distinct primary_source_url values": 353
+}

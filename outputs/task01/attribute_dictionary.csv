@@ -1,0 +1,18 @@
+attribute,type,meaning_and_relevance
+incident_id,identifier (text),"Unique key of the form date-slug; used to cite incidents. Contains the date and title words, so it must NOT be a model feature."
+date,temporal (ISO date),"Date attached to the incident in the archive. Basis for monthly trends, forecasting and chronological train/test splits."
+year,temporal (integer),"Calendar year, derived from date. Yearly counts and drift checks."
+month,temporal (text 'YYYY-MM'),"Year-month label, despite its name. Used for the monthly time series."
+title,text (short),"One-line incident title. Input for NLP, search and retrieval."
+attack_type_code,"categorical, multi-label (';' separated)","One to three of 12 attack codes (MCP, IPI, ROGUE, CRED, EXFIL, WEAPON, SUPPLY, INFRA, SANDBOX, GOV, EVAL, OTHER). Target of multi-label classification."
+attack_type_name,categorical (text),"Readable name of the attack code(s). Redundant copy of attack_type_code, so it leaks the label if used as a feature."
+incident_kind,categorical (5 values),"incident, research, policy, vulnerability or report. Separates real events from papers and rules; changes how severity and harm should be read."
+severity,ordinal categorical,info < low < medium < high < critical. Target for severity classification and the S term of the risk score.
+confidence_level,ordinal categorical,"Evidence grade a, b, c, d. Assumed 'a' is the strongest (to be verified in the archive documentation). Used as an uncertainty indicator."
+real_harm_confirmed,Boolean,True when real harm is confirmed. Target for harm prediction. False does NOT prove that no harm occurred.
+ai_involvement,categorical,"confirmed, disputed, unverified or not-applicable. Shows whether AI really took part; relevant to the autonomy term of the risk score."
+region,"categorical, multi-valued (';' separated)","Region codes such as GLOBAL, US, CN, EU. It records where the case is reported, not necessarily where the attack happened."
+is_landmark_event,Boolean,"Marks widely significant events. May be linked to severity (possible leakage, checked in Task 02)."
+summary,"text (long, markdown artefacts)","Free-text description (mean about 78 words). Main input for NLP, embeddings, RAG and report generation."
+source_count,numerical (integer),"Number of sources. Equal to 1 in every row, so it carries no information in this file."
+primary_source_url,text (URL),Link to the primary source. Needed for citations in RAG answers and reports.

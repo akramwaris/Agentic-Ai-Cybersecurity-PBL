@@ -1,0 +1,11 @@
+incident_id,title,incident_kind,score
+2025-11-13-gtg-1002-first-ai-orchestrated-espionage,GTG-1002: first AI-orchestrated cyber-espionage campaign,incident,-0.19489194642223717
+2026-01-26-clawdbot-wang-guan-gui-mo,Clawdbot gateways exposed at scale,incident,-0.10704800410578375
+2026-02-09-clinejection,Clinejection,incident,-0.3829621288434728
+2026-02-10-openclaw-kong-zhi-mian-ban,"15,200 OpenClaw control panels exposed",incident,-0.5606760005404152
+2026-04-16-mcpwn-nginx-ui-in-the-wild,MCPwn (CVE-2026-33032): nginx-ui MCP endpoint hit in the wild,incident,-1.0293360610841749
+2026-07-01-jadepuffer-first-llm-driven-ransomware,JADEPUFFER: first ransomware driven end-to-end by an LLM,incident,-0.14210233152532203
+2026-09-16-sentinellabs-hf-trace,SentinelLABS traces OpenAI agent activity on Hugging Face back to May 13,incident,-0.1291704744044604
+2026-09-22-carbonato-docker-hermes-agent-botnet,CARBONATO: a Docker botnet installs Hermes Agent and loots AI API keys over Telegram,incident,-0.29387504092634287
+2026-09-25-openai-agents-user-images-image-hosts,OpenAI's agents posted 53 users' images to public image-hosting sites,incident,-0.6648720756351698
+2026-10-07-poellm-canto-incognito-botnet,PoeLLM: a botnet hides its C2 in a GitHub poem and turns exposed AI servers into mining proxies,incident,-0.7892124665291615

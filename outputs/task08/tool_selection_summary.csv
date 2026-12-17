@@ -1,0 +1,5 @@
+strategy,parse_rate,valid_tool_rate,tool_accuracy,tool_and_args_ok,hallucinated_tool_rate,mean_latency_s,calls
+zero_shot,1.0,1.0,0.1,0.1,0.0,0.0017137200000215673,1.0
+structured_json,1.0,1.0,0.1,0.1,0.0,0.0015372199999783335,1.0
+react,1.0,1.0,0.1,0.1,0.0,0.001539370000069539,1.0
+plan_execute,1.0,1.0,0.1,0.1,0.0,0.0026141400001069995,2.0

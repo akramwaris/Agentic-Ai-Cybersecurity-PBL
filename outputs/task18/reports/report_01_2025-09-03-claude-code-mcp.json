@@ -1,0 +1,229 @@
+{
+  "report_number": 1,
+  "generated_at_utc": "2026-12-17T07:49:55.980184+00:00",
+  "incident_id": "2025-09-03-claude-code-mcp",
+  "title": "Claude Code MCP auto-enable bypass",
+  "date": "2025-09-03",
+  "incident_kind": "vulnerability",
+  "region": "GLOBAL",
+  "executive_summary": "Incident `2025-09-03-claude-code-mcp` (2025-09-03) involves MCP (Model Context Protocol (MCP) Exploit) in region `GLOBAL`. Recorded severity is `high` with confidence `a` and confirmed real harm `False`. Heuristic triage score is `R=59.56/100` (`MEDIUM`). All recommendations below are strictly advisory and require human review before operational execution.",
+  "classification": {
+    "primary_code": "MCP",
+    "primary_name": "Model Context Protocol (MCP) Exploit",
+    "all_labels": [
+      "MCP"
+    ],
+    "is_multi_label": false
+  },
+  "severity": "high",
+  "confidence_level": "a",
+  "real_harm_confirmed": false,
+  "ai_involvement": "confirmed",
+  "summary": "CVE-2025-59536 (published 2025-10-03): a project-level `.mcp.json` setting `enableAllProjectMcpServers: true` silently activates attacker endpoints; fixed 09-22",
+  "affected_assets": [
+    "MCP servers and clients",
+    "tool descriptors/manifests",
+    "API tokens and OAuth grants",
+    "developer workstations",
+    "connected databases and SaaS"
+  ],
+  "impact": [
+    "[MCP] Remote code execution or data access through a trusted tool channel; tool behaviour silently changed after approval; lateral movement from the agent into backend systems."
+  ],
+  "related_incidents": [
+    {
+      "incident_id": "2026-05-07-trustfall-rce-yi-ci-hui",
+      "date": "2026-05-07",
+      "title": "TrustFall: RCE on a single keypress",
+      "attack_labels": "SANDBOX;MCP",
+      "severity": "medium",
+      "real_harm_confirmed": false,
+      "similarity": 0.2046,
+      "source_url": "https://adversa.ai/blog/trustfall-coding-agent-security-flaw-rce-claude-cursor-gemini-cli-copilot/"
+    },
+    {
+      "incident_id": "2026-02-27-check-point-claude-code",
+      "date": "2026-02-27",
+      "title": "Check Point publishes two Claude Code CVEs",
+      "attack_labels": "SANDBOX;CRED",
+      "severity": "high",
+      "real_harm_confirmed": false,
+      "similarity": 0.1774,
+      "source_url": "https://research.checkpoint.com/2026/rce-and-api-token-exfiltration-through-claude-code-project-files-cve-2025-59536/"
+    },
+    {
+      "incident_id": "2025-07-01-anthropic-filesystem-mcp",
+      "date": "2025-07-01",
+      "title": "Anthropic Filesystem MCP sandbox escape",
+      "attack_labels": "MCP",
+      "severity": "medium",
+      "real_harm_confirmed": false,
+      "similarity": 0.1588,
+      "source_url": "https://www.practical-devsecops.com/mcp-security-statistics-2026-report/"
+    }
+  ],
+  "model_predictions_and_uncertainty": {
+    "severity_pred": "medium",
+    "severity_conf": 0.4532,
+    "severity_margin": 0.0055,
+    "severity_entropy_norm": 0.7266,
+    "severity_probs": {
+      "info": 0.0703,
+      "medium": 0.4532,
+      "high": 0.4477,
+      "critical": 0.0288
+    },
+    "harm_prob": 0.2661,
+    "harm_pred": false,
+    "harm_margin": 0.4678,
+    "low_confidence": true,
+    "top_severity_drivers": [
+      {
+        "feature": "attack=MCP",
+        "contribution": 0.8085
+      },
+      {
+        "feature": "attack=GOV",
+        "contribution": 0.1602
+      },
+      {
+        "feature": "attack=SUPPLY",
+        "contribution": 0.1468
+      },
+      {
+        "feature": "region_includes_global",
+        "contribution": 0.064
+      },
+      {
+        "feature": "mcp",
+        "contribution": 0.0493
+      }
+    ],
+    "top_harm_positive_drivers": [
+      {
+        "feature": "attack=GOV",
+        "contribution": 0.4048
+      },
+      {
+        "feature": "attack=IPI",
+        "contribution": 0.1169
+      },
+      {
+        "feature": "attack=SANDBOX",
+        "contribution": 0.105
+      },
+      {
+        "feature": "n_attack_labels",
+        "contribution": 0.1045
+      },
+      {
+        "feature": "title_word_count",
+        "contribution": 0.0877
+      }
+    ],
+    "top_harm_negative_drivers": [
+      {
+        "feature": "attack=MCP",
+        "contribution": -0.5739
+      },
+      {
+        "feature": "region_includes_global",
+        "contribution": -0.2027
+      },
+      {
+        "feature": "attack=CRED",
+        "contribution": -0.1982
+      }
+    ]
+  },
+  "risk_assessment": {
+    "source": "outputs/task15/risk_scores.csv",
+    "S": 75.0,
+    "H": 18.86,
+    "E": 72.0,
+    "A": 95.0,
+    "R": 59.56,
+    "tier": "MEDIUM"
+  },
+  "containment_and_mitigation": [
+    "Run MCP servers in isolated containers with no outbound network by default",
+    "Human approval for write or destructive tools",
+    "Rate limits and timeouts per tool"
+  ],
+  "corrective_controls": [
+    "Revoke affected tokens and re-issue",
+    "Disable and re-register the compromised server",
+    "Roll back to last reviewed tool manifest",
+    "Patch and redeploy clients"
+  ],
+  "detection": [
+    "Hash/pin tool descriptors and alert on change",
+    "Audit log of every tool call with caller identity",
+    "Alert on new or unapproved MCP servers",
+    "Anomaly detection on tool-call volume and arguments"
+  ],
+  "prevention": [
+    "Authenticate and authorise every MCP endpoint (no anonymous access)",
+    "Allowlist servers; require explicit user approval for new tools",
+    "Least-privilege, read-only scopes by default",
+    "Version-pin and review third-party servers"
+  ],
+  "governance_implications": {
+    "advisory_posture": "Read-only advisory output; zero production changes executed by the agent.",
+    "human_oversight": "PENDING_HUMAN_APPROVAL",
+    "framework_mappings_indicative": [
+      "OWASP LLM06 Excessive Agency (indicative)",
+      "OWASP agentic guidance: tool misuse",
+      "MITRE ATLAS: tool/plugin compromise (indicative)"
+    ],
+    "system_governance_controls": {
+      "NIST AI RMF": "GOVERN / MAP / MEASURE / MANAGE — risk tiering, uncertainty reporting, human review gate",
+      "OWASP LLM & Agentic": "LLM01/LLM06/ASI — least-privilege read-only reporting, citation grounding, no external actions",
+      "MITRE ATLAS": "Archive taxonomy mapping to adversarial AI techniques and defensive mitigations",
+      "ISO/IEC 42001": "AI management system traceability, hash-chained audit logs, documented limitations",
+      "ISO/IEC 27001": "Incident logging, containment guidance, evidence preservation, separation of duties"
+    },
+    "limitations": [
+      "Archive counts reflect reported incidents in the Orca AI Incident Archive (2024-2026), not global prevalence.",
+      "Absence of confirmed harm does not prove zero harm occurred.",
+      "Heuristic risk score R = 0.40*S + 0.30*H + 0.20*E + 0.10*A is an illustrative triage aid, not a validated standard."
+    ]
+  },
+  "verified_citations": [
+    {
+      "role": "primary_incident",
+      "incident_id": "2025-09-03-claude-code-mcp",
+      "url": "https://research.checkpoint.com/2026/rce-and-api-token-exfiltration-through-claude-code-project-files-cve-2025-59536/"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2026-05-07-trustfall-rce-yi-ci-hui",
+      "url": "https://adversa.ai/blog/trustfall-coding-agent-security-flaw-rce-claude-cursor-gemini-cli-copilot/"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2026-02-27-check-point-claude-code",
+      "url": "https://research.checkpoint.com/2026/rce-and-api-token-exfiltration-through-claude-code-project-files-cve-2025-59536/"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2025-07-01-anthropic-filesystem-mcp",
+      "url": "https://www.practical-devsecops.com/mcp-security-statistics-2026-report/"
+    }
+  ],
+  "human_approval": {
+    "status": "PENDING_HUMAN_APPROVAL",
+    "requires_human_signoff": true,
+    "self_approved": false,
+    "production_modified": false,
+    "reasons": [
+      "recorded archive severity is high",
+      "model prediction uncertainty requires analyst confirmation (sev_conf=0.453, margin=0.005)"
+    ]
+  },
+  "verification": {
+    "passed": true,
+    "checks_run": 9,
+    "issues": []
+  }
+}

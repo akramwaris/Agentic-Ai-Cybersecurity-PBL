@@ -1,0 +1,235 @@
+{
+  "report_number": 3,
+  "generated_at_utc": "2026-12-17T07:49:56.089055+00:00",
+  "incident_id": "2025-02-06-hugging-face-nullifai",
+  "title": "Hugging Face \"nullifAI\" malicious models",
+  "date": "2025-02-06",
+  "incident_kind": "incident",
+  "region": "GLOBAL",
+  "executive_summary": "Incident `2025-02-06-hugging-face-nullifai` (2025-02-06) involves SUPPLY (AI Supply Chain & Dependency Attack) in region `GLOBAL`. Recorded severity is `high` with confidence `a` and confirmed real harm `False`. Heuristic triage score is `R=71.66/100` (`HIGH`). All recommendations below are strictly advisory and require human review before operational execution.",
+  "classification": {
+    "primary_code": "SUPPLY",
+    "primary_name": "AI Supply Chain & Dependency Attack",
+    "all_labels": [
+      "SUPPLY"
+    ],
+    "is_multi_label": false
+  },
+  "severity": "high",
+  "confidence_level": "a",
+  "real_harm_confirmed": false,
+  "ai_involvement": "confirmed",
+  "summary": "ReversingLabs found 2 malicious pickle models. The trick: PyTorch format but compressed with **7z instead of the default ZIP**, which stops `torch.load()` from loading them and thereby **evades Hugging Face's Picklescan detection**; they contain a reverse shell to a hardcoded IP",
+  "affected_assets": [
+    "package registries (npm, PyPI)",
+    "IDE extensions and agent plugins",
+    "CI/CD pipelines",
+    "model and dataset repositories",
+    "developer machines"
+  ],
+  "impact": [
+    "[SUPPLY] Wide blast radius: one poisoned release reaches many users; frequently combined with credential theft (see CRED)."
+  ],
+  "related_incidents": [
+    {
+      "incident_id": "2026-07-16-hugging-face-gong-kai-pi",
+      "date": "2026-07-16",
+      "title": "Hugging Face discloses publicly without naming the attacker",
+      "attack_labels": "EVAL",
+      "severity": "medium",
+      "real_harm_confirmed": false,
+      "similarity": 0.2229,
+      "source_url": "https://huggingface.co/blog/security-incident-july-2026"
+    },
+    {
+      "incident_id": "2026-07-21-hugging-face-lian-he-gui",
+      "date": "2026-07-21",
+      "title": "OpenAI and Hugging Face issue a joint attribution",
+      "attack_labels": "EVAL",
+      "severity": "info",
+      "real_harm_confirmed": false,
+      "similarity": 0.1619,
+      "source_url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
+    },
+    {
+      "incident_id": "2026-07-09-openai-agents-breach-huggingface",
+      "date": "2026-07-09",
+      "title": "OpenAI's agents breach Hugging Face",
+      "attack_labels": "EVAL;WEAPON",
+      "severity": "critical",
+      "real_harm_confirmed": true,
+      "similarity": 0.1431,
+      "source_url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
+    }
+  ],
+  "model_predictions_and_uncertainty": {
+    "severity_pred": "critical",
+    "severity_conf": 0.3954,
+    "severity_margin": 0.028,
+    "severity_entropy_norm": 0.8829,
+    "severity_probs": {
+      "info": 0.1623,
+      "medium": 0.0749,
+      "high": 0.3674,
+      "critical": 0.3954
+    },
+    "harm_prob": 0.7618,
+    "harm_pred": true,
+    "harm_margin": 0.5237,
+    "low_confidence": true,
+    "top_severity_drivers": [
+      {
+        "feature": "attack=SUPPLY",
+        "contribution": 1.2898
+      },
+      {
+        "feature": "attack=GOV",
+        "contribution": 0.1573
+      },
+      {
+        "feature": "title_word_count",
+        "contribution": 0.1193
+      },
+      {
+        "feature": "contain",
+        "contribution": 0.0662
+      },
+      {
+        "feature": "attack=MCP",
+        "contribution": 0.0596
+      }
+    ],
+    "top_harm_positive_drivers": [
+      {
+        "feature": "attack=SUPPLY",
+        "contribution": 1.3447
+      },
+      {
+        "feature": "attack=GOV",
+        "contribution": 0.4048
+      },
+      {
+        "feature": "attack=IPI",
+        "contribution": 0.1169
+      },
+      {
+        "feature": "attack=SANDBOX",
+        "contribution": 0.105
+      },
+      {
+        "feature": "n_attack_labels",
+        "contribution": 0.1045
+      }
+    ],
+    "top_harm_negative_drivers": [
+      {
+        "feature": "region_includes_global",
+        "contribution": -0.2027
+      },
+      {
+        "feature": "attack=CRED",
+        "contribution": -0.1982
+      },
+      {
+        "feature": "attack=WEAPON",
+        "contribution": -0.0996
+      }
+    ]
+  },
+  "risk_assessment": {
+    "source": "outputs/task15/risk_scores.csv",
+    "S": 75.0,
+    "H": 58.88,
+    "E": 80.0,
+    "A": 80.0,
+    "R": 71.66,
+    "tier": "HIGH"
+  },
+  "containment_and_mitigation": [
+    "Private mirrors/allowlists",
+    "Least-privilege CI tokens",
+    "Isolated build environments"
+  ],
+  "corrective_controls": [
+    "Remove/roll back the package",
+    "Rotate all secrets present on affected machines",
+    "Rebuild CI runners",
+    "Report to the registry"
+  ],
+  "detection": [
+    "SBOM and dependency diffing",
+    "Alert on new install scripts and unexpected network calls",
+    "Provenance/signature verification",
+    "Monitor registry advisories"
+  ],
+  "prevention": [
+    "Pin versions and use lockfiles; delay adoption of brand-new releases",
+    "Disable install-time scripts where possible",
+    "Verify signatures/provenance",
+    "Review extensions and agent plugins before enabling"
+  ],
+  "governance_implications": {
+    "advisory_posture": "Read-only advisory output; zero production changes executed by the agent.",
+    "human_oversight": "PENDING_HUMAN_APPROVAL",
+    "framework_mappings_indicative": [
+      "OWASP LLM03 Supply Chain",
+      "MITRE ATLAS: supply chain compromise"
+    ],
+    "system_governance_controls": {
+      "NIST AI RMF": "GOVERN / MAP / MEASURE / MANAGE — risk tiering, uncertainty reporting, human review gate",
+      "OWASP LLM & Agentic": "LLM01/LLM06/ASI — least-privilege read-only reporting, citation grounding, no external actions",
+      "MITRE ATLAS": "Archive taxonomy mapping to adversarial AI techniques and defensive mitigations",
+      "ISO/IEC 42001": "AI management system traceability, hash-chained audit logs, documented limitations",
+      "ISO/IEC 27001": "Incident logging, containment guidance, evidence preservation, separation of duties"
+    },
+    "limitations": [
+      "Archive counts reflect reported incidents in the Orca AI Incident Archive (2024-2026), not global prevalence.",
+      "Absence of confirmed harm does not prove zero harm occurred.",
+      "Heuristic risk score R = 0.40*S + 0.30*H + 0.20*E + 0.10*A is an illustrative triage aid, not a validated standard."
+    ]
+  },
+  "verified_citations": [
+    {
+      "role": "primary_incident",
+      "incident_id": "2025-02-06-hugging-face-nullifai",
+      "url": "https://www.reversinglabs.com/press-releases/reversinglabs-identifies-novel-ml-malware-hosted-on-leading-hugging-face-ai-model-platform"
+    },
+    {
+      "role": "primary_incident",
+      "incident_id": "2025-02-06-hugging-face-nullifai",
+      "url": "https://thehackernews.com/2025/02/malicious-ml-models-found-on-hugging.html"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2026-07-16-hugging-face-gong-kai-pi",
+      "url": "https://huggingface.co/blog/security-incident-july-2026"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2026-07-21-hugging-face-lian-he-gui",
+      "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
+    },
+    {
+      "role": "related_incident",
+      "incident_id": "2026-07-09-openai-agents-breach-huggingface",
+      "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
+    }
+  ],
+  "human_approval": {
+    "status": "PENDING_HUMAN_APPROVAL",
+    "requires_human_signoff": true,
+    "self_approved": false,
+    "production_modified": false,
+    "reasons": [
+      "recorded archive severity is high",
+      "heuristic risk tier is HIGH (R=71.66)",
+      "confirmed or likely real harm (p_harm=0.762)",
+      "model prediction uncertainty requires analyst confirmation (sev_conf=0.395, margin=0.028)"
+    ]
+  },
+  "verification": {
+    "passed": true,
+    "checks_run": 10,
+    "issues": []
+  }
+}

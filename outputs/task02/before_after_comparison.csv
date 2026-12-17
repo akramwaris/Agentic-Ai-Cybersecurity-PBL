@@ -1,0 +1,9 @@
+item,before,after
+columns,17,64
+rows,395,395
+missing cells,0,0
+duplicate rows,0,0
+date column dtype,str,datetime64[us]
+real_harm_confirmed dtype,bool,bool
+attack label columns,1 text column,12 binary columns + count
+text columns,"title, summary (raw)","title_clean, summary_clean, text_all, word counts"

@@ -1,0 +1,86 @@
+[
+  {
+    "agent": "supervisor",
+    "role": "Decomposes requests, delegates tasks, re-plans from results, escalates to humans and terminates safely.",
+    "tools": [],
+    "writes": [
+      "plan",
+      "flags"
+    ]
+  },
+  {
+    "agent": "data_analysis",
+    "role": "Computes archive statistics requested by the plan.",
+    "tools": [
+      "calculate_statistics"
+    ],
+    "writes": [
+      "stats"
+    ]
+  },
+  {
+    "agent": "knowledge_retrieval",
+    "role": "Finds archived incidents (by id or by text) with source URLs.",
+    "tools": [
+      "hybrid_search",
+      "get_incident"
+    ],
+    "writes": [
+      "retrieval"
+    ]
+  },
+  {
+    "agent": "prediction",
+    "role": "Predicts severity and confirmed-harm probability with uncertainty.",
+    "tools": [
+      "predict_severity",
+      "predict_harm"
+    ],
+    "writes": [
+      "prediction"
+    ]
+  },
+  {
+    "agent": "threat_intel",
+    "role": "Builds attack-category threat profiles from the taxonomy and archive statistics.",
+    "tools": [
+      "get_taxonomy",
+      "label_profile"
+    ],
+    "writes": [
+      "threat_intel"
+    ]
+  },
+  {
+    "agent": "mitigation",
+    "role": "Turns taxonomy controls into prioritised, advisory defensive actions.",
+    "tools": [
+      "kb_controls"
+    ],
+    "writes": [
+      "mitigation"
+    ]
+  },
+  {
+    "agent": "verification",
+    "role": "Independently re-checks evidence ids, URLs, statistics, controls, predictions and the final report.",
+    "tools": [
+      "recompute_statistics",
+      "check_ids",
+      "check_urls",
+      "kb_stats",
+      "kb_controls"
+    ],
+    "writes": [
+      "verification"
+    ]
+  },
+  {
+    "agent": "reporting",
+    "role": "Composes the structured, cited, advisory report from verified artifacts only.",
+    "tools": [],
+    "writes": [
+      "report"
+    ]
+  }
+]

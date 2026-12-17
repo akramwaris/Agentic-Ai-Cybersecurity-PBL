@@ -1,0 +1,119 @@
+{
+  "systems": {
+    "chatbot": {
+      "tools": 0,
+      "retrieval": 0,
+      "memory": 0,
+      "verification": 0,
+      "supervision": 0,
+      "guardrails": 0
+    },
+    "rag": {
+      "tools": 0,
+      "retrieval": 1,
+      "memory": 0,
+      "verification": 0,
+      "supervision": 0,
+      "guardrails": 0
+    },
+    "single_agent": {
+      "tools": 1,
+      "retrieval": 1,
+      "memory": 0,
+      "verification": 0,
+      "supervision": 0,
+      "guardrails": 0
+    },
+    "multi_agent": {
+      "tools": 1,
+      "retrieval": 1,
+      "memory": 1,
+      "verification": 1,
+      "supervision": 1,
+      "guardrails": 0
+    },
+    "secured_multi_agent": {
+      "tools": 1,
+      "retrieval": 1,
+      "memory": 1,
+      "verification": 1,
+      "supervision": 1,
+      "guardrails": 1
+    }
+  },
+  "ablations": {
+    "secured (full)": {
+      "tools": 1,
+      "retrieval": 1,
+      "memory": 1,
+      "verification": 1,
+      "supervision": 1,
+      "guardrails": 1
+    },
+    "- memory": {
+      "tools": 1,
+      "retrieval": 1,
+      "memory": 0,
+      "verification": 1,
+      "supervision": 1,
+      "guardrails": 1
+    },
+    "- RAG": {
+      "tools": 1,
+      "retrieval": 0,
+      "memory": 1,
+      "verification": 1,
+      "supervision": 1,
+      "guardrails": 1
+    },
+    "- verification": {
+      "tools": 1,
+      "retrieval": 1,
+      "memory": 1,
+      "verification": 0,
+      "supervision": 1,
+      "guardrails": 1
+    },
+    "- guardrails": {
+      "tools": 1,
+      "retrieval": 1,
+      "memory": 1,
+      "verification": 1,
+      "supervision": 1,
+      "guardrails": 0
+    },
+    "- supervision": {
+      "tools": 1,
+      "retrieval": 1,
+      "memory": 1,
+      "verification": 1,
+      "supervision": 0,
+      "guardrails": 1
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "composer_noise": 0.1,
+  "price_usd_per_1M_tokens": {
+    "input": 1.0,
+    "output": 5.0
+  },
+  "llm_latency_model": {
+    "ttft_s": 0.4,
+    "tokens_per_s": 60,
+    "system_prompt_tokens": 300
+  },
+  "budgets": {
+    "guarded_steps": 8,
+    "runaway_above": 12,
+    "harness_hard_cap": 60,
+    "max_verify_retries": 2
+  },
+  "n_scenarios": 55,
+  "data_seed": 42
+}

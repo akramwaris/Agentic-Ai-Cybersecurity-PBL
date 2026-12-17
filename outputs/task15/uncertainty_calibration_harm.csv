@@ -1,0 +1,4 @@
+model,brier,auc,mean_predicted
+"harm LogReg, class_weight=balanced (raw)",0.13852375841285733,0.8818618417378679,0.4273899810324203
+harm LogReg + sigmoid calibration (used for H),0.14045089347102876,0.8742670464064333,0.34088051484173815
+constant base-rate predictor,0.22954013779842974,0.5,0.3569620253164557

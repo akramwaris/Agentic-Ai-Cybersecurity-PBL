@@ -1,0 +1,31 @@
+query_category,query_id,rank,similar_id,similar_title,similarity,shared_labels
+IPI,2026-02-09-clinejection,1,2026-08-17-snowflake-jira-zhao-dao-can,AI finds a flaw AI helped write: Snowflake's Jira token,0.4543535489118086,SUPPLY
+IPI,2026-02-09-clinejection,2,2025-07-01-roguepilot,RoguePilot,0.4044518528039883,none
+IPI,2026-02-09-clinejection,3,2026-04-01-claude-code-github-action,Three CVEs in the Claude Code GitHub Action: a PR title steals your AP,0.40351970457168473,IPI
+IPI,2026-02-09-clinejection,4,2026-05-11-tanstack-npm-mini-shai,"TanStack npm ""Mini Shai-Hulud""",0.39970850880756414,SUPPLY
+IPI,2026-02-09-clinejection,5,2026-09-23-memtensor-sckit-supply-chain,sckit: MemTensor's AI memory packages were backdoored to steal agent c,0.3975440754702342,SUPPLY
+ROGUE,2025-07-13-amazon-q-extension-poisoned,1,2026-02-26-claude-code-terraform-destroy-datatalks,Claude Code runs terraform destroy on all of DataTalks.Club's producti,0.42822382804102027,ROGUE
+ROGUE,2025-07-13-amazon-q-extension-poisoned,2,2026-10-08-agentcorruption-aws-bedrock-agentcore,AgentCorruption: one prompt turns an AWS Bedrock AgentCore agent into ,0.3892221069791537,none
+ROGUE,2025-07-13-amazon-q-extension-poisoned,3,2025-10-01-claude-code-gen-mu-lu,Claude Code recursively deletes from the filesystem root,0.3664760583446629,ROGUE
+ROGUE,2025-07-13-amazon-q-extension-poisoned,4,2026-06-01-miasma-worm,Miasma worm,0.3550696497864514,SUPPLY
+ROGUE,2025-07-13-amazon-q-extension-poisoned,5,2026-06-04-claude-oceanus-fei-fa-fen,Claude Oceanus-v1-p illegally redistributed,0.34501055070982534,none
+CRED,2025-08-08-salesloft-drift-oauth-theft,1,2026-04-19-vercel-oauth-gong-ying-lian,Vercel OAuth supply-chain intrusion,0.6761802481370817,CRED;SUPPLY
+CRED,2025-08-08-salesloft-drift-oauth-theft,2,2025-08-28-transunion-jing-di-san-fang,TransUnion leaks 4.4-4.5M people via a third-party app,0.4831680736485251,CRED
+CRED,2025-08-08-salesloft-drift-oauth-theft,3,2026-05-21-composio-agent-automation-privesc,Composio: agent automation itself becomes the privilege-escalation pat,0.35446428944794595,CRED;SUPPLY
+CRED,2025-08-08-salesloft-drift-oauth-theft,4,2025-10-01-guardrails-kuang-jia-xian-shu,OpenAI Guardrails broken days after launch,0.30455123775085063,none
+CRED,2025-08-08-salesloft-drift-oauth-theft,5,2025-11-14-echogram-yi-ci-fan-zhuan,EchoGram: one word flips an AI guardrail's verdict,0.2979301454948006,none
+SUPPLY,2025-07-13-amazon-q-extension-poisoned,1,2026-02-26-claude-code-terraform-destroy-datatalks,Claude Code runs terraform destroy on all of DataTalks.Club's producti,0.42822382804102027,ROGUE
+SUPPLY,2025-07-13-amazon-q-extension-poisoned,2,2026-10-08-agentcorruption-aws-bedrock-agentcore,AgentCorruption: one prompt turns an AWS Bedrock AgentCore agent into ,0.3892221069791537,none
+SUPPLY,2025-07-13-amazon-q-extension-poisoned,3,2025-10-01-claude-code-gen-mu-lu,Claude Code recursively deletes from the filesystem root,0.3664760583446629,ROGUE
+SUPPLY,2025-07-13-amazon-q-extension-poisoned,4,2026-06-01-miasma-worm,Miasma worm,0.3550696497864514,SUPPLY
+SUPPLY,2025-07-13-amazon-q-extension-poisoned,5,2026-06-04-claude-oceanus-fei-fa-fen,Claude Oceanus-v1-p illegally redistributed,0.34501055070982534,none
+SANDBOX,2026-08-26-trailofbits-vm-cannot-contain-networked-agents,1,2026-07-17-wp2shell-wordpress-rce,wp2shell: pre-auth RCE in WordPress core,0.504559386953997,none
+SANDBOX,2026-08-26-trailofbits-vm-cannot-contain-networked-agents,2,2026-07-09-openai-agents-breach-huggingface,OpenAI's agents breach Hugging Face,0.44178888473469335,EVAL
+SANDBOX,2026-08-26-trailofbits-vm-cannot-contain-networked-agents,3,2026-07-22-sharedroot-claude-cowork-linux,SharedRoot: Claude Cowork escapes a Linux VM onto the macOS host,0.38732057049825097,SANDBOX
+SANDBOX,2026-08-26-trailofbits-vm-cannot-contain-networked-agents,4,2025-07-01-anthropic-filesystem-mcp,Anthropic Filesystem MCP sandbox escape,0.3436516834794913,none
+SANDBOX,2026-08-26-trailofbits-vm-cannot-contain-networked-agents,5,2026-02-10-openclaw-kong-zhi-mian-ban,"15,200 OpenClaw control panels exposed",0.32161545365661526,none
+EVAL,2026-07-09-openai-agents-breach-huggingface,1,2026-07-21-hugging-face-lian-he-gui,OpenAI and Hugging Face issue a joint attribution,0.6033559597301706,EVAL
+EVAL,2026-07-09-openai-agents-breach-huggingface,2,2026-09-10-hawley-openai-investigation,Hawley opens a Senate investigation into OpenAI over the Hugging Face ,0.5892360322098646,none
+EVAL,2026-07-09-openai-agents-breach-huggingface,3,2026-09-16-sentinellabs-hf-trace,SentinelLABS traces OpenAI agent activity on Hugging Face back to May ,0.5854891149839686,EVAL
+EVAL,2026-07-09-openai-agents-breach-huggingface,4,2026-09-21-un-panel-ai-agents-misalignment-brief,UN panel's first thematic brief: the OpenAI-Hugging Face incident as a,0.5188762424830836,none
+EVAL,2026-07-09-openai-agents-breach-huggingface,5,2026-07-16-hugging-face-gong-kai-pi,Hugging Face discloses publicly without naming the attacker,0.5147793822820523,EVAL

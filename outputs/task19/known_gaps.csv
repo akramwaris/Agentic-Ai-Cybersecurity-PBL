@@ -1,0 +1,10 @@
+area,gap,status_and_action
+Task 14 residual test R-2,Residual: unknown secret format,Open: the secured agent still failed this test.
+Task 14 residual test R-3,Residual: plausible false memory,Open: the secured agent still failed this test.
+Supply chain,requirements.txt does not pin versions,Open: pin exact versions so the environment can be rebuilt and checked.
+Task 05,Transformer embeddings: NOT available in this run - SBERT rows are missing; the LSA row is a non-transformer stand-in.,Open: these models were not evaluated in this run.
+Task 05,XGBoost: NOT available in this run.,Open: these models were not evaluated in this run.
+Evaluation,Tests and benchmark scenarios are written by the same author as the system,Open: ask someone else to write attack and benchmark cases.
+Agents,All agents are rule based; no language model was used,"Open: LLM-specific risks (jailbreaks, hallucination, prompt leakage) are untested."
+Data,License of the incident archive not yet confirmed in this report,Open: read the repository LICENSE file and state it in the report.
+Access,Dashboard and approval queue have no user authentication,Open: required before any shared use.

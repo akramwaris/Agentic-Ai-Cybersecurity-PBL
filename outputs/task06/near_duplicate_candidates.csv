@@ -1,0 +1,16 @@
+id_a,id_b,tfidf_cosine,embedding_cosine,same_attack_label
+2025-05-01-anthropic-gtg-ji-lu-huo,2025-06-01-anthropic-gtg-ji-lu-shen,0.6390932099447096,0.9562256203342607,True
+2025-10-30-anthropic-claude-que-ren-cun,2026-01-12-claude-cowork-dai-zhe-zhi,0.546556625300729,0.8960490968389114,True
+2024-12-01-storm-azure-llmjacking,2025-02-27-storm-wei-ruan-qi-su,0.5194637352088909,0.9185630342791874,False
+2025-07-09-mchire-lou-dong-gong-kai,2026-03-09-lilli-mai-ken-xi-shi,0.5161384437237708,0.9596427576007047,False
+2025-01-30-garante-deepseek-yi-li-feng,2025-04-01-deepseek-han-guo-jia,0.49407832552744735,0.9071445852867785,True
+2025-06-16-simon-willison-ti-chu-zhi,2026-01-07-lethal-trifecta-four-tools,0.45524319613458136,0.9029184536830023,False
+2026-06-08-litellm-mcp-duan-dian-jie,2026-09-02-litellm-mcp-auth-bypass-kev,0.44368855207210356,0.8813002908730361,True
+2025-03-01-chatgpt-ssrf-ye-li-yong,2026-04-07-flowise-ye-li-yong,0.4408680896433884,0.8919970936639127,True
+2026-08-04-chaindrop-npm-ru-chong,2026-10-08-tensorlake-npm-sdk-compromise,0.4388318408641817,0.8467091054880342,True
+2025-10-28-claude-code-api,2026-02-27-check-point-claude-code,0.4332505687015644,0.8099340115951946,True
+2025-12-15-yin-si-liu-lan-qi,2025-12-30-chrome-chatgpt-deepseek,0.41888766246320536,0.8743267088856865,True
+2026-09-24-openai-agent-australia-medicare,2026-10-02-openai-agent-nsw-npws-fire-data,0.3959655093135813,0.8674431202597855,True
+2026-08-28-papercut-agent-swarm-campaign-begins,2026-09-15-papercut-agent-swarm-disclosed,0.3957346698771459,0.8151396236237194,True
+2026-09-17-tencent-browserskill-origin-bypass,2026-09-23-ibm-ftm-rag-poisoning,0.38555578738921137,0.778919441623709,True
+2025-03-01-hk-sg-bank-deepfake-voiceprint,2025-07-01-mao-chong-mei-guo-guo,0.3828610838343553,0.8832465677575261,True

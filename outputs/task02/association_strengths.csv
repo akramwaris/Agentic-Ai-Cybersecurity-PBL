@@ -1,0 +1,9 @@
+feature,target,cramers_v
+severity,real_harm_confirmed,0.637
+incident_kind,real_harm_confirmed,0.769
+incident_kind,severity,0.559
+is_landmark_event,severity,0.477
+is_landmark_event,real_harm_confirmed,0.245
+ai_involvement,real_harm_confirmed,0.155
+confidence_level,severity,0.141
+confidence_level,real_harm_confirmed,0.164
