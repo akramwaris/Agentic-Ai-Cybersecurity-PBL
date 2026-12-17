@@ -117,7 +117,7 @@ It opens at `http://localhost:8501`. Stop it with `Ctrl + C`. The dashboard is r
 
 ## Data
 
-Source: Continuum AI Pte. Ltd., Orca AI Incident Archive, https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive. **License: [fill in after reading the LICENSE file of the repository].** The SHA-256 of the file used is recorded in `outputs/task01/dataset_provenance.md`.
+Source: Continuum AI Pte. Ltd., Orca AI Incident Archive, https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive. **License: Creative Commons Attribution 4.0 International (CC BY 4.0)** (`https://creativecommons.org/licenses/by/4.0/` — applies to the archive compilation, classification, and written analysis; linked external sources remain under their respective owners' copyright). The SHA-256 of the file used is recorded in `outputs/task01/dataset_provenance.md`.
 
 ## Disclosure
 
